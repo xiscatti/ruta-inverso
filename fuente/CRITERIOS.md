@@ -19,7 +19,7 @@ El repaso del viernes y el desafío del sábado se arman solos con las preguntas
 ## Archivos
 Una carpeta por trimestre (`2027t2`) con `trimestre.txt` (`nombre|tema|fecha del sábado inicial`) y un archivo por lección, `l01.txt`, `l02.txt`... La cantidad de lecciones es libre.
 
-    #1|Título|Pasaje|Frase de presentación
+    #1|Título|Pasaje|Frase de presentación|https://enlace-al-pdf (opcional: aparece en el mapa)
     @Título del día                 (6 por lección)
     p Párrafo de la lectura
     * Cita ^ texto del versículo

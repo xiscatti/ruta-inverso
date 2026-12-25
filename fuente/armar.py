@@ -66,7 +66,7 @@ for T in sorted(os.path.basename(x) for x in glob.glob(H+'/[0-9][0-9][0-9][0-9]t
         for ln in open(f'{H}/{T}/l{n:02d}.txt',encoding='utf8').read().split('\n'):
             if not ln.strip(): continue
             w=f'{T} L{n} "{ln[:50]}"'
-            if ln[0]=='#': a=ln[1:].split('|');L=dict(n=int(a[0]),titulo=a[1],pasaje=a[2],gancho=a[3]);continue
+            if ln[0]=='#': a=ln[1:].split('|');L=dict(n=int(a[0]),titulo=a[1],pasaje=a[2],gancho=a[3]);pdf=a[4] if len(a)>4 else '';continue
             if ln[0]=='@': D.append(dict(titulo=ln[1:],texto=[],preguntas=[]));continue
             k,b=ln.split(' ',1);d=D[-1]
             if k=='p': d['texto'].append(b)
@@ -100,7 +100,7 @@ for T in sorted(os.path.basename(x) for x in glob.glob(H+'/[0-9][0-9][0-9][0-9]t
         s=START+datetime.timedelta(7*(n-1))
         L.update(dias=D,crucigrama=dict(alto=b[2],ancho=b[3],palabras=[[*p,cl[p[0]]] for p in b[1]]),debate=deb)
         json.dump(L,open(f'{OUT}/l{n:02d}.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
-        idx.append({k:L[k] for k in('n','titulo','pasaje','gancho')});print(n,L['titulo'],s,'crucigrama',b[0][0],f'{b[2]}x{b[3]}')
+        idx.append({k:L[k] for k in('n','titulo','pasaje','gancho')}|({'pdf':pdf} if pdf.startswith('https://') else {}));print(n,L['titulo'],s,'crucigrama',b[0][0],f'{b[2]}x{b[3]}')
     TR.append(dict(id=T,nombre=nom,tema=tema,inicio=ini,lecciones=idx));sig=START+datetime.timedelta(7*len(idx))
 json.dump(TR,open(SITIO+'/trimestres.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 print(st);print(len(err),'avisos');print('\n'.join(err))
