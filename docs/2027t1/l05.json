@@ -1,0 +1,707 @@
+{
+ "n": 5,
+ "titulo": "Vivir con incertidumbre",
+ "pasaje": "Daniel 9:20-23",
+ "gancho": "Daniel 9 retoma el tema pendiente: los 2300 días de Daniel 8.",
+ "dias": [
+  {
+   "titulo": "La sala de espera",
+   "texto": [
+    "La angustia de Daniel por la visión del capítulo 8 venía de la incertidumbre. Había estudiado en Jeremías que el cautiverio duraría setenta años, y se preguntaba si los 2300 días significaban que la restauración se demoraría.",
+    "Pasaron unos diez años. Esa larga espera formaba parte del plan de Dios.",
+    "La revelación de Daniel 9 es la profecía de tiempo más segura y verificable de la Escritura, y Dios la dio en el momento oportuno."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué profeta estaba leyendo Daniel?",
+     "o": [
+      "Jeremías",
+      "Isaías",
+      "Ezequiel",
+      "Oseas"
+     ],
+     "ref": "Daniel 9:2",
+     "x": "Ahí encontró el plazo de los setenta años."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuánto tiempo pasó, más o menos, entre las visiones de Daniel 8 y 9?",
+     "o": [
+      "Diez años o más",
+      "Diez días",
+      "Un mes",
+      "Setenta años"
+     ],
+     "ref": "Lección 5, introducción",
+     "x": "Y Daniel seguía buscando."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué temía Daniel que significaran los 2300 días?",
+     "o": [
+      "Que el cautiverio se alargara",
+      "Que el rey muriera pronto",
+      "Que volviera el diluvio",
+      "Que Babilonia ganara la guerra"
+     ],
+     "ref": "Lección 5, introducción",
+     "x": "Por eso oró con tanta intensidad."
+    },
+    {
+     "k": "v",
+     "text": "Y volví mi ___ al Señor Dios, buscándole en ___ y ruego",
+     "ans": [
+      "rostro",
+      "oración"
+     ],
+     "extra": [
+      "caballo",
+      "silencio"
+     ],
+     "ref": "Daniel 9:3",
+     "x": "Estudiar y orar van juntos."
+    },
+    {
+     "k": "vf",
+     "q": "Daniel 9 ocurre durante el reinado de Nabucodonosor.",
+     "a": false,
+     "ref": "Daniel 9:1",
+     "x": "Ocurre en el primer año de Darío, el medo."
+    },
+    {
+     "k": "vf",
+     "q": "Después de la visión de Daniel 8, el profeta estuvo enfermo algunos días.",
+     "a": true,
+     "ref": "Daniel 8:27",
+     "x": "La palabra hebrea también puede significar devastado."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántos años duraría la asolación de Jerusalén?",
+     "o": [
+      "Setenta",
+      "Cuatrocientos noventa",
+      "Cuarenta",
+      "Siete"
+     ],
+     "ref": "Daniel 9:2",
+     "x": "El plazo estaba a punto de cumplirse."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 9:3",
+    "t": "Y volví mi rostro al Señor Dios, buscándole en oración y ruego"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "Daniel 9:3",
+    "partes": [
+     "Y volví mi rostro",
+     "al Señor Dios,",
+     "buscándole",
+     "en oración y ruego,",
+     "en ayuno,",
+     "y cilicio, y ceniza"
+    ]
+   }
+  },
+  {
+   "titulo": "Una palabra perdida en la traducción",
+   "texto": [
+    "Daniel usa dos palabras hebreas para visión. Jazón es la visión completa. Maré es la parte específica de las tardes y mañanas, es decir, los 2300 días. Esta diferencia es la clave para entender el capítulo.",
+    "En Daniel 8, Gabriel recibe la orden de explicar la maré, pero Daniel se desmaya y la explicación queda sin terminar.",
+    "En Daniel 9, Gabriel vuelve y le pide que entienda la visión, la maré. La única conclusión razonable es que retoma la explicación de los 2300 días donde la había dejado."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿A qué se refiere la palabra hebrea «maré» en Daniel 8?",
+     "o": [
+      "A las 2300 tardes y mañanas",
+      "A las cuatro bestias del mar",
+      "A la estatua del rey",
+      "Al horno de fuego"
+     ],
+     "ref": "Lección 5, inTerioriza",
+     "x": "Es la parte que quedó sin explicar."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántas veces aparece la palabra «visión» en Daniel?",
+     "o": [
+      "Treinta y dos",
+      "Setenta y siete",
+      "Doce",
+      "Ciento cuarenta"
+     ],
+     "ref": "Lección 5, inTerioriza",
+     "x": "Pero en hebreo no siempre es la misma palabra."
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué quedó incompleta la explicación en Daniel 8?",
+     "o": [
+      "Porque Daniel se desmayó",
+      "Porque llegó el rey",
+      "Porque Gabriel no la sabía",
+      "Porque se hizo de noche"
+     ],
+     "ref": "Lección 5, inTerioriza",
+     "x": "Faltaba justamente la parte del tiempo."
+    },
+    {
+     "k": "v",
+     "text": "___, enseña la ___ a éste",
+     "ans": [
+      "Gabriel",
+      "visión"
+     ],
+     "extra": [
+      "Miguel",
+      "ley"
+     ],
+     "ref": "Daniel 8:16",
+     "x": "La orden seguía en pie diez años después."
+    },
+    {
+     "k": "vf",
+     "q": "Gabriel llega en Daniel 9 a contar una visión que no tiene relación con la anterior.",
+     "a": false,
+     "ref": "Daniel 9:23",
+     "x": "Viene a completar la que había quedado pendiente."
+    },
+    {
+     "k": "vf",
+     "q": "En Daniel 9:23 se le dice a Daniel que es muy amado.",
+     "a": true,
+     "ref": "Daniel 9:23",
+     "x": "La RV1909 lo traduce «varón de deseos»."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué le ordenan a Daniel sobre la visión en Daniel 8:26?",
+     "o": [
+      "Que la guarde",
+      "Que la queme",
+      "Que la olvide",
+      "Que la lea al rey"
+     ],
+     "ref": "Daniel 8:26",
+     "x": "Porque era para muchos días."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 8:16",
+    "t": "Gabriel, enseña la visión a éste"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada término con su significado.",
+    "pares": [
+     [
+      "Jazón",
+      "La visión completa"
+     ],
+     [
+      "Maré",
+      "La parte de las 2300 tardes y mañanas"
+     ],
+     [
+      "Gabriel",
+      "El ángel que vuelve a explicar"
+     ],
+     [
+      "Daniel 8:26",
+      "La visión de la tarde y la mañana es verdadera"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Nueve pistas",
+   "texto": [
+    "Nueve argumentos unen Daniel 8 y 9. La maré vincula a Gabriel con el tiempo, y las dos explicaciones hablan de tiempo. «La visión» indica que es una sola. Gabriel aparece en ambos capítulos.",
+    "Las setenta semanas están determinadas, en hebreo jatak, que significa cortadas. Deben cortarse de un período más largo, que solo puede ser el de los 2300 días.",
+    "El santuario es central en ambos capítulos, los dos comienzan con Medo-Persia, y Daniel 9 da el punto de partida que faltaba. Son pruebas concluyentes."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué significa la palabra hebrea «jatak»?",
+     "o": [
+      "Cortar",
+      "Sumar",
+      "Esconder",
+      "Escribir"
+     ],
+     "ref": "Lección 5, inTerpreta",
+     "x": "Las setenta semanas se cortan de un período mayor."
+    },
+    {
+     "k": "t",
+     "q": "¿De qué período se cortan las setenta semanas?",
+     "o": [
+      "De los 2300 días",
+      "De los 70 años",
+      "De los 40 años",
+      "De los 1000 años"
+     ],
+     "ref": "Lección 5, inTerpreta",
+     "x": "Es el único más largo que aparece en Daniel 8."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué dato que faltaba en Daniel 8 aparece en Daniel 9?",
+     "o": [
+      "El punto de partida",
+      "El nombre del ángel",
+      "El nombre del rey",
+      "El lugar de la visión"
+     ],
+     "ref": "Daniel 9:25",
+     "x": "El decreto para restaurar Jerusalén."
+    },
+    {
+     "k": "t",
+     "q": "¿Con qué imperio comienzan las dos profecías?",
+     "o": [
+      "Medo-Persia",
+      "Babilonia",
+      "Roma",
+      "Grecia"
+     ],
+     "ref": "Lección 5, inTerpreta",
+     "x": "En Daniel 8, es el carnero de dos cuernos."
+    },
+    {
+     "k": "vf",
+     "q": "Gabriel aparece por su nombre en Daniel 7.",
+     "a": false,
+     "ref": "Lección 5, inTerpreta",
+     "x": "Recién se lo nombra en Daniel 8, y vuelve en el 9."
+    },
+    {
+     "k": "vf",
+     "q": "El santuario aparece en la profecía, en la oración de Daniel y en la respuesta.",
+     "a": true,
+     "ref": "Daniel 8:14; 9:17, 24",
+     "x": "Es otro hilo que une los dos capítulos."
+    },
+    {
+     "k": "t",
+     "q": "¿De quién es el decreto que marca el inicio?",
+     "o": [
+      "De Artajerjes",
+      "De Nabucodonosor",
+      "De Augusto",
+      "De Alejandro"
+     ],
+     "ref": "Lección 5, inTerpreta",
+     "x": "Lo vamos a investigar en la lección 7."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 9:24",
+    "t": "Setenta semanas están determinadas sobre tu pueblo"
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "GABRIEL",
+     "VISION",
+     "JATAK",
+     "DECRETO",
+     "SEMANAS",
+     "TIEMPO"
+    ],
+    "ayuda": "Seis pistas para el detective."
+   }
+  },
+  {
+   "titulo": "Cómo estudiar sin perderse",
+   "texto": [
+    "Hay principios que siempre debemos tener en cuenta al interpretar la Biblia.",
+    "Orar para entender, como el salmista que pide: «abre mis ojos», y como aconseja Santiago al que tiene falta de sabiduría.",
+    "Estudiar en contexto, porque Pedro reconoce que hay cosas difíciles de entender. Y comparar pasajes relacionados, con dos o tres testigos, como hizo Jesús camino a Emaús y como hacían los de Berea, que escudriñaban cada día las Escrituras."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué hacían los de Berea con lo que predicaba Pablo?",
+     "o": [
+      "Lo revisaban en las Escrituras",
+      "Lo aceptaban sin pensarlo",
+      "Lo rechazaban de inmediato",
+      "Lo discutían en la plaza"
+     ],
+     "ref": "Hechos 17:11",
+     "x": "Y la Biblia los felicita por eso."
+    },
+    {
+     "k": "v",
+     "text": "___ mis ojos, y miraré las ___ de tu ley.",
+     "ans": [
+      "Abre",
+      "maravillas"
+     ],
+     "extra": [
+      "Cierra",
+      "palabras"
+     ],
+     "ref": "Salmo 119:18",
+     "x": "Una buena oración antes de leer."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué debe hacer quien tiene falta de sabiduría, según Santiago?",
+     "o": [
+      "Pedírsela a Dios",
+      "Pagar a un maestro",
+      "Esperar a ser mayor",
+      "Dejar de preguntar"
+     ],
+     "ref": "Santiago 1:5",
+     "x": "Y Dios la da en abundancia, sin reproches."
+    },
+    {
+     "k": "vf",
+     "q": "Pedro reconoce que en las cartas de Pablo hay cosas difíciles de entender.",
+     "a": true,
+     "ref": "2 Pedro 3:15-16",
+     "x": "Por eso hay que estudiar en contexto."
+    },
+    {
+     "k": "vf",
+     "q": "Para interpretar bien alcanza con leer un versículo aislado.",
+     "a": false,
+     "ref": "2 Timoteo 2:15",
+     "x": "Hace falta mirar el contexto."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué hizo Jesús con los discípulos de Emaús?",
+     "o": [
+      "Les explicó las Escrituras",
+      "Les dio un mapa del reino",
+      "Les mostró el templo",
+      "Les pidió una ofrenda"
+     ],
+     "ref": "Lucas 24:25-27",
+     "x": "Empezó por Moisés y siguió con todos los profetas."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántos testigos pide Deuteronomio 19:15 para confirmar un asunto?",
+     "o": [
+      "Dos o tres",
+      "Uno solo",
+      "Doce",
+      "Setenta"
+     ],
+     "ref": "Deuteronomio 19:15",
+     "x": "Lo mismo vale para comparar pasajes."
+    }
+   ],
+   "versiculo": {
+    "ref": "Salmo 119:18",
+    "t": "Abre mis ojos, y miraré las maravillas de tu ley."
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada texto con la regla que enseña.",
+    "pares": [
+     [
+      "Salmo 119:18",
+      "Orar para entender"
+     ],
+     [
+      "Santiago 1:5",
+      "Pedir sabiduría a Dios"
+     ],
+     [
+      "Hechos 17:11",
+      "Escudriñar cada día"
+     ],
+     [
+      "Deuteronomio 19:15",
+      "Confirmar con dos o tres testigos"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Un Dios real que te ama",
+   "texto": [
+    "Dios escucha y contesta la oración, aunque no siempre según nuestro horario. La demora puede llevarnos a un examen sincero y al arrepentimiento, y quizás ese sea el propósito de Dios.",
+    "Hay una hermosa ironía: después de tantos años, la respuesta llegó en minutos, mientras Daniel todavía oraba. Gabriel tuvo que viajar, porque los ángeles no son omnipresentes. Dios sí lo es, y ama a sus hijos.",
+    "Elena de White escribe que los propósitos de Dios no conocen apuro ni demora. Dios siempre llega justo a tiempo."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Cuándo salió la orden de responder a Daniel?",
+     "o": [
+      "Al principio de su oración",
+      "Al terminar su largo ayuno",
+      "Una semana más tarde",
+      "Cuando regresó al templo"
+     ],
+     "ref": "Daniel 9:23",
+     "x": "Antes de que terminara de pedir."
+    },
+    {
+     "k": "t",
+     "q": "¿A qué hora llegó Gabriel?",
+     "o": [
+      "A la del sacrificio de la tarde",
+      "A la del cambio de guardia",
+      "A la salida del sol",
+      "A la del banquete del rey"
+     ],
+     "ref": "Daniel 9:21",
+     "x": "En Babilonia no había templo, pero Daniel recordaba la hora."
+    },
+    {
+     "k": "v",
+     "text": "Al ___ de tus ruegos salió la ___",
+     "ans": [
+      "principio",
+      "palabra"
+     ],
+     "extra": [
+      "final",
+      "espada"
+     ],
+     "ref": "Daniel 9:23",
+     "x": "Dios ya estaba respondiendo."
+    },
+    {
+     "k": "vf",
+     "q": "Los ángeles están en todas partes al mismo tiempo.",
+     "a": false,
+     "ref": "Lección 5, inVita",
+     "x": "Solo Dios es omnipresente: Gabriel tuvo que viajar."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué estaba confesando Daniel cuando llegó Gabriel?",
+     "o": [
+      "Sus pecados y los del pueblo",
+      "Los pecados del rey Darío",
+      "Los errores de los profetas",
+      "La maldad de Babilonia"
+     ],
+     "ref": "Daniel 9:20",
+     "x": "Seguía hablando en «nosotros»."
+    },
+    {
+     "k": "vf",
+     "q": "Según Elena de White, los propósitos de Dios no conocen apuro ni demora.",
+     "a": true,
+     "ref": "Lección 5, inVita",
+     "x": "Dios siempre llega a tiempo."
+    },
+    {
+     "k": "t",
+     "q": "¿Para qué puede servir la espera?",
+     "o": [
+      "Para examinarnos con honestidad",
+      "Para aprender a no pedir",
+      "Para probar que Dios no oye",
+      "Para buscar otra religión"
+     ],
+     "ref": "Lección 5, inVita",
+     "x": "A Daniel lo llevó a una oración más profunda."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 9:23",
+    "t": "Al principio de tus ruegos salió la palabra"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "Daniel 9:21",
+    "partes": [
+     "Aun estaba hablando en oración,",
+     "y aquel varón Gabriel,",
+     "al cual había visto",
+     "en visión al principio,",
+     "volando con presteza,",
+     "me tocó"
+    ]
+   }
+  },
+  {
+   "titulo": "La oración respondida",
+   "texto": [
+    "Elena de White enseña que la oración perseverante fortalece al que pide. Las respuestas tienen condiciones, como sentir nuestra necesidad, confesar el pecado conocido y arrepentirnos. Entonces Dios contestará.",
+    "En cuanto a la profecía, los 2300 días son el único período de tiempo mencionado en Daniel 8. Por eso las setenta semanas, 490 años apartados para los judíos, deben descontarse de ese período.",
+    "Los dos períodos tienen que comenzar juntos."
+   ],
+   "preguntas": [
+    {
+     "k": "v",
+     "text": "Pedid, y se os ___; buscad, y ___; llamad, y os será abierto.",
+     "ans": [
+      "dará",
+      "hallaréis"
+     ],
+     "extra": [
+      "quitará",
+      "perderéis"
+     ],
+     "ref": "Lucas 11:9",
+     "x": "Una promesa de Jesús."
+    },
+    {
+     "k": "t",
+     "q": "¿A cuántos años equivalen las setenta semanas?",
+     "o": [
+      "490",
+      "70",
+      "2300",
+      "1260"
+     ],
+     "ref": "Lección 5, imPlícate",
+     "x": "Setenta por siete."
+    },
+    {
+     "k": "t",
+     "q": "¿Para qué pueblo fueron apartadas las setenta semanas?",
+     "o": [
+      "El pueblo judío",
+      "El pueblo persa",
+      "El pueblo griego",
+      "El pueblo egipcio"
+     ],
+     "ref": "Daniel 9:24",
+     "x": "«Sobre tu pueblo y sobre tu santa ciudad»."
+    },
+    {
+     "k": "vf",
+     "q": "Hay que ser perfecto para que Dios escuche una oración.",
+     "a": false,
+     "ref": "Lección 5, imPlícate",
+     "x": "Los méritos son de Cristo; a nosotros nos toca reconocer la necesidad."
+    },
+    {
+     "k": "vf",
+     "q": "Las setenta semanas y los 2300 días empiezan al mismo tiempo.",
+     "a": true,
+     "ref": "Lección 5, imPlícate",
+     "x": "Es la clave para calcular las dos profecías."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué logra la oración perseverante?",
+     "o": [
+      "Hace crecer el deseo de recibir",
+      "Cambia el carácter de Dios",
+      "Reemplaza el estudio",
+      "Garantiza respuestas rápidas"
+     ],
+     "ref": "Lección 5, imPlícate",
+     "x": "Nos prepara para lo que Dios quiere dar."
+    },
+    {
+     "k": "t",
+     "q": "¿En qué libro de Elena de White está el capítulo sobre el privilegio de orar?",
+     "o": [
+      "El camino a Cristo",
+      "Patriarcas y profetas",
+      "Los hechos de los apóstoles",
+      "Profetas y reyes"
+     ],
+     "ref": "Lección 5, imPlícate",
+     "x": "El capítulo se llama «El privilegio de la oración»."
+    }
+   ],
+   "versiculo": {
+    "ref": "Lucas 11:9",
+    "t": "Pedid, y se os dará; buscad, y hallaréis; llamad, y os será abierto."
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "ORACION",
+     "ESPERA",
+     "RESPUESTA",
+     "CONFIANZA",
+     "PERDON",
+     "MESIAS"
+    ],
+    "ayuda": "Seis palabras sobre la oración."
+   }
+  }
+ ],
+ "crucigrama": {
+  "alto": 11,
+  "ancho": 8,
+  "palabras": [
+   [
+    "SANTUARIO",
+    2,
+    1,
+    "v",
+    "Tema común de Daniel 8 y 9"
+   ],
+   [
+    "GABRIEL",
+    7,
+    0,
+    "h",
+    "Volvió para completar la explicación"
+   ],
+   [
+    "SEMANAS",
+    2,
+    1,
+    "h",
+    "Son setenta en Daniel 9"
+   ],
+   [
+    "DARIO",
+    5,
+    3,
+    "v",
+    "Rey medo en Daniel 9"
+   ],
+   [
+    "BEREA",
+    6,
+    5,
+    "v",
+    "Allí revisaban las Escrituras cada día"
+   ],
+   [
+    "AMADO",
+    0,
+    4,
+    "v",
+    "Así llamó el cielo a Daniel"
+   ],
+   [
+    "JATAK",
+    1,
+    6,
+    "v",
+    "Significa cortar"
+   ],
+   [
+    "MARE",
+    10,
+    4,
+    "h",
+    "Palabra hebrea para la visión de las 2300 tardes"
+   ]
+  ]
+ },
+ "debate": [
+  "¿Qué parte de la visión de Daniel 8 quedó sin explicar, y cómo lo sobrellevó Daniel?",
+  "¿Qué parte de Daniel 8 se relaciona con la oración de Daniel 9?",
+  "¿Cómo manejás las preguntas sin respuesta, y qué tan constante sos en el estudio de la Biblia?"
+ ]
+}

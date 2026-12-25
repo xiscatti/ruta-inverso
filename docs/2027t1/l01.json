@@ -1,0 +1,703 @@
+{
+ "n": 1,
+ "titulo": "El propósito de la profecía",
+ "pasaje": "Daniel 1 y 2",
+ "gancho": "La profecía revela el carácter y la verdad de Dios. Empieza con un rey pagano y un sueño.",
+ "dias": [
+  {
+   "titulo": "Daniel en Babilonia",
+   "texto": [
+    "Hacia el año 605 antes de Cristo, Nabucodonosor llevó cautivo a Daniel. Estos relatos son históricamente ciertos y proféticamente importantes. El cautiverio fue consecuencia de la desobediencia de Judá, que rechazó las advertencias de Jeremías y confió en Egipto.",
+    "Daniel fue el primer profeta cuyo mensaje se centró en los acontecimientos del tiempo del fin, y no en los de su propia época.",
+    "Dios no le dio el primer sueño profético a Daniel, sino a un rey pagano. Así el mensaje llegó hasta el centro mismo del poder."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Quién llevó cautivo a Daniel a Babilonia?",
+     "o": [
+      "Nabucodonosor",
+      "Ciro el persa",
+      "Alejandro Magno",
+      "El faraón de Egipto"
+     ],
+     "ref": "Daniel 1:1-6",
+     "x": "Fue alrededor del 605 a. C., cuando Daniel era todavía muy joven."
+    },
+    {
+     "k": "t",
+     "q": "¿En qué potencia confiaron los líderes de Judá a pesar de las advertencias?",
+     "o": [
+      "Egipto",
+      "Persia",
+      "Grecia",
+      "Roma"
+     ],
+     "ref": "Jeremías 27:12-17",
+     "x": "Jeremías les pedía otra cosa, pero no lo escucharon."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién era Bel Marduk?",
+     "o": [
+      "El dios protector de Babilonia",
+      "El jefe de los eunucos del rey",
+      "Un general del ejército persa",
+      "El arquitecto de los jardines"
+     ],
+     "ref": "Lección 1, introducción",
+     "x": "Los babilonios le atribuían la creación, la justicia y las tormentas."
+    },
+    {
+     "k": "vf",
+     "q": "El sueño del capítulo 2 lo tuvo Daniel y se lo contó al rey.",
+     "a": false,
+     "ref": "Daniel 2:1",
+     "x": "Lo tuvo Nabucodonosor, un rey pagano. Dios también quería hablarle a él."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué profeta había advertido a Judá antes de la invasión?",
+     "o": [
+      "Jeremías",
+      "Malaquías",
+      "Jonás",
+      "Zacarías"
+     ],
+     "ref": "Jeremías 27:12-17",
+     "x": "Su mensaje fue rechazado durante años."
+    },
+    {
+     "k": "vf",
+     "q": "Daniel fue el primer profeta centrado en los sucesos del tiempo del fin.",
+     "a": true,
+     "ref": "Lección 1, introducción",
+     "x": "Los profetas anteriores se ocuparon sobre todo de su propia época."
+    },
+    {
+     "k": "v",
+     "text": "Mas hay un ___ en los cielos, el cual revela los ___",
+     "ans": [
+      "Dios",
+      "misterios"
+     ],
+     "extra": [
+      "rey",
+      "reinos"
+     ],
+     "ref": "Daniel 2:28",
+     "x": "Daniel no se atribuyó el mérito: señaló a Dios."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 2:28",
+    "t": "Mas hay un Dios en los cielos, el cual revela los misterios"
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "DANIEL",
+     "BABILONIA",
+     "JUDA",
+     "JEREMIAS",
+     "MARDUK",
+     "SUEÑO"
+    ],
+    "ayuda": "Seis nombres para entrar en la historia."
+   }
+  },
+  {
+   "titulo": "La mesa del rey",
+   "texto": [
+    "Los cautivos vieron una ciudad admirable: murallas enormes, puertas decoradas, el Éufrates y los Jardines Colgantes. El rey quería convencerlos de la superioridad de Babilonia, y de que Bel Marduk era más poderoso que el Dios de Israel.",
+    "Por eso los educó y los alimentó con la comida de su propia mesa.",
+    "La verdadera prueba no era la dieta, sino la obediencia a Dios. Daniel y sus tres compañeros decidieron no transigir. Se propuso no contaminarse con la comida ni con el vino del rey."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué río atravesaba la ciudad de Babilonia?",
+     "o": [
+      "El Éufrates",
+      "El Jordán",
+      "El Nilo",
+      "El Tíber"
+     ],
+     "ref": "Lección 1, inTerioriza",
+     "x": "La ciudad estaba construida a ambos lados."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuál era el tema de fondo cuando Daniel rechazó la comida del rey?",
+     "o": [
+      "A quién iba a obedecer",
+      "Bajar de peso rápido",
+      "Ahorrarle gastos al rey",
+      "Llamar la atención"
+     ],
+     "ref": "Daniel 1:8",
+     "x": "La comida era la prueba visible de una lealtad más profunda."
+    },
+    {
+     "k": "vf",
+     "q": "Los cautivos jóvenes fueron encerrados en calabozos y pasaron hambre.",
+     "a": false,
+     "ref": "Daniel 1:3-5",
+     "x": "Al contrario: los alojaron y alimentaron muy bien, para ganárselos."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántos compañeros se sumaron a la decisión de Daniel?",
+     "o": [
+      "Tres",
+      "Uno",
+      "Siete",
+      "Doce"
+     ],
+     "ref": "Daniel 1:6-8",
+     "x": "Ananías, Misael y Azarías."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué quería demostrar Nabucodonosor al educar a los cautivos?",
+     "o": [
+      "Que su cultura era superior",
+      "Que respetaba todas las religiones",
+      "Que necesitaba soldados",
+      "Que admiraba a Jeremías"
+     ],
+     "ref": "Daniel 1:3-5",
+     "x": "Y, de paso, que Marduk era más fuerte que el Dios de Israel."
+    },
+    {
+     "k": "v",
+     "text": "Y Daniel ___ en su corazón de no ___",
+     "ans": [
+      "propuso",
+      "contaminarse"
+     ],
+     "extra": [
+      "dudó",
+      "quejarse"
+     ],
+     "ref": "Daniel 1:8",
+     "x": "La decisión vino antes que la presión."
+    },
+    {
+     "k": "vf",
+     "q": "Las murallas de Babilonia tenían fosos de defensa.",
+     "a": true,
+     "ref": "Lección 1, inTerioriza",
+     "x": "Había uno seco y otro con agua."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 1:8",
+    "t": "Y Daniel propuso en su corazón de no contaminarse en la ración de la comida del rey"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "Daniel 1:8",
+    "partes": [
+     "Y Daniel propuso",
+     "en su corazón",
+     "de no contaminarse",
+     "en la ración",
+     "de la comida del rey,",
+     "ni en el vino de su beber"
+    ]
+   }
+  },
+  {
+   "titulo": "La jugada sorpresa de Dios",
+   "texto": [
+    "Solo un poder sobrenatural podía explicar que Daniel conociera los pensamientos del rey. Ni los sabios ni los astrólogos pudieron hacerlo.",
+    "La profecía tiene cuatro propósitos. Demostrar que Dios es el único Dios verdadero. Responder a las grandes preguntas de la vida, como qué vendría después de Babilonia. Mostrar que Dios quita y pone reyes. Y dar esperanza, con un reino eterno que nunca será destruido.",
+    "Revelar el futuro sin revelar a Dios solo produciría desesperación."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué exigió el rey a sus sabios?",
+     "o": [
+      "Que le dijeran el sueño sin contárselo",
+      "Que le construyeran una estatua de oro",
+      "Que le trajeran a Daniel encadenado",
+      "Que predijeran la próxima cosecha"
+     ],
+     "ref": "Daniel 2:5-11",
+     "x": "Así podía saber si la interpretación venía de verdad de los dioses."
+    },
+    {
+     "k": "vf",
+     "q": "Daniel también le dijo al rey qué estaba pensando antes de dormirse.",
+     "a": true,
+     "ref": "Daniel 2:29",
+     "x": "Solo una fuente sobrenatural podía saber eso."
+    },
+    {
+     "k": "v",
+     "text": "___ reyes, y ___ reyes: da la sabiduría a los sabios",
+     "ans": [
+      "quita",
+      "pone"
+     ],
+     "extra": [
+      "busca",
+      "teme"
+     ],
+     "ref": "Daniel 2:21",
+     "x": "El verdadero poder no estaba en el trono de Babilonia."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué provoca revelar el futuro sin revelar a Dios?",
+     "o": [
+      "Desesperanza",
+      "Alegría",
+      "Sabiduría",
+      "Obediencia"
+     ],
+     "ref": "Lección 1, inTerpreta",
+     "x": "Por eso Daniel habla primero de Dios y después del sueño."
+    },
+    {
+     "k": "vf",
+     "q": "Los astrólogos de Babilonia descubrieron una parte del sueño.",
+     "a": false,
+     "ref": "Daniel 2:27",
+     "x": "Ni sabios, ni magos, ni adivinos pudieron decir nada."
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo es el reino final que anuncia Daniel 2?",
+     "o": [
+      "Eterno, jamás será destruido",
+      "Poderoso, dura mil quinientos años",
+      "Humano, gobernado por Persia",
+      "Secreto, solo para reyes"
+     ],
+     "ref": "Daniel 2:44",
+     "x": "Ahí está la esperanza de toda la profecía."
+    },
+    {
+     "k": "t",
+     "q": "¿A qué se parece el papel de Daniel en la corte?",
+     "o": [
+      "A la misión de la iglesia hoy",
+      "Al trabajo de un político",
+      "A la tarea de un soldado",
+      "A la vida de un artista"
+     ],
+     "ref": "Lección 1, inTerpreta",
+     "x": "Hablar de Dios en una cultura que no lo conoce."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 2:21",
+    "t": "Quita reyes, y pone reyes"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada razón de la profecía con su idea.",
+    "pares": [
+     [
+      "Un solo Dios",
+      "Predice la historia sin equivocarse"
+     ],
+     [
+      "Grandes preguntas",
+      "Responde qué vendrá después"
+     ],
+     [
+      "Poder real",
+      "Él quita reyes y pone reyes"
+     ],
+     [
+      "Esperanza",
+      "Un reino que no será destruido"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "¿Cómo es este Dios?",
+   "texto": [
+    "Daniel y otros textos de la Biblia nos muestran tres aspectos del carácter de Dios.",
+    "Primero, conoce el futuro: lo anuncia desde el principio, según Isaías 46, y Jesús lo decía antes de que sucediera para que creyéramos. Segundo, su poder y su justicia son supremos, como reconocen Daniel 2 y Daniel 4.",
+    "Tercero, ofrece una esperanza eterna: Jesús fue a preparar un lugar y volverá, y los muertos en Cristo resucitarán."
+   ],
+   "preguntas": [
+    {
+     "k": "v",
+     "text": "Y ahora os lo he ___ antes que se haga; para que cuando se hiciere, ___.",
+     "ans": [
+      "dicho",
+      "creáis"
+     ],
+     "extra": [
+      "escondido",
+      "huyáis"
+     ],
+     "ref": "Juan 14:29",
+     "x": "La profecía cumplida fortalece la fe."
+    },
+    {
+     "k": "t",
+     "q": "Según Juan 14:29, ¿para qué avisaba Jesús las cosas de antemano?",
+     "o": [
+      "Para que creyeran",
+      "Para que se asustaran",
+      "Para que huyeran",
+      "Para que discutieran"
+     ],
+     "ref": "Juan 14:29",
+     "x": "La profecía apunta a la confianza, no a la curiosidad."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué fue a preparar Jesús, según Juan 14?",
+     "o": [
+      "Un lugar para nosotros",
+      "Un ejército de ángeles",
+      "Un nuevo templo judío",
+      "Un juicio para Roma"
+     ],
+     "ref": "Juan 14:2",
+     "x": "Y prometió volver a buscarnos."
+    },
+    {
+     "k": "vf",
+     "q": "Isaías 46 dice que hay otros dioses parecidos a Dios.",
+     "a": false,
+     "ref": "Isaías 46:9",
+     "x": "«No hay más Dios, y nada hay a mí semejante»."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué esperanza describe 1 Tesalonicenses 4:13-18?",
+     "o": [
+      "La resurrección y el reencuentro",
+      "La reconstrucción de Babilonia",
+      "El regreso de los reyes de Judá",
+      "Una vida larga en esta tierra"
+     ],
+     "ref": "1 Tesalonicenses 4:13-18",
+     "x": "Pablo lo escribió para consolar a quienes habían perdido a alguien."
+    },
+    {
+     "k": "vf",
+     "q": "En Daniel 2:20-22, Daniel alaba a Dios por su sabiduría y su poder.",
+     "a": true,
+     "ref": "Daniel 2:20-22",
+     "x": "Antes de ir al rey con la respuesta, se detuvo a agradecer."
+    },
+    {
+     "k": "v",
+     "text": "El revela lo ___ y lo escondido: conoce lo que está en ___",
+     "ans": [
+      "profundo",
+      "tinieblas"
+     ],
+     "extra": [
+      "simple",
+      "palacios"
+     ],
+     "ref": "Daniel 2:22",
+     "x": "Nada queda oculto para él."
+    }
+   ],
+   "versiculo": {
+    "ref": "Isaías 46:9-10",
+    "t": "Anuncio lo por venir desde el principio"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada texto con lo que muestra de Dios.",
+    "pares": [
+     [
+      "Isaías 46:9-10",
+      "Anuncia el futuro desde el principio"
+     ],
+     [
+      "Daniel 4:35",
+      "Nadie puede detener su mano"
+     ],
+     [
+      "Juan 14:3",
+      "Vendrá otra vez a buscarnos"
+     ],
+     [
+      "1 Tesalonicenses 4:16",
+      "Los muertos en Cristo resucitarán"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "La restauración definitiva",
+   "texto": [
+    "La estatua tenía cabeza de oro, pecho de plata, vientre de bronce, piernas de hierro y pies de hierro y barro. El punto culminante del sueño es la piedra, símbolo del reino eterno de Dios.",
+    "Si el mensaje era verdadero, Nabucodonosor debía cambiar su manera de vivir. Lo mismo vale para nosotros.",
+    "Jesús volverá con toda certeza. Es triste que algunos creyentes se hayan vuelto indiferentes a esa esperanza."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué destruye la estatua en el sueño?",
+     "o": [
+      "Una piedra no cortada con manos",
+      "Un rayo que cae del cielo",
+      "Un ejército del oriente",
+      "Un terremoto en Babilonia"
+     ],
+     "ref": "Daniel 2:34",
+     "x": "Representa el reino eterno de Dios."
+    },
+    {
+     "k": "t",
+     "q": "¿De qué material era la cabeza de la estatua?",
+     "o": [
+      "Oro",
+      "Plata",
+      "Bronce",
+      "Hierro"
+     ],
+     "ref": "Daniel 2:32",
+     "x": "Daniel le dijo al rey: «Tú eres aquella cabeza de oro»."
+    },
+    {
+     "k": "vf",
+     "q": "Lo más importante del sueño es el valor de los metales.",
+     "a": false,
+     "ref": "Daniel 2:44-45",
+     "x": "El punto culminante es el reino eterno."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué debía aceptar Nabucodonosor después del sueño?",
+     "o": [
+      "Que había un Rey mayor que él",
+      "Que Babilonia duraría siempre",
+      "Que Daniel sería rey",
+      "Que debía atacar Egipto"
+     ],
+     "ref": "Daniel 2:44-47",
+     "x": "Un Rey que juzga también a los reyes."
+    },
+    {
+     "k": "v",
+     "text": "levantará el Dios del cielo un ___ que nunca jamás se ___",
+     "ans": [
+      "reino",
+      "corromperá"
+     ],
+     "extra": [
+      "templo",
+      "olvidará"
+     ],
+     "ref": "Daniel 2:44",
+     "x": "Todos los demás imperios tuvieron fecha de vencimiento."
+    },
+    {
+     "k": "vf",
+     "q": "Daniel le aseguró al rey que el sueño era verdadero y su interpretación, fiel.",
+     "a": true,
+     "ref": "Daniel 2:45",
+     "x": "No lo presentó como una opinión."
+    },
+    {
+     "k": "t",
+     "q": "¿A qué acontecimiento apunta la Piedra?",
+     "o": [
+      "La segunda venida de Jesús",
+      "La caída de Jerusalén",
+      "El regreso del exilio",
+      "La construcción del templo"
+     ],
+     "ref": "Daniel 2:44-45",
+     "x": "El Juez pondrá las cosas en orden y el Rey recuperará la tierra."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 2:44",
+    "t": "Levantará el Dios del cielo un reino que nunca jamás se corromperá"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "linea",
+    "ayuda": "Ordená los materiales de la estatua, de la cabeza a los pies.",
+    "partes": [
+     "Oro",
+     "Plata",
+     "Bronce",
+     "Hierro",
+     "Hierro mezclado con barro"
+    ]
+   }
+  },
+  {
+   "titulo": "Fieles en lo pequeño",
+   "texto": [
+    "Elena de White advierte que la primera concesión puede llevar a otras, hasta cortar la relación con Dios. Daniel valoraba la aprobación de Dios más que el favor del rey y que su propia vida.",
+    "Dios respalda a los que obedecen y puede vencer cualquier obstáculo. La fuerza de las naciones y de las personas está en su fidelidad al propósito de Dios.",
+    "La vida eterna vale infinitamente más que cualquier sacrificio que hagamos por ella."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué valoraba Daniel por encima del favor del rey?",
+     "o": [
+      "La aprobación de Dios",
+      "El respeto de los sabios",
+      "Un cargo en la corte",
+      "La fama en Jerusalén"
+     ],
+     "ref": "Lección 1, imPlícate",
+     "x": "Incluso por encima de su propia vida."
+    },
+    {
+     "k": "vf",
+     "q": "Los jóvenes hebreos buscaban destacarse y ser distintos por gusto.",
+     "a": false,
+     "ref": "Lección 1, imPlícate",
+     "x": "No buscaban llamar la atención; solo no querían deshonrar a Dios."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué riesgo tiene ceder en asuntos pequeños?",
+     "o": [
+      "Lleva a ceder en los grandes",
+      "Hace perder a los amigos",
+      "Impide estudiar con calma",
+      "No tiene ningún riesgo real"
+     ],
+     "ref": "Lección 1, imPlícate",
+     "x": "Las grandes caídas suelen empezar con concesiones mínimas."
+    },
+    {
+     "k": "t",
+     "q": "¿En qué está la fuerza de una persona?",
+     "o": [
+      "En su fidelidad al propósito de Dios",
+      "En los recursos que consigue",
+      "En las oportunidades que tiene",
+      "En la educación que recibe"
+     ],
+     "ref": "Lección 1, imPlícate",
+     "x": "Lo mismo vale para las naciones."
+    },
+    {
+     "k": "vf",
+     "q": "Dios coopera con quienes se proponen hacer su voluntad.",
+     "a": true,
+     "ref": "Lección 1, imPlícate",
+     "x": "Lo hace por medio de su Espíritu."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué libro de Elena de White relata la historia de Daniel en la corte?",
+     "o": [
+      "Profetas y reyes",
+      "El camino a Cristo",
+      "La educación",
+      "El Deseado de todas las gentes"
+     ],
+     "ref": "Lección 1, imPlícate",
+     "x": "Los capítulos 39 y 40 amplían Daniel 1 y 2."
+    },
+    {
+     "k": "vf",
+     "q": "El propósito principal de la profecía es revelar el carácter de Dios.",
+     "a": true,
+     "ref": "Lección 1, inQuiere",
+     "x": "Conocer el futuro es secundario: lo central es conocerlo a él."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 2:22",
+    "t": "Conoce lo que está en tinieblas, y la luz mora con él"
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "FIDELIDAD",
+     "CORAZON",
+     "DECISION",
+     "VALOR",
+     "LUZ",
+     "ESPIRITU"
+    ],
+    "ayuda": "Seis palabras sobre la fidelidad."
+   }
+  }
+ ],
+ "crucigrama": {
+  "alto": 9,
+  "ancho": 10,
+  "palabras": [
+   [
+    "JEREMIAS",
+    0,
+    2,
+    "v",
+    "Profeta que advirtió a Judá"
+   ],
+   [
+    "EUFRATES",
+    3,
+    2,
+    "h",
+    "Río que cruzaba Babilonia"
+   ],
+   [
+    "EGIPTO",
+    3,
+    8,
+    "v",
+    "Potencia en la que confió Judá"
+   ],
+   [
+    "DANIEL",
+    2,
+    6,
+    "v",
+    "Joven cautivo que interpretó el sueño"
+   ],
+   [
+    "PIEDRA",
+    1,
+    0,
+    "h",
+    "Destruyó la estatua del sueño"
+   ],
+   [
+    "REINO",
+    5,
+    0,
+    "h",
+    "El de Dios nunca será destruido"
+   ],
+   [
+    "ORO",
+    5,
+    4,
+    "v",
+    "Material de la cabeza de la estatua"
+   ],
+   [
+    "MARDUK",
+    3,
+    0,
+    "v",
+    "Dios protector de Babilonia"
+   ]
+  ]
+ },
+ "debate": [
+  "Daniel 1:1-9: ¿qué desafíos a su fe y a sus valores enfrentó Daniel, y cuáles enfrentamos nosotros?",
+  "Daniel 2:26-28: ¿cómo compartir la verdad en una cultura que le es hostil?",
+  "Daniel 2:19-23 y Juan 14:29: ¿cuál es el propósito principal de la profecía?"
+ ]
+}

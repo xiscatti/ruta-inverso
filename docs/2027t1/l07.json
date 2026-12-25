@@ -1,0 +1,705 @@
+{
+ "n": 7,
+ "titulo": "Jesús, justo a tiempo",
+ "pasaje": "Daniel 9:24-27",
+ "gancho": "El momento del bautismo y de la muerte del Mesías estaba claramente predicho en Daniel 9.",
+ "dias": [
+  {
+   "titulo": "Dios se hizo uno de nosotros",
+   "texto": [
+    "Que Dios se hiciera hombre y muriera para salvarnos es el acontecimiento más singular de la historia. Los sabios de Babilonia decían que los dioses no viven con los hombres. La encarnación desafía ese sentido común.",
+    "El Antiguo Testamento tiene unas cuarenta profecías mesiánicas claras, y entre cuatrocientas y quinientas alusiones más.",
+    "Jesús anunció que el tiempo se había cumplido, y Pablo habló del cumplimiento del tiempo. Las profecías incluían entonces fechas específicas. La línea de tiempo de Daniel deja la identidad de Jesús fuera de toda duda."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué dijeron los sabios de Babilonia sobre los dioses?",
+     "o": [
+      "Que no viven con los hombres",
+      "Que hablan todos los días",
+      "Que cenan con los reyes",
+      "Que nacen en establos"
+     ],
+     "ref": "Daniel 2:11",
+     "x": "Jesús demuestra lo contrario."
+    },
+    {
+     "k": "v",
+     "text": "Y aquel Verbo fue hecho ___, y ___ entre nosotros",
+     "ans": [
+      "carne",
+      "habitó"
+     ],
+     "extra": [
+      "luz",
+      "pasó"
+     ],
+     "ref": "Juan 1:14",
+     "x": "Es la encarnación, el tema central de esta introducción."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántas profecías claras sobre el Mesías hay en el Antiguo Testamento?",
+     "o": [
+      "Unas cuarenta",
+      "Unas cuatro",
+      "Unas dos mil",
+      "Ninguna clara"
+     ],
+     "ref": "Lección 7, introducción",
+     "x": "Y además, cientos de alusiones."
+    },
+    {
+     "k": "t",
+     "q": "Según Hebreos 2:14, ¿a quién vino a destruir Jesús por medio de su muerte?",
+     "o": [
+      "Al diablo",
+      "Al César",
+      "A Herodes",
+      "A Pilato"
+     ],
+     "ref": "Hebreos 2:14",
+     "x": "Para eso participó de nuestra carne."
+    },
+    {
+     "k": "vf",
+     "q": "Cristo dejó de ser humano para siempre cuando volvió al cielo.",
+     "a": false,
+     "ref": "Lección 7, introducción",
+     "x": "Elena de White dice que ese lazo con nosotros nunca se romperá."
+    },
+    {
+     "k": "vf",
+     "q": "Jesús comenzó a predicar diciendo que el tiempo se había cumplido.",
+     "a": true,
+     "ref": "Marcos 1:15",
+     "x": "Tenía en mente la profecía de Daniel."
+    },
+    {
+     "k": "t",
+     "q": "¿A quién buscó Dios en el jardín, en Génesis 3?",
+     "o": [
+      "A Adán y Eva",
+      "A Caín y Abel",
+      "A Noé y su familia",
+      "A Abraham y Sara"
+     ],
+     "ref": "Génesis 3:8-9",
+     "x": "Desde siempre es él quien toma la iniciativa."
+    }
+   ],
+   "versiculo": {
+    "ref": "Juan 1:14",
+    "t": "Y aquel Verbo fue hecho carne, y habitó entre nosotros"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "Gálatas 4:4",
+    "partes": [
+     "Mas venido",
+     "el cumplimiento del tiempo,",
+     "Dios envió su Hijo,",
+     "hecho de mujer,",
+     "hecho súbdito a la ley"
+    ]
+   }
+  },
+  {
+   "titulo": "Una historia contada dos veces",
+   "texto": [
+    "La profecía de las setenta semanas está unida a la de los 2300 días y a la venida del Mesías. No hay que esperar un orden cronológico estricto. Los hebreos resumían y después ampliaban, como en Génesis 1 y 2.",
+    "El versículo 24 da el propósito de las setenta semanas. El 25 las divide en siete, para reconstruir Jerusalén, y sesenta y dos más hasta el Mesías Príncipe. El 26 une su muerte con la destrucción de la ciudad.",
+    "El 27 agrega que confirma el pacto, y que a mitad de la semana cesan los sacrificios."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Cuántas semanas hay desde el decreto hasta el Mesías?",
+     "o": [
+      "Sesenta y nueve",
+      "Setenta",
+      "Sesenta y dos",
+      "Siete"
+     ],
+     "ref": "Daniel 9:25",
+     "x": "Siete más sesenta y dos."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué se haría durante las primeras siete semanas?",
+     "o": [
+      "Reconstruir la ciudad y el muro",
+      "Coronar al Mesías en el templo",
+      "Conquistar toda Babilonia",
+      "Escribir los Salmos"
+     ],
+     "ref": "Daniel 9:25",
+     "x": "«En tiempos angustiosos»."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué cesaría a la mitad de la última semana?",
+     "o": [
+      "El sacrificio y la ofrenda",
+      "La lluvia y el rocío",
+      "La guerra y el hambre",
+      "El trabajo y el comercio"
+     ],
+     "ref": "Daniel 9:27",
+     "x": "La muerte de Jesús cumplió lo que los sacrificios anunciaban."
+    },
+    {
+     "k": "vf",
+     "q": "Daniel 9:26 dice que el Mesías moriría por su propia culpa.",
+     "a": false,
+     "ref": "Daniel 9:26",
+     "x": "Dice «y no por sí»."
+    },
+    {
+     "k": "vf",
+     "q": "Génesis 1 y 2 son un ejemplo de contar algo y después ampliarlo.",
+     "a": true,
+     "ref": "Lección 7, inTerioriza",
+     "x": "Era una costumbre hebrea."
+    },
+    {
+     "k": "v",
+     "text": "hasta el ___ Príncipe, habrá siete semanas, y sesenta y ___ semanas",
+     "ans": [
+      "Mesías",
+      "dos"
+     ],
+     "extra": [
+      "templo",
+      "nueve"
+     ],
+     "ref": "Daniel 9:25",
+     "x": "Una de las pocas veces que el Antiguo Testamento usa ese título."
+    },
+    {
+     "k": "t",
+     "q": "¿Con qué otro acontecimiento relaciona Daniel 9:26 la muerte del Mesías?",
+     "o": [
+      "Con la destrucción de Jerusalén",
+      "Con la caída de Persia",
+      "Con el diluvio de Noé",
+      "Con la Reforma protestante"
+     ],
+     "ref": "Daniel 9:26",
+     "x": "Jesús lloró por la ciudad que lo rechazaba."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 9:25",
+    "t": "Hasta el Mesías Príncipe, habrá siete semanas, y sesenta y dos semanas"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada versículo de Daniel 9 con su contenido.",
+    "pares": [
+     [
+      "Versículo 24",
+      "Para qué son las setenta semanas"
+     ],
+     [
+      "Versículo 25",
+      "Desde el decreto hasta el Mesías"
+     ],
+     [
+      "Versículo 26",
+      "Se quitará la vida al Mesías"
+     ],
+     [
+      "Versículo 27",
+      "A la mitad de la semana cesa el sacrificio"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "¿Qué decreto?",
+   "texto": [
+    "Hubo cuatro decretos. El de Ciro, hacia 538 antes de Cristo; el de Darío, hacia 520; el de Artajerjes a Esdras, en 457; y el del mismo rey a Nehemías, en 445 o 444.",
+    "El de 457 da comienzo a las setenta semanas. Los anteriores se limitaban al templo. Este implica reconstruir la ciudad, porque restablece el gobierno civil con jueces y castigos, y reconoce el culto del templo con exención de impuestos.",
+    "El de Nehemías parece reparar muros ya construidos. Y el de 457 tiene la fecha más clara."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿En qué año fue el decreto que inicia la cuenta?",
+     "o": [
+      "457 a. C.",
+      "538 a. C.",
+      "605 a. C.",
+      "27 d. C."
+     ],
+     "ref": "Esdras 7",
+     "x": "El séptimo año de Artajerjes."
+    },
+    {
+     "k": "t",
+     "q": "¿A quién le dio Artajerjes ese decreto?",
+     "o": [
+      "A Esdras",
+      "A Nehemías",
+      "A Daniel",
+      "A Zorobabel"
+     ],
+     "ref": "Esdras 7:11-26",
+     "x": "Era sacerdote y escriba."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué autorizaba el decreto de 457 que los anteriores no?",
+     "o": [
+      "Gobierno civil propio",
+      "Un nuevo ejército",
+      "Otro idioma oficial",
+      "Un viaje a Egipto"
+     ],
+     "ref": "Esdras 7:25-26",
+     "x": "Con jueces y autoridad para castigar."
+    },
+    {
+     "k": "vf",
+     "q": "El decreto de Ciro se dio para reparar los muros de la ciudad.",
+     "a": false,
+     "ref": "Esdras 1:2-4",
+     "x": "Era para volver y reconstruir el templo."
+    },
+    {
+     "k": "vf",
+     "q": "Isaías había mencionado a Ciro por su nombre.",
+     "a": true,
+     "ref": "Isaías 44-45",
+     "x": "Mucho antes de que naciera."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué reparó Nehemías?",
+     "o": [
+      "Los muros y las puertas",
+      "El arca del pacto",
+      "Los jardines del rey",
+      "Los caminos de Persia"
+     ],
+     "ref": "Nehemías 2:7-8",
+     "x": "Con cartas del mismo Artajerjes."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántos decretos persas hubo sobre el regreso y la reconstrucción?",
+     "o": [
+      "Cuatro",
+      "Uno",
+      "Siete",
+      "Diez"
+     ],
+     "ref": "Lección 7, inTerpreta",
+     "x": "Todos relacionados con el regreso de los judíos."
+    }
+   ],
+   "versiculo": {
+    "ref": "Esdras 7:13",
+    "t": "Por mí es dado mandamiento"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "linea",
+    "ayuda": "Ordená los cuatro decretos.",
+    "partes": [
+     "Ciro permite reconstruir el templo",
+     "Darío confirma la orden de Ciro",
+     "Artajerjes autoriza a Esdras",
+     "Artajerjes autoriza a Nehemías"
+    ]
+   }
+  },
+  {
+   "titulo": "Leer los tiempos",
+   "texto": [
+    "Frente a los tiempos de Dios, la Biblia muestra tres situaciones.",
+    "Los que supieron discernirlos, como los hijos de Isacar, y los creyentes a quienes Pablo llama a velar. Los que no los entendieron, como el pueblo en días de Jeremías, y los fariseos, que leían el cielo pero no las señales.",
+    "Y los tiempos que Dios no reveló, como el día y la hora de la venida de Jesús. Es importante entender los tiempos de Dios, pero algunos permanecen ocultos."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué tribu era conocida por entender los tiempos?",
+     "o": [
+      "Isacar",
+      "Dan",
+      "Benjamín",
+      "Leví"
+     ],
+     "ref": "1 Crónicas 12:32",
+     "x": "Y sabían qué debía hacer Israel."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué sabían interpretar los fariseos, según Mateo 16?",
+     "o": [
+      "El aspecto del cielo",
+      "Los sueños del rey",
+      "Las leyes romanas",
+      "Los mapas de Judea"
+     ],
+     "ref": "Mateo 16:1-4",
+     "x": "Pero no reconocieron al Mesías."
+    },
+    {
+     "k": "v",
+     "text": "No toca a ___ saber los tiempos o las sazones que el ___ puso en su sola potestad",
+     "ans": [
+      "vosotros",
+      "Padre"
+     ],
+     "extra": [
+      "ellos",
+      "rey"
+     ],
+     "ref": "Hechos 1:7",
+     "x": "Se lo dijo Jesús justo antes de subir al cielo."
+    },
+    {
+     "k": "vf",
+     "q": "Marcos 13:32 dice que los ángeles conocen la fecha de la venida.",
+     "a": false,
+     "ref": "Marcos 13:32",
+     "x": "Solo el Padre la conoce."
+    },
+    {
+     "k": "vf",
+     "q": "En Jeremías 8:7 las aves conocen su tiempo mejor que el pueblo de Dios.",
+     "a": true,
+     "ref": "Jeremías 8:7",
+     "x": "Es un ejemplo de no discernir los tiempos."
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo vendrá el día del Señor para los que duermen, según 1 Tesalonicenses 5?",
+     "o": [
+      "Como ladrón en la noche",
+      "Como lluvia en primavera",
+      "Como un desfile anunciado",
+      "Como una carta esperada"
+     ],
+     "ref": "1 Tesalonicenses 5:2",
+     "x": "Pero los hijos del día están despiertos."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué preguntaron los discípulos en Hechos 1:6?",
+     "o": [
+      "Si restauraría el reino a Israel",
+      "Si volvería al día siguiente",
+      "Si podían quedarse con él",
+      "Si había que ir a Roma"
+     ],
+     "ref": "Hechos 1:6",
+     "x": "Jesús cambió el tema hacia la misión."
+    }
+   ],
+   "versiculo": {
+    "ref": "Hechos 1:7",
+    "t": "No toca a vosotros saber los tiempos o las sazones que el Padre puso en su sola potestad"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada texto con su mensaje.",
+    "pares": [
+     [
+      "1 Crónicas 12:32",
+      "Los de Isacar entendían los tiempos"
+     ],
+     [
+      "Mateo 16:3",
+      "Leen el cielo, pero no las señales"
+     ],
+     [
+      "Marcos 13:32",
+      "Nadie sabe el día ni la hora"
+     ],
+     [
+      "Jeremías 8:7",
+      "Hasta la cigüeña conoce su tiempo"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "La cuenta que cierra",
+   "texto": [
+    "Sesenta y nueve semanas son 483 días proféticos, es decir, 483 años. Desde 457 antes de Cristo, y corrigiendo un año porque no existe el año cero, llegamos al año 27.",
+    "Ese año Jesús fue bautizado y ungido por el Espíritu. Lucas lo ubica en el año quince de Tiberio, contado desde que comenzó a gobernar junto a Augusto, en el año 12.",
+    "Pilato, Herodes Antipas y Felipe gobernaban en esa época. La fecha tiene una sólida base histórica: Jesús vino en el momento justo."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Cuántos años son sesenta y nueve semanas proféticas?",
+     "o": [
+      "483",
+      "490",
+      "69",
+      "434"
+     ],
+     "ref": "Lección 7, inVita",
+     "x": "69 por 7."
+    },
+    {
+     "k": "t",
+     "q": "¿A qué año llega la cuenta desde 457 a. C.?",
+     "o": [
+      "27 d. C.",
+      "31 d. C.",
+      "4 a. C.",
+      "70 d. C."
+     ],
+     "ref": "Lección 7, inVita",
+     "x": "El año del bautismo de Jesús."
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué se corrige un año en el cálculo?",
+     "o": [
+      "Porque no hubo año cero",
+      "Porque hubo años bisiestos",
+      "Porque Daniel se equivocó",
+      "Porque cambió el rey"
+     ],
+     "ref": "Lección 7, inVita",
+     "x": "Del 1 antes de Cristo se pasa al 1 después."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué significa la palabra «Mesías»?",
+     "o": [
+      "Ungido",
+      "Enviado",
+      "Maestro",
+      "Cordero"
+     ],
+     "ref": "Hechos 10:38",
+     "x": "En griego se dice Cristo."
+    },
+    {
+     "k": "v",
+     "text": "Tú eres mi ___ amado, en ti me he ___.",
+     "ans": [
+      "Hijo",
+      "complacido"
+     ],
+     "extra": [
+      "siervo",
+      "escondido"
+     ],
+     "ref": "Lucas 3:22",
+     "x": "La voz del Padre en el bautismo."
+    },
+    {
+     "k": "vf",
+     "q": "Lucas ubica el ministerio de Juan en el reinado de Nerón.",
+     "a": false,
+     "ref": "Lucas 3:1",
+     "x": "En el año quince de Tiberio."
+    },
+    {
+     "k": "vf",
+     "q": "Poncio Pilato gobernaba Judea en esos años.",
+     "a": true,
+     "ref": "Lucas 3:1",
+     "x": "Otro dato que confirma la fecha."
+    }
+   ],
+   "versiculo": {
+    "ref": "Lucas 3:22",
+    "t": "Tú eres mi Hijo amado, en ti me he complacido."
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "Lucas 3:22",
+    "partes": [
+     "Y descendió el Espíritu Santo",
+     "sobre él",
+     "en forma corporal, como paloma,",
+     "y fue hecha una voz del cielo",
+     "que decía:",
+     "Tú eres mi Hijo amado"
+    ]
+   }
+  },
+  {
+   "titulo": "La última semana",
+   "texto": [
+    "El decreto entró en vigor en el otoño de 457 antes de Cristo, y los 483 años llegan hasta el otoño del año 27, cuando Jesús fue ungido en su bautismo.",
+    "A la mitad de la semana, en la primavera del 31, murió en la cruz. El velo del templo se rasgó, señal de que los sacrificios habían llegado a su fin.",
+    "La última semana terminó en el año 34, con el apedreamiento de Esteban. El evangelio pasó entonces a los gentiles, por medio de Pablo."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿En qué año fue la crucifixión?",
+     "o": [
+      "31 d. C.",
+      "27 d. C.",
+      "34 d. C.",
+      "70 d. C."
+     ],
+     "ref": "Lección 7, imPlícate",
+     "x": "A la mitad de la última semana."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué se rasgó cuando Jesús murió?",
+     "o": [
+      "El velo del templo",
+      "El manto de Pilato",
+      "El rollo de la ley",
+      "La puerta de la ciudad"
+     ],
+     "ref": "Mateo 27:51",
+     "x": "De arriba hacia abajo."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué hecho marca el final de las setenta semanas?",
+     "o": [
+      "El apedreamiento de Esteban",
+      "La conversión de Nicodemo",
+      "La coronación de Herodes",
+      "El naufragio de Pablo"
+     ],
+     "ref": "Lección 7, imPlícate",
+     "x": "En el año 34."
+    },
+    {
+     "k": "v",
+     "text": "el velo del ___ se rompió en dos, de ___ a bajo",
+     "ans": [
+      "templo",
+      "alto"
+     ],
+     "extra": [
+      "rey",
+      "lado"
+     ],
+     "ref": "Mateo 27:51",
+     "x": "Lo rasgó Dios, no una persona."
+    },
+    {
+     "k": "vf",
+     "q": "Después de la muerte de Esteban, los discípulos dejaron de predicar.",
+     "a": false,
+     "ref": "Hechos 8:4",
+     "x": "Al contrario: se esparcieron anunciando la palabra."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién se convirtió y pasó a llamarse Pablo?",
+     "o": [
+      "Saulo",
+      "Bernabé",
+      "Cornelio",
+      "Felipe"
+     ],
+     "ref": "Hechos 9",
+     "x": "Había estado presente en la muerte de Esteban."
+    },
+    {
+     "k": "vf",
+     "q": "El ministerio de Jesús duró unos tres años y medio.",
+     "a": true,
+     "ref": "Lección 7, imPlícate",
+     "x": "La mitad de la semana profética."
+    }
+   ],
+   "versiculo": {
+    "ref": "Mateo 27:51",
+    "t": "El velo del templo se rompió en dos, de alto a bajo"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "linea",
+    "ayuda": "Ordená los hechos de la última semana.",
+    "partes": [
+     "Bautismo de Jesús, año 27",
+     "Tres años y medio de ministerio",
+     "Crucifixión, año 31",
+     "Los apóstoles predican en Jerusalén",
+     "Muerte de Esteban, año 34"
+    ]
+   }
+  }
+ ],
+ "crucigrama": {
+  "alto": 9,
+  "ancho": 8,
+  "palabras": [
+   [
+    "ESTEBAN",
+    2,
+    0,
+    "h",
+    "Su muerte cierra las setenta semanas"
+   ],
+   [
+    "TIBERIO",
+    2,
+    2,
+    "v",
+    "César en el bautismo de Jesús"
+   ],
+   [
+    "ISACAR",
+    0,
+    5,
+    "v",
+    "Tribu que entendía los tiempos"
+   ],
+   [
+    "ESDRAS",
+    5,
+    2,
+    "h",
+    "Recibió el decreto de 457"
+   ],
+   [
+    "MESIAS",
+    0,
+    2,
+    "h",
+    "Significa ungido"
+   ],
+   [
+    "PASCUA",
+    3,
+    7,
+    "v",
+    "Fiesta en la que murió Jesús"
+   ],
+   [
+    "VELO",
+    1,
+    0,
+    "v",
+    "Se rasgó de arriba abajo"
+   ],
+   [
+    "CIRO",
+    7,
+    1,
+    "h",
+    "Autorizó reconstruir el templo"
+   ]
+  ]
+ },
+ "debate": [
+  "¿Qué profecía anuncia el año de la unción del Mesías, y qué relato ayuda a fechar su bautismo?",
+  "Lucas 24:25-27 y Juan 14:29: ¿cómo fortalece la fe una profecía cumplida?",
+  "¿Habría reconocido la gente de esa época al Mesías, aun conociendo las profecías?"
+ ]
+}

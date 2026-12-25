@@ -1,0 +1,711 @@
+{
+ "n": 11,
+ "titulo": "Jesús en los siete sellos",
+ "pasaje": "Apocalipsis 4 al 8:1",
+ "gancho": "Los sellos representan eras sucesivas de la iglesia. Dios sigue en su trono en todas ellas.",
+ "dias": [
+  {
+   "titulo": "Un mundo fuera de control",
+   "texto": [
+    "Juan sufría el destierro en Patmos: cadenas, frío, mala comida y guardias romanos. Entonces Dios le dio una visión del cielo.",
+    "El trono de Dios está por encima de todos los tronos de la tierra. No es Roma la que gobierna el universo. Alrededor del trono, la respuesta es la adoración.",
+    "Hay un libro con siete sellos que nadie puede abrir, y Juan llora. Un anciano le anuncia al León de la tribu de Judá. El Cordero es digno, porque fue inmolado."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Por qué lloró Juan?",
+     "o": [
+      "Nadie era digno de abrir el libro",
+      "Tenía hambre y frío en la prisión",
+      "Había muerto su amigo Pedro",
+      "Se había perdido el libro"
+     ],
+     "ref": "Apocalipsis 5:4",
+     "x": "El consuelo llegó enseguida."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién es el único digno de abrir los sellos?",
+     "o": [
+      "El Cordero",
+      "El ángel Gabriel",
+      "El apóstol Juan",
+      "Un anciano"
+     ],
+     "ref": "Apocalipsis 5:6-9",
+     "x": "Porque fue inmolado."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántos ancianos rodeaban el trono?",
+     "o": [
+      "Veinticuatro",
+      "Cuarenta y ocho",
+      "Doce",
+      "Ciento veinte"
+     ],
+     "ref": "Apocalipsis 4:4",
+     "x": "Con ropas blancas y coronas de oro."
+    },
+    {
+     "k": "v",
+     "text": "No ___: he aquí el ___ de la tribu de Judá",
+     "ans": [
+      "llores",
+      "león"
+     ],
+     "extra": [
+      "temas",
+      "rey"
+     ],
+     "ref": "Apocalipsis 5:5",
+     "x": "Es el único digno de abrir el libro."
+    },
+    {
+     "k": "vf",
+     "q": "El trono que ve Juan es el del emperador romano.",
+     "a": false,
+     "ref": "Apocalipsis 4:2",
+     "x": "Es el de Dios, por encima de todos los demás."
+    },
+    {
+     "k": "vf",
+     "q": "Según Apocalipsis 4:11, Dios es digno porque creó todas las cosas.",
+     "a": true,
+     "ref": "Apocalipsis 4:11",
+     "x": "La adoración empieza por ahí."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué hay delante del trono?",
+     "o": [
+      "Un mar como de vidrio",
+      "Un río de fuego azul",
+      "Un campo de trigo",
+      "Una muralla de oro"
+     ],
+     "ref": "Apocalipsis 4:6",
+     "x": "Todo está en calma ahí."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 5:5",
+    "t": "No llores: he aquí el león de la tribu de Judá"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "linea",
+    "ayuda": "Ordená la escena de Apocalipsis 4 y 5.",
+    "partes": [
+     "Juan ve un trono en el cielo",
+     "Aparece un libro con siete sellos",
+     "Nadie es digno y Juan llora",
+     "El Cordero toma el libro",
+     "Toda la creación canta"
+    ]
+   }
+  },
+  {
+   "titulo": "Caballo blanco y caballo rojo",
+   "texto": [
+    "Los sellos recorren toda la historia cristiana. Las siete iglesias terminan en la segunda venida, pero los sellos van un poco más allá. Dios permanece en su trono en cada época.",
+    "El primer sello, del año 31 al 100, es el caballo blanco: una iglesia pura y victoriosa. Su jinete es Jesús.",
+    "El segundo, del 100 al 323, es el caballo rojo. El color recuerda al pecado, y se quita la paz. Es un período de decadencia espiritual, en el que la mundanalidad entró en la iglesia."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿De qué color es el caballo del primer sello?",
+     "o": [
+      "Blanco",
+      "Rojo",
+      "Negro",
+      "Amarillo"
+     ],
+     "ref": "Apocalipsis 6:2",
+     "x": "Símbolo de pureza."
+    },
+    {
+     "k": "t",
+     "q": "¿A quién representa el jinete del caballo blanco?",
+     "o": [
+      "A Jesucristo",
+      "A Constantino",
+      "Al dragón",
+      "A Juan"
+     ],
+     "ref": "Lección 11, inTerioriza",
+     "x": "Al frente de su pueblo."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué quita el jinete del caballo rojo?",
+     "o": [
+      "La paz",
+      "El pan",
+      "El agua",
+      "La luz"
+     ],
+     "ref": "Apocalipsis 6:4",
+     "x": "Representa una iglesia en decadencia."
+    },
+    {
+     "k": "vf",
+     "q": "El declive de la iglesia ocurrió de un día para el otro.",
+     "a": false,
+     "ref": "Lección 11, inTerioriza",
+     "x": "Fue gradual, entre los años 100 y 323."
+    },
+    {
+     "k": "v",
+     "text": "y le fue dada una ___, y salió ___, para que también venciese",
+     "ans": [
+      "corona",
+      "victorioso"
+     ],
+     "extra": [
+      "espada",
+      "cansado"
+     ],
+     "ref": "Apocalipsis 6:2",
+     "x": "El evangelio avanzó por todo el imperio."
+    },
+    {
+     "k": "vf",
+     "q": "Los sellos, como las iglesias, recorren etapas de la historia cristiana.",
+     "a": true,
+     "ref": "Lección 11, inTerioriza",
+     "x": "Pero llegan hasta después de la segunda venida."
+    },
+    {
+     "k": "t",
+     "q": "¿De qué depende la paz, según el Salmo 119:165?",
+     "o": [
+      "De amar la ley de Dios",
+      "De tener un buen ejército",
+      "De vivir en el campo",
+      "De evitar los problemas"
+     ],
+     "ref": "Salmo 119:165",
+     "x": "Mucha paz tienen los que aman tu ley."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 6:2",
+    "t": "Y salió victorioso, para que también venciese"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada símbolo con su significado.",
+    "pares": [
+     [
+      "Caballo blanco",
+      "Iglesia pura de los apóstoles"
+     ],
+     [
+      "Caballo rojo",
+      "Pecado y pérdida de la paz"
+     ],
+     [
+      "Arco",
+      "Victoria y protección"
+     ],
+     [
+      "Jinete del primer sello",
+      "Jesucristo"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Corrupción y poder",
+   "texto": [
+    "El tercer sello, del 323 al 538, es el caballo negro con una balanza. Desde Constantino, la corrupción moral y la unión de la iglesia con el Estado llevaron al papado.",
+    "El cuarto, del 538 al 1517, es el caballo amarillo, montado por la Muerte. El papado consolidó su poder en 538, bajo Justiniano. Algunos estiman que murieron más de cincuenta millones de «herejes» e «infieles». El período termina cuando Lutero publica sus noventa y cinco tesis.",
+    "El quinto, del 1517 al 1755, es el clamor de los mártires por justicia. El papado declinó, y las tierras protestantes fueron refugio para los perseguidos."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué lleva en la mano el jinete del caballo negro?",
+     "o": [
+      "Una balanza",
+      "Una espada",
+      "Un arco",
+      "Una antorcha"
+     ],
+     "ref": "Apocalipsis 6:5",
+     "x": "Habla de una justicia necesaria."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué emperador dio privilegios al cristianismo?",
+     "o": [
+      "Constantino",
+      "Nerón",
+      "Diocleciano",
+      "Tiberio"
+     ],
+     "ref": "Lección 11, inTerpreta",
+     "x": "También convocaba concilios."
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo se llama el jinete del cuarto caballo?",
+     "o": [
+      "Muerte",
+      "Hambre",
+      "Guerra",
+      "Victoria"
+     ],
+     "ref": "Apocalipsis 6:8",
+     "x": "El sepulcro lo seguía."
+    },
+    {
+     "k": "v",
+     "text": "¿Hasta ___, Señor, santo y ___",
+     "ans": [
+      "cuándo",
+      "verdadero"
+     ],
+     "extra": [
+      "dónde",
+      "lejano"
+     ],
+     "ref": "Apocalipsis 6:10",
+     "x": "La misma pregunta de Daniel 8."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué poder se consolidó en 538, bajo Justiniano?",
+     "o": [
+      "El papado",
+      "El Imperio persa",
+      "La Reforma",
+      "El Imperio otomano"
+     ],
+     "ref": "Lección 11, inTerpreta",
+     "x": "Ahí comienza el período del cuarto sello."
+    },
+    {
+     "k": "vf",
+     "q": "Lutero cuestionó las indulgencias en Wittenberg.",
+     "a": true,
+     "ref": "Lección 11, inTerpreta",
+     "x": "Con sus noventa y cinco tesis, en 1517."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué encontraron muchos perseguidos en los territorios protestantes?",
+     "o": [
+      "Refugio",
+      "Oro",
+      "Tronos",
+      "Indulgencias"
+     ],
+     "ref": "Lección 11, inTerpreta",
+     "x": "Dios acortó aquellos días difíciles."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 6:10",
+    "t": "¿Hasta cuándo, Señor, santo y verdadero"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada sello con su contenido.",
+    "pares": [
+     [
+      "Tercer sello",
+      "Caballo negro y una balanza"
+     ],
+     [
+      "Cuarto sello",
+      "Caballo amarillo, montado por la Muerte"
+     ],
+     [
+      "Quinto sello",
+      "Clamor de los mártires"
+     ],
+     [
+      "31 de octubre de 1517",
+      "Lutero publica sus 95 tesis"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Alrededor del trono",
+   "texto": [
+    "Varios profetas vieron el trono de Dios: Micaías, Isaías, Ezequiel y Daniel.",
+    "Su autoridad es suprema. Ante Jesús se doblará toda rodilla, todo fue creado por él y para él, y el Cordero es Señor de señores y Rey de reyes.",
+    "Y los creyentes están invitados. Hebreos anima a acercarse con confianza al trono de la gracia, y Jesús promete que el que venza se sentará con él en su trono."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿En qué momento vio Isaías el trono de Dios?",
+     "o": [
+      "El año en que murió Uzías",
+      "El día de su boda",
+      "Cuando cayó Babilonia",
+      "Al nacer su hijo"
+     ],
+     "ref": "Isaías 6:1",
+     "x": "Un trono quedaba vacío, pero otro no."
+    },
+    {
+     "k": "v",
+     "text": "Lleguémonos pues ___ al trono de la ___",
+     "ans": [
+      "confiadamente",
+      "gracia"
+     ],
+     "extra": [
+      "lentamente",
+      "justicia"
+     ],
+     "ref": "Hebreos 4:16",
+     "x": "Una invitación abierta para hoy."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué promete Jesús al que venciere, en Apocalipsis 3:21?",
+     "o": [
+      "Sentarse con él en su trono",
+      "Tener una ciudad propia",
+      "Vivir mil años en Roma",
+      "Recibir un caballo blanco"
+     ],
+     "ref": "Apocalipsis 3:21",
+     "x": "Comparte lo suyo."
+    },
+    {
+     "k": "t",
+     "q": "¿Quiénes doblarán la rodilla ante Jesús, según Filipenses 2?",
+     "o": [
+      "Todos",
+      "Solo los ángeles",
+      "Solo los reyes",
+      "Solo los judíos"
+     ],
+     "ref": "Filipenses 2:9-11",
+     "x": "En el cielo, en la tierra y debajo de ella."
+    },
+    {
+     "k": "vf",
+     "q": "Hebreos 4 dice que Jesús no entiende nuestras debilidades.",
+     "a": false,
+     "ref": "Hebreos 4:15",
+     "x": "Fue tentado en todo igual que nosotros, pero sin pecado."
+    },
+    {
+     "k": "vf",
+     "q": "Colosenses 1 enseña que todo fue creado por medio de Cristo y para él.",
+     "a": true,
+     "ref": "Colosenses 1:16-18",
+     "x": "También los tronos y los poderes."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué profeta vio el trono junto a los exiliados, con una apariencia de arco iris?",
+     "o": [
+      "Ezequiel",
+      "Jeremías",
+      "Oseas",
+      "Miqueas"
+     ],
+     "ref": "Ezequiel 1:26-28",
+     "x": "Dios también estaba con ellos en el exilio."
+    }
+   ],
+   "versiculo": {
+    "ref": "Hebreos 4:16",
+    "t": "Lleguémonos pues confiadamente al trono de la gracia"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "Hebreos 4:16",
+    "partes": [
+     "Lleguémonos pues confiadamente",
+     "al trono de la gracia,",
+     "para alcanzar misericordia,",
+     "y hallar gracia",
+     "para el oportuno socorro."
+    ]
+   }
+  },
+  {
+   "titulo": "Señales en el cielo",
+   "texto": [
+    "El sexto sello sigue el orden que dio Jesús: señales en el sol, la luna y las estrellas, y luego su venida. Apocalipsis agrega un gran terremoto.",
+    "Se cumplió en Lisboa, el primero de noviembre de 1755, Día de Todos los Santos. Murieron entre treinta y cuarenta mil personas en la ciudad. Dio origen a la sismología moderna, y muchos dudaron de Dios. Siguieron el Día Oscuro, en 1780, y la lluvia de estrellas, en 1833, que ayudaron a un despertar espiritual.",
+    "El séptimo sello es silencio en el cielo. Algunos estudiosos piensan que el cielo queda vacío durante la segunda venida."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué ciudad destruyó el terremoto de 1755?",
+     "o": [
+      "Lisboa",
+      "Roma",
+      "Atenas",
+      "Londres"
+     ],
+     "ref": "Lección 11, inVita",
+     "x": "Capital de Portugal."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué fiesta se celebraba ese día?",
+     "o": [
+      "Todos los Santos",
+      "El Domingo de Ramos",
+      "La Navidad",
+      "El Año Nuevo"
+     ],
+     "ref": "Lección 11, inVita",
+     "x": "Por eso los templos estaban llenos."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué ciencia moderna impulsó ese desastre?",
+     "o": [
+      "La sismología",
+      "La astronomía",
+      "La botánica",
+      "La economía"
+     ],
+     "ref": "Lección 11, inVita",
+     "x": "Fue el primer terremoto estudiado en detalle."
+    },
+    {
+     "k": "v",
+     "text": "levantad vuestras ___, porque vuestra ___ está cerca",
+     "ans": [
+      "cabezas",
+      "redención"
+     ],
+     "extra": [
+      "manos",
+      "derrota"
+     ],
+     "ref": "Lucas 21:28",
+     "x": "Jesús convierte la alarma en esperanza."
+    },
+    {
+     "k": "vf",
+     "q": "La gran lluvia de estrellas del sexto sello fue en 1517.",
+     "a": false,
+     "ref": "Lección 11, inVita",
+     "x": "Fue el 13 de noviembre de 1833."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué ocurre al abrirse el séptimo sello?",
+     "o": [
+      "Hay silencio en el cielo",
+      "Suena una trompeta",
+      "Cae una montaña",
+      "Aparece otro caballo"
+     ],
+     "ref": "Apocalipsis 8:1",
+     "x": "Algunos piensan que todos vienen a buscarnos."
+    },
+    {
+     "k": "vf",
+     "q": "Los que no están preparados piden a los montes que los escondan.",
+     "a": true,
+     "ref": "Apocalipsis 6:15-17",
+     "x": "Le temen al rostro del Cordero."
+    }
+   ],
+   "versiculo": {
+    "ref": "Lucas 21:28",
+    "t": "Levantad vuestras cabezas, porque vuestra redención está cerca"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "linea",
+    "ayuda": "Ordená las señales del sexto sello.",
+    "partes": [
+     "Terremoto de Lisboa, 1755",
+     "Día oscuro, 1780",
+     "Lluvia de estrellas, 1833",
+     "Venida del Hijo del hombre"
+    ]
+   }
+  },
+  {
+   "titulo": "Lo que hace Dios ahora",
+   "texto": [
+    "Dios gobierna desde su trono y está en comunicación activa con todo su universo, por medio de su Espíritu y de sus ángeles.",
+    "A Juan se le mostró la historia de la iglesia hasta el fin del tiempo. El capítulo 5 de Apocalipsis debe estudiarse con cuidado, porque es de gran importancia para los últimos días.",
+    "Quienes están confundidos sobre la naturaleza del pecado fracasarán si no cambian. Solo el León de la tribu de Judá puede abrir el libro."
+   ],
+   "preguntas": [
+    {
+     "k": "v",
+     "text": "Jehová ___ en los cielos su trono; y su ___ domina sobre todos.",
+     "ans": [
+      "afirmó",
+      "reino"
+     ],
+     "extra": [
+      "perdió",
+      "enojo"
+     ],
+     "ref": "Salmo 103:19",
+     "x": "Está por encima de todos los tronos."
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo describe Elena de White a Dios en su trono?",
+     "o": [
+      "En contacto activo con su universo",
+      "Descansando hasta el día del juicio",
+      "Aislado de la humanidad",
+      "Ocupado solo con los ángeles"
+     ],
+     "ref": "Lección 11, imPlícate",
+     "x": "Está en El ministerio de curación."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué capítulo recomienda estudiar con cuidado para los últimos días?",
+     "o": [
+      "Apocalipsis 5",
+      "Génesis 10",
+      "Levítico 11",
+      "Ester 2"
+     ],
+     "ref": "Lección 11, imPlícate",
+     "x": "El del Cordero que abre el libro."
+    },
+    {
+     "k": "vf",
+     "q": "El hecho de que Dios esté en su trono significa que no se interesa por la tierra.",
+     "a": false,
+     "ref": "Lección 11, imPlícate",
+     "x": "Cuida de ella por medio de su Espíritu y sus ángeles."
+    },
+    {
+     "k": "vf",
+     "q": "A Juan se le mostró la historia de la iglesia hasta el fin.",
+     "a": true,
+     "ref": "Lección 11, imPlícate",
+     "x": "Con símbolos, para que estuviéramos preparados."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué ropa tenían los redimidos que vio Juan?",
+     "o": [
+      "Ropas blancas",
+      "Mantos de púrpura",
+      "Cotas de malla",
+      "Pieles de camello"
+     ],
+     "ref": "Lección 11, imPlícate",
+     "x": "Lavadas en la sangre del Cordero."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué idea clave deja la semana?",
+     "o": [
+      "Dios sigue en su trono",
+      "Los sellos no se entienden",
+      "La historia es casual",
+      "Los caballos eran reales"
+     ],
+     "ref": "Lección 11, inQuiere",
+     "x": "Ninguna dificultad lo toma por sorpresa."
+    }
+   ],
+   "versiculo": {
+    "ref": "Salmo 103:19",
+    "t": "Jehová afirmó en los cielos su trono; y su reino domina sobre todos."
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "TRONO",
+     "CORDERO",
+     "SELLOS",
+     "CABALLO",
+     "LISBOA",
+     "SILENCIO"
+    ],
+    "ayuda": "Seis palabras de los sellos."
+   }
+  }
+ ],
+ "crucigrama": {
+  "alto": 11,
+  "ancho": 9,
+  "palabras": [
+   [
+    "SILENCIO",
+    1,
+    6,
+    "v",
+    "Hubo en el cielo con el séptimo sello"
+   ],
+   [
+    "BALANZA",
+    5,
+    2,
+    "h",
+    "La lleva el jinete del caballo negro"
+   ],
+   [
+    "CORDERO",
+    8,
+    0,
+    "h",
+    "El único digno de abrir los sellos"
+   ],
+   [
+    "LISBOA",
+    0,
+    8,
+    "v",
+    "Ciudad destruida en 1755"
+   ],
+   [
+    "BLANCO",
+    4,
+    0,
+    "v",
+    "Color del primer caballo"
+   ],
+   [
+    "LUTERO",
+    5,
+    4,
+    "v",
+    "Publicó 95 tesis en 1517"
+   ],
+   [
+    "TRONO",
+    10,
+    2,
+    "h",
+    "Lo primero que vio Juan en el cielo"
+   ],
+   [
+    "UZIAS",
+    2,
+    4,
+    "h",
+    "Rey muerto cuando Isaías vio el trono"
+   ]
+  ]
+ },
+ "debate": [
+  "Apocalipsis 4 y 5: ¿por qué Dios es digno de adoración, y quién puede abrir el libro?",
+  "¿Cómo muestran los cuatro primeros sellos el paso de una iglesia victoriosa a una corrupta?",
+  "¿Qué sucede antes de la segunda venida, y cómo tener paz mientras tanto?"
+ ]
+}

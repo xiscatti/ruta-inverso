@@ -1,0 +1,700 @@
+{
+ "n": 12,
+ "titulo": "Jesús en las siete trompetas",
+ "pasaje": "Apocalipsis 8 al 11",
+ "gancho": "Las trompetas describen guerras que Dios usó contra los perseguidores. Después de 1844 no quedan profecías de tiempo.",
+ "dias": [
+  {
+   "titulo": "¿Pasado o futuro?",
+   "texto": [
+    "Los adventistas suelen descuidar estas profecías. No hay consenso sobre todos los detalles de las trompetas, pero esa ambigüedad es una bendición oculta.",
+    "Las trompetas describen los juicios de Dios sobre los perseguidores de su pueblo. Las iglesias muestran su condición espiritual, y los sellos, sus pruebas.",
+    "El santuario ayuda a ubicarlas. La primera cae entre los años 31 y 1844, porque un ángel oficia en el altar del incienso. La séptima viene después de 1844, cuando se ve el arca. Hay que evitar la tentación de ponerlas en el futuro."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué muestran las siete trompetas?",
+     "o": [
+      "Juicios sobre los perseguidores",
+      "Las fiestas que celebra el cielo",
+      "Los nombres de los apóstoles",
+      "Días de la creación"
+     ],
+     "ref": "Lección 12, introducción",
+     "x": "Son la respuesta de Dios a su pueblo."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué ofrece el ángel junto con el incienso?",
+     "o": [
+      "Las oraciones de los santos",
+      "Las coronas de los reyes",
+      "El pan de la proposición",
+      "El agua del mar"
+     ],
+     "ref": "Apocalipsis 8:3",
+     "x": "Tus oraciones llegan hasta ahí."
+    },
+    {
+     "k": "vf",
+     "q": "Los estudiosos adventistas coinciden en todos los detalles de las trompetas.",
+     "a": false,
+     "ref": "Lección 12, introducción",
+     "x": "Nunca hubo consenso total."
+    },
+    {
+     "k": "v",
+     "text": "y le fue dado mucho ___ para que lo añadiese a las ___ de todos los santos",
+     "ans": [
+      "incienso",
+      "oraciones"
+     ],
+     "extra": [
+      "oro",
+      "espadas"
+     ],
+     "ref": "Apocalipsis 8:3",
+     "x": "La escena que abre las trompetas."
+    },
+    {
+     "k": "vf",
+     "q": "La séptima trompeta viene después de 1844.",
+     "a": true,
+     "ref": "Apocalipsis 11:19",
+     "x": "Ahí Juan ve abierto el lugar santísimo."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué se ve en el templo al sonar la séptima trompeta?",
+     "o": [
+      "El arca del pacto",
+      "El trono de Roma",
+      "El caballo blanco",
+      "La torre de Babel"
+     ],
+     "ref": "Apocalipsis 11:19",
+     "x": "Estaba en el lugar santísimo."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué puede ser el hecho de no tener todas las respuestas?",
+     "o": [
+      "Una bendición oculta",
+      "Una señal de pecado",
+      "Un error de Juan",
+      "Un motivo para no estudiar"
+     ],
+     "ref": "Lección 12, introducción",
+     "x": "Otras generaciones también tuvieron preguntas difíciles."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 8:3",
+    "t": "Y le fue dado mucho incienso para que lo añadiese a las oraciones de todos los santos"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada serie con lo que muestra.",
+    "pares": [
+     [
+      "Siete iglesias",
+      "Condición espiritual de la iglesia"
+     ],
+     [
+      "Siete sellos",
+      "Pruebas que atraviesa la iglesia"
+     ],
+     [
+      "Siete trompetas",
+      "Juicios sobre los perseguidores"
+     ],
+     [
+      "Altar del incienso",
+      "Las oraciones de los santos"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Cae un imperio",
+   "texto": [
+    "Las trompetas responden a las oraciones de los santos. Son guerras que debilitaron a los perseguidores de Roma.",
+    "La primera es Alarico, con los godos, hacia el año 395. Los árboles y la hierba representan personas. La segunda es Genserico, con las victorias navales de los vándalos y gran mortandad en el mar.",
+    "La tercera es Atila, con las invasiones de los hunos, sumamente destructivas. La cuarta es Odoacro, con la caída de la Roma occidental, en 476. El sol, la luna y las estrellas simbolizan a sus gobernantes."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Quiénes son los protagonistas de la primera trompeta?",
+     "o": [
+      "Alarico y los godos",
+      "Atila y los hunos",
+      "Napoleón y los franceses",
+      "Ciro y los persas"
+     ],
+     "ref": "Lección 12, inTerioriza",
+     "x": "Atacaron el imperio hacia el año 395."
+    },
+    {
+     "k": "t",
+     "q": "¿Dónde vencieron los vándalos a Roma?",
+     "o": [
+      "En el mar",
+      "En las montañas",
+      "En el desierto",
+      "En los bosques"
+     ],
+     "ref": "Apocalipsis 8:8-9",
+     "x": "La segunda trompeta habla de barcos destruidos."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién fue Odoacro?",
+     "o": [
+      "El primer rey bárbaro de Italia",
+      "El último profeta de Israel",
+      "Un papa de la Edad Media",
+      "Un general de Alejandro"
+     ],
+     "ref": "Lección 12, inTerioriza",
+     "x": "En 476 cayó el imperio de Occidente."
+    },
+    {
+     "k": "vf",
+     "q": "Las trompetas responden a las oraciones de los santos.",
+     "a": true,
+     "ref": "Apocalipsis 8:3; 6:9-10",
+     "x": "Son juicios sobre quienes los perseguían."
+    },
+    {
+     "k": "vf",
+     "q": "En la Biblia, la trompeta suele ser una alarma de guerra.",
+     "a": true,
+     "ref": "Jeremías 4:19-21",
+     "x": "Aquí anuncia conflictos militares."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué simboliza que se oscurezcan el sol, la luna y las estrellas?",
+     "o": [
+      "La caída de los gobernantes",
+      "Un eclipse común",
+      "El fin del día sábado",
+      "Una tormenta en el mar"
+     ],
+     "ref": "Apocalipsis 8:12; Ezequiel 32:7",
+     "x": "Ezequiel usa la misma imagen para Egipto."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué representan los árboles y la hierba en la primera trompeta?",
+     "o": [
+      "Personas",
+      "Ciudades",
+      "Ejércitos",
+      "Iglesias"
+     ],
+     "ref": "Salmo 1:3; Isaías 40:7",
+     "x": "Hay textos que comparan a la gente con árboles y hierba."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 6:10",
+    "t": "¿Hasta cuándo, Señor, santo y verdadero"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "linea",
+    "ayuda": "Ordená los pueblos y líderes de las cuatro primeras trompetas.",
+    "partes": [
+     "Alarico y los godos",
+     "Genserico y los vándalos",
+     "Atila y los hunos",
+     "Odoacro, primer rey bárbaro de Italia"
+    ]
+   }
+  },
+  {
+   "titulo": "Una fecha anunciada",
+   "texto": [
+    "El siguiente perseguidor fue la Roma papal. Una fuerza inesperada la debilitó: las Cruzadas llevaron a los ejércitos católicos hacia el oriente, y los perseguidos de Europa tuvieron un respiro.",
+    "En la quinta trompeta, las langostas son ejércitos. Osmán unificó a las tribus islámicas el 27 de julio de 1299, y los cinco meses son 150 años, hasta 1449.",
+    "La sexta suma 391 años y quince días. En 1838, Josiah Litch anunció que el poder otomano caería el 11 de agosto de 1840. Ese día Turquía aceptó la protección de Europa. El fuego, el humo y el azufre pueden aludir a la pólvora."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Quiénes son los ejércitos de las trompetas quinta y sexta?",
+     "o": [
+      "Las tribus islámicas y los otomanos",
+      "Los persas y los griegos de Alejandro",
+      "Los godos y los vándalos",
+      "Los franceses de Napoleón"
+     ],
+     "ref": "Lección 12, inTerpreta",
+     "x": "Debilitaron a la Roma papal."
+    },
+    {
+     "k": "t",
+     "q": "¿Para qué fecha anunció Litch el fin del poder otomano?",
+     "o": [
+      "11 de agosto de 1840",
+      "22 de octubre de 1844",
+      "1 de noviembre de 1755",
+      "31 de octubre de 1517"
+     ],
+     "ref": "Lección 12, inTerpreta",
+     "x": "Lo había publicado dos años antes."
+    },
+    {
+     "k": "t",
+     "q": "¿A cuántos años equivalen cinco meses proféticos?",
+     "o": [
+      "150",
+      "5",
+      "360",
+      "42"
+     ],
+     "ref": "Lección 12, inTerpreta",
+     "x": "Cinco meses de treinta días."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué insecto simboliza al ejército de la quinta trompeta?",
+     "o": [
+      "La langosta",
+      "La hormiga",
+      "La avispa",
+      "La mosca"
+     ],
+     "ref": "Apocalipsis 9:3-7",
+     "x": "Por la cantidad y la fuerza de su avance."
+    },
+    {
+     "k": "vf",
+     "q": "Litch publicó su cálculo después de que los hechos ocurrieron.",
+     "a": false,
+     "ref": "Lección 12, inTerpreta",
+     "x": "Lo publicó en 1838, dos años antes."
+    },
+    {
+     "k": "vf",
+     "q": "El fuego, el humo y el azufre pueden aludir al uso temprano de la pólvora.",
+     "a": true,
+     "ref": "Apocalipsis 9:17",
+     "x": "Los otomanos fueron pioneros en usarla."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué ocurrió con el Imperio otomano en esa fecha?",
+     "o": [
+      "Aceptó la protección de Europa",
+      "Conquistó toda Francia",
+      "Se convirtió al cristianismo",
+      "Fundó una nueva capital"
+     ],
+     "ref": "Lección 12, inTerpreta",
+     "x": "Elena de White lo cita en El conflicto de los siglos."
+    }
+   ],
+   "versiculo": {
+    "ref": "Amós 3:7",
+    "t": "Porque no hará nada el Señor Jehová, sin que revele su secreto"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada dato con su significado.",
+    "pares": [
+     [
+      "Cinco meses",
+      "150 años proféticos"
+     ],
+     [
+      "Hora, día, mes y año",
+      "391 años y 15 días"
+     ],
+     [
+      "Osmán",
+      "Fundador del Imperio otomano"
+     ],
+     [
+      "Josiah Litch",
+      "Publicó el cálculo en 1838"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Oraciones con aroma",
+   "texto": [
+    "La oración es como el incienso. En Números 16, Aarón detuvo una plaga con el incensario. David pide que su oración suba delante de Dios como un perfume.",
+    "Dios promete oír desde el cielo si su pueblo se humilla, ora y se convierte. Oye el clamor del angustiado, y no desprecia la oración de los desamparados.",
+    "La oración de los rectos lo agrada. El salmista ama al Señor porque oyó su voz."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Con qué compara David su oración en el Salmo 141?",
+     "o": [
+      "Con un perfume",
+      "Con una flecha",
+      "Con un río",
+      "Con una lámpara"
+     ],
+     "ref": "Salmo 141:2",
+     "x": "También con la ofrenda de la tarde."
+    },
+    {
+     "k": "v",
+     "text": "Sea enderezada mi ___ delante de ti como un ___",
+     "ans": [
+      "oración",
+      "perfume"
+     ],
+     "extra": [
+      "espada",
+      "trueno"
+     ],
+     "ref": "Salmo 141:2",
+     "x": "Una imagen que retoma Apocalipsis 8."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué hizo Aarón con el incienso en Números 16?",
+     "o": [
+      "Detuvo una plaga",
+      "Encendió una lámpara",
+      "Ungió a un rey",
+      "Abrió el mar"
+     ],
+     "ref": "Números 16:46-48",
+     "x": "Se paró entre los muertos y los vivos."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué promete Dios en 2 Crónicas 7:14 si su pueblo ora?",
+     "o": [
+      "Sanar su tierra",
+      "Darle un rey",
+      "Enviar maná",
+      "Construir un muro"
+     ],
+     "ref": "2 Crónicas 7:14",
+     "x": "Si se humilla, ora y se convierte."
+    },
+    {
+     "k": "vf",
+     "q": "Según el Salmo 102, Dios desprecia la oración de los desamparados.",
+     "a": false,
+     "ref": "Salmo 102:17",
+     "x": "La atiende y no la desecha."
+    },
+    {
+     "k": "vf",
+     "q": "Proverbios 15:8 dice que la oración de los rectos agrada a Dios.",
+     "a": true,
+     "ref": "Proverbios 15:8",
+     "x": "Lo dice Proverbios."
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué ama el salmista a Jehová, en el Salmo 116?",
+     "o": [
+      "Porque oyó su voz",
+      "Porque lo hizo rico",
+      "Porque venció a Roma",
+      "Porque lo hizo rey"
+     ],
+     "ref": "Salmo 116:1-2",
+     "x": "Y promete invocarlo toda su vida."
+    }
+   ],
+   "versiculo": {
+    "ref": "Salmo 141:2",
+    "t": "Sea enderezada mi oración delante de ti como un perfume"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "Salmo 18:6",
+    "partes": [
+     "En mi angustia",
+     "invoqué a Jehová,",
+     "y clamé a mi Dios:",
+     "él oyó mi voz",
+     "desde su templo,",
+     "y mi clamor llegó delante de él"
+    ]
+   }
+  },
+  {
+   "titulo": "Dulce como la miel, y amargo",
+   "texto": [
+    "Apocalipsis 10 es paralelo a Daniel 12: un libro, un río, un hombre vestido de blanco y un juramento. Guillermo Miller despertó el interés por Daniel, y de allí nació el movimiento adventista.",
+    "El librito fue dulce en la boca y amargo en el vientre, como el chasco de 1844.",
+    "El ángel jura que el tiempo no será más. Algunas versiones traducen «demora», pero lo más exacto es «tiempo», del griego chronos. Después de 1844 no quedan profecías de tiempo. No debemos fijar fechas para la venida de Cristo."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿A qué sabía el librito en la boca de Juan?",
+     "o": [
+      "A miel",
+      "A sal",
+      "A vino",
+      "A pan"
+     ],
+     "ref": "Apocalipsis 10:10",
+     "x": "Después fue amargo en el vientre."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué experiencia representa el librito dulce y amargo?",
+     "o": [
+      "El chasco de 1844",
+      "El diluvio de Noé",
+      "La cárcel de Pablo",
+      "La caída de Roma"
+     ],
+     "ref": "Lección 12, inVita",
+     "x": "Primero alegría y después desilusión."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué capítulo de Daniel es paralelo a Apocalipsis 10?",
+     "o": [
+      "El 12",
+      "El 1",
+      "El 3",
+      "El 6"
+     ],
+     "ref": "Lección 12, inVita",
+     "x": "Los dos tienen un libro, un río y un juramento."
+    },
+    {
+     "k": "v",
+     "text": "y era ___ en mi boca como la ___",
+     "ans": [
+      "dulce",
+      "miel"
+     ],
+     "extra": [
+      "frío",
+      "leche"
+     ],
+     "ref": "Apocalipsis 10:10",
+     "x": "Descubrir la Palabra siempre empieza así."
+    },
+    {
+     "k": "vf",
+     "q": "Después de 1844 quedan más períodos proféticos por calcular.",
+     "a": false,
+     "ref": "Apocalipsis 10:6",
+     "x": "No queda ninguno: no hay que fijar fechas."
+    },
+    {
+     "k": "vf",
+     "q": "La palabra griega «chronos» significa tiempo.",
+     "a": true,
+     "ref": "Lección 12, inVita",
+     "x": "De ahí viene «cronómetro»."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué le ordenan a Juan después de comer el librito?",
+     "o": [
+      "Que profetice otra vez",
+      "Que guarde silencio",
+      "Que vuelva a Éfeso",
+      "Que escriba a César"
+     ],
+     "ref": "Apocalipsis 10:11",
+     "x": "A muchos pueblos, lenguas y reyes."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 10:10",
+    "t": "Y era dulce en mi boca como la miel"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "Apocalipsis 10:10",
+    "partes": [
+     "Y tomé el librito",
+     "de la mano del ángel,",
+     "y lo devoré;",
+     "y era dulce en mi boca",
+     "como la miel;",
+     "y cuando lo hube devorado,",
+     "fue amargo mi vientre."
+    ]
+   }
+  },
+  {
+   "titulo": "Velar sin fijar fechas",
+   "texto": [
+    "Algunos usan una declaración de Elena de White para poner las trompetas en el futuro. Pero ella hablaba de los juicios de Dios en general, y leerla de otro modo contradice sus propias palabras.",
+    "Ella confirmó el cumplimiento de 1840, y advirtió que ubicar en el futuro lo que ya se cumplió debilita la fe.",
+    "También escribió que no habrá otro mensaje basado en tiempo después de 1844. Debemos esperar y velar, sin anunciar ninguna fecha."
+   ],
+   "preguntas": [
+    {
+     "k": "v",
+     "text": "___ pues, porque no sabéis a qué ___ ha de venir vuestro Señor.",
+     "ans": [
+      "Velad",
+      "hora"
+     ],
+     "extra": [
+      "Dormid",
+      "lugar"
+     ],
+     "ref": "Mateo 24:42",
+     "x": "La mejor respuesta a los que ponen fechas."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué aconsejó Elena de White sobre las fechas después de 1844?",
+     "o": [
+      "No anunciar ninguna",
+      "Recalcular cada año",
+      "Preguntar a los sabios",
+      "Guardarlas en secreto"
+     ],
+     "ref": "Lección 12, imPlícate",
+     "x": "Esperar y velar."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué efecto tiene poner en el futuro profecías ya cumplidas?",
+     "o": [
+      "Debilita la fe",
+      "Aumenta el estudio",
+      "Trae paz",
+      "No tiene efecto"
+     ],
+     "ref": "Lección 12, imPlícate",
+     "x": "Fue una advertencia de Elena de White."
+    },
+    {
+     "k": "vf",
+     "q": "La Biblia permite calcular la hora exacta de la venida de Jesús.",
+     "a": false,
+     "ref": "Mateo 24:42",
+     "x": "Jesús dijo que no la sabemos."
+    },
+    {
+     "k": "vf",
+     "q": "Las profecías de tiempo terminaron en 1844.",
+     "a": true,
+     "ref": "Lección 12, inQuiere",
+     "x": "Por eso hay que rechazar cualquier fecha nueva."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué usó Dios para llevar el mensaje de Daniel al mundo?",
+     "o": [
+      "El movimiento adventista",
+      "El Imperio romano de Oriente",
+      "Los concilios de la iglesia",
+      "Los cruzados"
+     ],
+     "ref": "Lección 12, inQuiere",
+     "x": "Después del chasco, la misión siguió."
+    },
+    {
+     "k": "vf",
+     "q": "Elena de White hablaba de los juicios de Dios en general, y no de siete trompetas futuras.",
+     "a": true,
+     "ref": "Lección 12, imPlícate",
+     "x": "Leerla de otro modo contradice sus propias declaraciones."
+    }
+   ],
+   "versiculo": {
+    "ref": "Mateo 24:42",
+    "t": "Velad pues, porque no sabéis a qué hora ha de venir vuestro Señor."
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "TROMPETA",
+     "INCIENSO",
+     "ALTAR",
+     "LIBRITO",
+     "VELAR",
+     "ORACION"
+    ],
+    "ayuda": "Seis palabras de la semana."
+   }
+  }
+ ],
+ "crucigrama": {
+  "alto": 10,
+  "ancho": 8,
+  "palabras": [
+   [
+    "INCIENSO",
+    2,
+    2,
+    "v",
+    "Sube junto con las oraciones"
+   ],
+   [
+    "LANGOSTA",
+    7,
+    0,
+    "h",
+    "Insecto de la quinta trompeta"
+   ],
+   [
+    "ALARICO",
+    1,
+    4,
+    "v",
+    "Líder godo de la primera trompeta"
+   ],
+   [
+    "ATILA",
+    4,
+    0,
+    "v",
+    "El huno de la tercera trompeta"
+   ],
+   [
+    "LITCH",
+    5,
+    6,
+    "v",
+    "Anunció la fecha de agosto de 1840"
+   ],
+   [
+    "MIEL",
+    2,
+    1,
+    "h",
+    "A eso sabía el librito"
+   ],
+   [
+    "ARCA",
+    3,
+    4,
+    "h",
+    "Se ve en el templo del cielo"
+   ],
+   [
+    "VELAD",
+    0,
+    7,
+    "v",
+    "Orden de Jesús en Mateo 24"
+   ]
+  ]
+ },
+ "debate": [
+  "¿Qué relación hay entre las oraciones de los santos y los juicios sobre los perseguidores?",
+  "¿Qué paralelos encontrás entre Daniel 12 y Apocalipsis 10?",
+  "¿Por qué debemos rechazar que se fijen fechas para la venida de Cristo?"
+ ]
+}

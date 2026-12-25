@@ -1,0 +1,721 @@
+{
+ "n": 10,
+ "titulo": "Jesús en las siete iglesias",
+ "pasaje": "Apocalipsis 2 y 3",
+ "gancho": "Las siete iglesias son períodos sucesivos de la historia. Laodicea describe a la iglesia de hoy.",
+ "dias": [
+  {
+   "titulo": "Cartas para siete iglesias",
+   "texto": [
+    "Las siete cartas tienen un sentido que va más allá de siete congregaciones. No hay antecedentes de cartas a distintas iglesias reunidas en un documento, el texto habla del presente y del futuro, y la escena es simbólica: los candeleros son iglesias.",
+    "Victorino de Pettau, en el siglo tercero, ya las aplicaba a toda la iglesia. Thomas Brightman, Loughborough y Elena de White vieron en ellas períodos sucesivos de la historia.",
+    "Cada mensaje tiene además lecciones para todos. Jesús camina entre los candeleros: no ha abandonado a su iglesia."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿En qué país actual estaban las siete iglesias?",
+     "o": [
+      "Turquía",
+      "Grecia",
+      "Italia",
+      "Egipto"
+     ],
+     "ref": "Lección 10, introducción",
+     "x": "En esa época la región se llamaba Asia."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué representan los candeleros?",
+     "o": [
+      "Las siete iglesias",
+      "Los siete planetas",
+      "Los siete reyes",
+      "Los siete ángeles"
+     ],
+     "ref": "Apocalipsis 1:20",
+     "x": "Lo explica el mismo texto."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién escribió el primer comentario sistemático de Apocalipsis?",
+     "o": [
+      "Victorino de Pettau",
+      "Martín Lutero",
+      "Thomas Brightman",
+      "Guillermo Miller"
+     ],
+     "ref": "Lección 10, introducción",
+     "x": "Fue un obispo del siglo tercero."
+    },
+    {
+     "k": "v",
+     "text": "y los siete ___ que has visto, son las siete ___",
+     "ans": [
+      "candeleros",
+      "iglesias"
+     ],
+     "extra": [
+      "sellos",
+      "trompetas"
+     ],
+     "ref": "Apocalipsis 1:20",
+     "x": "La clave para entender los capítulos 2 y 3."
+    },
+    {
+     "k": "vf",
+     "q": "Thomas Brightman pensaba que las cartas eran solo para el siglo primero.",
+     "a": false,
+     "ref": "Lección 10, introducción",
+     "x": "Las leyó como períodos sucesivos de la historia."
+    },
+    {
+     "k": "vf",
+     "q": "Para Elena de White, el número siete indica que algo está completo.",
+     "a": true,
+     "ref": "Lección 10, introducción",
+     "x": "Los nombres simbolizan a la iglesia en distintas épocas."
+    },
+    {
+     "k": "t",
+     "q": "¿A quién se le pidió escribir las cartas?",
+     "o": [
+      "A Juan",
+      "A Pablo",
+      "A Pedro",
+      "A Timoteo"
+     ],
+     "ref": "Apocalipsis 1:11",
+     "x": "Estaba preso en Patmos."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 1:20",
+    "t": "Y los siete candeleros que has visto, son las siete iglesias"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "linea",
+    "ayuda": "Ordená las siete iglesias.",
+    "partes": [
+     "Éfeso",
+     "Esmirna",
+     "Pérgamo",
+     "Tiatira",
+     "Sardis",
+     "Filadelfia",
+     "Laodicea"
+    ]
+   }
+  },
+  {
+   "titulo": "Éfeso, Esmirna y Pérgamo",
+   "texto": [
+    "Éfeso, del año 31 al 100, es la iglesia de los apóstoles. Fue elogiada por su esfuerzo y su pureza. Después el formalismo reemplazó a la convicción, y perdió su primer amor.",
+    "Esmirna, del 100 al 313, es la iglesia perseguida. Los diez días son los diez años de la persecución de Diocleciano, hasta el Edicto de Milán, y eso confirma el principio de día por año.",
+    "Pérgamo, del 313 al 538, hizo concesiones al paganismo por poder, riqueza y prestigio. Entró la idolatría, los obispos pasaron a ser mediadores humanos, y los edictos de la iglesia reemplazaron a la ley de Dios."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué había perdido la iglesia de Éfeso?",
+     "o": [
+      "Su primer amor",
+      "Su templo principal",
+      "Su libertad",
+      "Sus Escrituras"
+     ],
+     "ref": "Apocalipsis 2:4",
+     "x": "Seguía trabajando, pero sin el corazón."
+    },
+    {
+     "k": "v",
+     "text": "Pero tengo contra ti que has ___ tu primer ___.",
+     "ans": [
+      "dejado",
+      "amor"
+     ],
+     "extra": [
+      "guardado",
+      "templo"
+     ],
+     "ref": "Apocalipsis 2:4",
+     "x": "Es el mensaje a Éfeso."
+    },
+    {
+     "k": "t",
+     "q": "¿Bajo qué emperador fueron los diez años más duros para Esmirna?",
+     "o": [
+      "Diocleciano",
+      "Constantino",
+      "Augusto",
+      "Tiberio"
+     ],
+     "ref": "Lección 10, inTerioriza",
+     "x": "Los edictos empezaron en febrero de 303."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué documento terminó con esa persecución en 313?",
+     "o": [
+      "El Edicto de Milán",
+      "El Credo de Nicea",
+      "La Carta Magna",
+      "Las 95 tesis"
+     ],
+     "ref": "Lección 10, inTerioriza",
+     "x": "Trajo libertad religiosa."
+    },
+    {
+     "k": "vf",
+     "q": "Pérgamo se corrompió por la violencia de las persecuciones.",
+     "a": false,
+     "ref": "Lección 10, inTerioriza",
+     "x": "Fue por la comodidad, el poder y el prestigio."
+    },
+    {
+     "k": "vf",
+     "q": "A Esmirna se le promete la corona de la vida.",
+     "a": true,
+     "ref": "Apocalipsis 2:10",
+     "x": "Si es fiel hasta la muerte."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué significa el nombre Esmirna?",
+     "o": [
+      "Aroma agradable",
+      "Pueblo juzgado",
+      "Amor fraternal",
+      "Lugar alto"
+     ],
+     "ref": "Lección 10, inTerioriza",
+     "x": "Viene de la mirra, que perfuma al ser molida."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 2:4",
+    "t": "Pero tengo contra ti que has dejado tu primer amor."
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada iglesia con su etapa.",
+    "pares": [
+     [
+      "Éfeso",
+      "Tiempo de los apóstoles, años 31 a 100"
+     ],
+     [
+      "Esmirna",
+      "Persecución, años 100 a 313"
+     ],
+     [
+      "Pérgamo",
+      "Compromisos, años 313 a 538"
+     ],
+     [
+      "Diez días de tribulación",
+      "Diez años de Diocleciano"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Tiatira, Sardis y Filadelfia",
+   "texto": [
+    "Tiatira, del 538 al 1517, es la Edad Media: profunda corrupción y falsas enseñanzas. Jezabel es la iglesia impura que hizo una unión ilícita con el Estado, como en Apocalipsis 17.",
+    "Sardis, del 1517 al 1755, es la era protestante. Parece viva, pero está muerta. Al morir los reformadores, sus seguidores limitaron la verdad a lo que ellos habían publicado y siguieron credos humanos.",
+    "Filadelfia, del 1755 al 1844, es la del Segundo Gran Despertar y el movimiento millerita. Las iglesias tradicionales rechazaron y expulsaron a quienes esperaban el regreso de Cristo."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué personaje simbólico aparece en Tiatira?",
+     "o": [
+      "Jezabel",
+      "Dalila",
+      "Atalía",
+      "Herodías"
+     ],
+     "ref": "Apocalipsis 2:20",
+     "x": "Recuerda a la reina que llevó a Israel a la idolatría."
+    },
+    {
+     "k": "v",
+     "text": "he dado una ___ abierta delante de ti, la cual ___ puede cerrar",
+     "ans": [
+      "puerta",
+      "ninguno"
+     ],
+     "extra": [
+      "ventana",
+      "Pedro"
+     ],
+     "ref": "Apocalipsis 3:8",
+     "x": "Para una iglesia con poca fuerza."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué significa «Filadelfia»?",
+     "o": [
+      "Amor fraternal",
+      "Canto de alegría",
+      "Pueblo juzgado",
+      "Ciudad fuerte"
+     ],
+     "ref": "Lección 10, inTerpreta",
+     "x": "Corresponde a los años 1755 a 1844."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué problema tenía Sardis?",
+     "o": [
+      "Tenía nombre de viva y estaba muerta",
+      "Era muy pobre y no tenía templos",
+      "Era perseguida por los judíos",
+      "Era nueva y le faltaban líderes"
+     ],
+     "ref": "Apocalipsis 3:1",
+     "x": "La fama no siempre coincide con la realidad."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué representa Jezabel?",
+     "o": [
+      "A la iglesia unida al Estado",
+      "A una reina de Turquía",
+      "Al pueblo de los gentiles",
+      "A la ciudad de Esmirna"
+     ],
+     "ref": "Apocalipsis 2:20; 17:1-2",
+     "x": "Una iglesia impura, en unión ilícita con el poder civil."
+    },
+    {
+     "k": "vf",
+     "q": "El movimiento millerita surgió cerca del final de la etapa de Filadelfia.",
+     "a": true,
+     "ref": "Lección 10, inTerpreta",
+     "x": "Revivió la esperanza en la venida de Jesús."
+    },
+    {
+     "k": "t",
+     "q": "¿A qué período corresponde Sardis?",
+     "o": [
+      "A la era protestante",
+      "A la época de los apóstoles",
+      "A la Edad Media",
+      "Al tiempo del fin"
+     ],
+     "ref": "Lección 10, inTerpreta",
+     "x": "Desde 1517 hasta 1755: parecía viva, pero estaba muerta."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 3:8",
+    "t": "He dado una puerta abierta delante de ti, la cual ninguno puede cerrar"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada iglesia con su característica.",
+    "pares": [
+     [
+      "Tiatira",
+      "Edad Media, con la falsa profetisa Jezabel"
+     ],
+     [
+      "Sardis",
+      "Parece viva y está muerta"
+     ],
+     [
+      "Filadelfia",
+      "Amor fraternal y puerta abierta"
+     ],
+     [
+      "Año 1517",
+      "Comienzo de la Reforma"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Fieles cuando nadie mira",
+   "texto": [
+    "La Biblia advierte sobre dos peligros. El primero es desviarse. Pablo avisa que entrarán lobos en el rebaño, y que muchos buscarán maestros a su gusto. Judas pide contender por la fe.",
+    "El segundo es hacer concesiones al mundo. Dios prohibió a Israel hacer alianzas con los idólatras. Juan escribe que no amemos al mundo ni lo que hay en él, porque el mundo pasa.",
+    "¿Qué conclusiones sacás para tu vida?"
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Con qué animales compara Pablo a los falsos maestros?",
+     "o": [
+      "Lobos",
+      "Leones",
+      "Zorros",
+      "Serpientes"
+     ],
+     "ref": "Hechos 20:29",
+     "x": "Se lo dijo a los ancianos de Éfeso."
+    },
+    {
+     "k": "v",
+     "text": "Si alguno ama al ___, el amor del ___ no está en él.",
+     "ans": [
+      "mundo",
+      "Padre"
+     ],
+     "extra": [
+      "prójimo",
+      "rey"
+     ],
+     "ref": "1 Juan 2:15",
+     "x": "No caben los dos en el primer lugar."
+    },
+    {
+     "k": "t",
+     "q": "¿De qué tendrían comezón muchos, según 2 Timoteo 4:3?",
+     "o": [
+      "De oír lo que les gusta",
+      "De viajar muy lejos",
+      "De tener más dinero",
+      "De discutir de política"
+     ],
+     "ref": "2 Timoteo 4:3",
+     "x": "Se buscan maestros a medida."
+    },
+    {
+     "k": "vf",
+     "q": "En Juan 17 Jesús pidió que sus discípulos fueran sacados del mundo.",
+     "a": false,
+     "ref": "Juan 17:15",
+     "x": "Pidió que fueran guardados del mal."
+    },
+    {
+     "k": "vf",
+     "q": "Pablo advirtió que algunos falsos maestros saldrían de la misma iglesia.",
+     "a": true,
+     "ref": "Hechos 20:30",
+     "x": "Por eso les pidió que velaran."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué le prohibió Dios a Israel en Éxodo 34:12-16?",
+     "o": [
+      "Hacer alianzas con idólatras",
+      "Comerciar con otros pueblos",
+      "Construir ciudades",
+      "Tener ganado"
+     ],
+     "ref": "Éxodo 34:12-16",
+     "x": "Porque terminarían adorando a sus dioses."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué pasa con el mundo y sus deseos, según 1 Juan 2:17?",
+     "o": [
+      "Pasan",
+      "Crecen",
+      "Mejoran",
+      "Se repiten"
+     ],
+     "ref": "1 Juan 2:17",
+     "x": "El que hace la voluntad de Dios permanece."
+    }
+   ],
+   "versiculo": {
+    "ref": "1 Juan 2:15",
+    "t": "Si alguno ama al mundo, el amor del Padre no está en él."
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada texto con su advertencia.",
+    "pares": [
+     [
+      "Hechos 20:29",
+      "Entrarán lobos en el rebaño"
+     ],
+     [
+      "2 Timoteo 4:3",
+      "Buscarán maestros a su gusto"
+     ],
+     [
+      "1 Juan 2:15",
+      "No amar al mundo"
+     ],
+     [
+      "Judas 3",
+      "Contender por la fe"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Laodicea: el agua tibia",
+   "texto": [
+    "Laodicea muestra la condición del pueblo de Dios en los últimos días. Después de 1844 surgió un movimiento con una gran verdad, pero su rasgo dominante es el orgullo espiritual.",
+    "La ciudad lo ilustra. Era rica, rechazó la ayuda de Roma después del terremoto del año 60, recibía agua tibia por acueducto y producía colirio y lana negra. El remedio es la fe y el amor, por la justicia de Cristo.",
+    "La profecía no anuncia ninguna salida de Laodicea hacia una iglesia más pura. Sigue siendo la iglesia visible de Dios. Los movimientos que se separan en busca de mayor pureza no vienen de Dios."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué hizo Laodicea después del terremoto del año 60?",
+     "o": [
+      "Se reconstruyó sin ayuda",
+      "Se mudó a otra región",
+      "Pidió dinero a Roma",
+      "Quedó abandonada"
+     ],
+     "ref": "Lección 10, inVita",
+     "x": "De ahí su orgullo."
+    },
+    {
+     "k": "t",
+     "q": "¿De dónde venía el agua tibia de la ciudad?",
+     "o": [
+      "De las termas de Hierápolis",
+      "Del mar Mediterráneo",
+      "Del río Jordán",
+      "De la nieve del Líbano"
+     ],
+     "ref": "Lección 10, inVita",
+     "x": "Llegaba por un acueducto."
+    },
+    {
+     "k": "v",
+     "text": "He aquí, yo estoy a la ___ y ___",
+     "ans": [
+      "puerta",
+      "llamo"
+     ],
+     "extra": [
+      "mesa",
+      "entro"
+     ],
+     "ref": "Apocalipsis 3:20",
+     "x": "Jesús pide permiso para entrar."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué ofrece Jesús para los ojos de Laodicea?",
+     "o": [
+      "Colirio",
+      "Lentes",
+      "Vendas",
+      "Aceite"
+     ],
+     "ref": "Apocalipsis 3:18",
+     "x": "La ciudad fabricaba un polvo para la vista."
+    },
+    {
+     "k": "vf",
+     "q": "Jesús le dice a Laodicea que ya no la ama.",
+     "a": false,
+     "ref": "Apocalipsis 3:19",
+     "x": "«Yo reprendo y castigo a todos los que amo»."
+    },
+    {
+     "k": "vf",
+     "q": "Laodicea representa a la iglesia de los últimos días.",
+     "a": true,
+     "ref": "Lección 10, inVita",
+     "x": "Es decir, a la nuestra."
+    },
+    {
+     "k": "vf",
+     "q": "La profecía anuncia que habrá que salir de Laodicea hacia una iglesia más pura.",
+     "a": false,
+     "ref": "Lección 10, inVita",
+     "x": "Laodicea sigue siendo la iglesia visible de Dios en los últimos días."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 3:20",
+    "t": "He aquí, yo estoy a la puerta y llamo"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "Apocalipsis 3:20",
+    "partes": [
+     "He aquí, yo estoy a la puerta",
+     "y llamo:",
+     "si alguno oyere mi voz",
+     "y abriere la puerta,",
+     "entraré a él,",
+     "y cenaré con él,",
+     "y él conmigo."
+    ]
+   }
+  },
+  {
+   "titulo": "Alguien golpea",
+   "texto": [
+    "Elena de White escribe que el pueblo de Dios perdió mucho al dejar la sencillez de la verdad, y las formas y ceremonias ocuparon su lugar. El orgullo y la tibieza ofenden a Dios.",
+    "Pero los tibios no son un caso perdido: todavía hay tiempo. Los que soporten cada prueba recibirán la lluvia tardía.",
+    "Cada advertencia es un llamado a la puerta. Rechazarlo una y otra vez debilita la voluntad de abrir. El amor al pecado la mantiene cerrada, y renunciar a él quita la barrera."
+   ],
+   "preguntas": [
+    {
+     "k": "v",
+     "text": "Yo ___ y castigo a todos los que ___",
+     "ans": [
+      "reprendo",
+      "amo"
+     ],
+     "extra": [
+      "olvido",
+      "envidio"
+     ],
+     "ref": "Apocalipsis 3:19",
+     "x": "La corrección es una prueba de amor."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué pasa cuando ignoramos el llamado de Jesús una y otra vez?",
+     "o": [
+      "Se debilita el deseo de abrir",
+      "Él deja de querernos para siempre",
+      "La puerta se rompe",
+      "No cambia nada importante"
+     ],
+     "ref": "Lección 10, imPlícate",
+     "x": "El problema está de nuestro lado de la puerta."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué reemplazó a la sencillez de la verdad?",
+     "o": [
+      "Formas y ceremonias",
+      "Viajes y misiones",
+      "Libros y escuelas",
+      "Cantos y coros"
+     ],
+     "ref": "Lección 10, imPlícate",
+     "x": "Mucha actividad y poco corazón."
+    },
+    {
+     "k": "vf",
+     "q": "Elena de White dice que un creyente tibio ya no tiene esperanza.",
+     "a": false,
+     "ref": "Lección 10, imPlícate",
+     "x": "Todavía puede recibir fe, amor y un carácter limpio."
+    },
+    {
+     "k": "vf",
+     "q": "Reconocer la culpa quita la barrera entre nosotros y el Salvador.",
+     "a": true,
+     "ref": "Lección 10, imPlícate",
+     "x": "Abrir la puerta empieza por ahí."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué recibirán los fieles que resistan las pruebas?",
+     "o": [
+      "La lluvia tardía",
+      "Una casa en Éfeso",
+      "Un trono en Roma",
+      "Una carta de Juan"
+     ],
+     "ref": "Lección 10, imPlícate",
+     "x": "Símbolo del Espíritu Santo antes del fin."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué necesita con urgencia la iglesia de hoy?",
+     "o": [
+      "Ver su verdadera condición",
+      "Más edificios propios",
+      "Mejores calculadoras",
+      "Menos cartas"
+     ],
+     "ref": "Lección 10, inQuiere",
+     "x": "El Espíritu Santo la muestra, para recibir a Cristo."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 3:19",
+    "t": "Sé pues celoso, y arrepiéntete"
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "LAODICEA",
+     "PUERTA",
+     "COLIRIO",
+     "TIBIEZA",
+     "EFESO",
+     "SARDIS"
+    ],
+    "ayuda": "Seis palabras de las cartas."
+   }
+  }
+ ],
+ "crucigrama": {
+  "alto": 12,
+  "ancho": 9,
+  "palabras": [
+   [
+    "FILADELFIA",
+    2,
+    8,
+    "v",
+    "Su nombre significa amor fraternal"
+   ],
+   [
+    "LAODICEA",
+    11,
+    1,
+    "h",
+    "Ni fría ni caliente"
+   ],
+   [
+    "ESMIRNA",
+    5,
+    2,
+    "h",
+    "Iglesia perseguida, sin reproches"
+   ],
+   [
+    "PERGAMO",
+    3,
+    6,
+    "v",
+    "Hizo concesiones para ganar poder"
+   ],
+   [
+    "TIATIRA",
+    7,
+    0,
+    "h",
+    "Toleró a Jezabel"
+   ],
+   [
+    "COLIRIO",
+    9,
+    0,
+    "h",
+    "Remedio para ver, que ofrece Jesús"
+   ],
+   [
+    "SARDIS",
+    0,
+    3,
+    "v",
+    "Parecía viva y estaba muerta"
+   ],
+   [
+    "EFESO",
+    0,
+    0,
+    "h",
+    "Dejó su primer amor"
+   ]
+  ]
+ },
+ "debate": [
+  "¿Por qué entendemos las siete iglesias como períodos sucesivos de la historia?",
+  "¿Qué dice Laodicea sobre la condición de la iglesia de Dios hoy?",
+  "¿Por qué necesitamos con urgencia que el Espíritu Santo nos muestre nuestra verdadera condición?"
+ ]
+}

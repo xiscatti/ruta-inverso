@@ -1,0 +1,707 @@
+{
+ "n": 8,
+ "titulo": "Jesús pone todo en su lugar",
+ "pasaje": "Daniel 8:13-14",
+ "gancho": "En 1844 Jesús comenzó una obra de purificación y juicio en el santuario celestial.",
+ "dias": [
+  {
+   "titulo": "El Jesús que se puso de pie",
+   "texto": [
+    "Jesús fue ungido en su bautismo, en el otoño del año 27, y crucificado en la Pascua del 31, como anunciaba Daniel 9:27. Las setenta semanas terminaron en el otoño del 34.",
+    "Ese año Esteban fue juzgado por el Sanedrín, el tribunal supremo judío. Entonces terminó la oportunidad de Jerusalén, como nación, de aceptar a Cristo.",
+    "Esteban vio a Jesús de pie a la diestra de Dios. En la Biblia, Dios se pone de pie para juzgar. Desde ese momento, la misión de la iglesia se extendió a todo el mundo."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Cómo vio Esteban a Jesús?",
+     "o": [
+      "De pie a la diestra de Dios",
+      "Sentado en una nube",
+      "Caminando sobre el mar",
+      "Dormido en una barca"
+     ],
+     "ref": "Hechos 7:55-56",
+     "x": "En la Biblia, Dios se pone de pie para juzgar."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué era el Sanedrín?",
+     "o": [
+      "El tribunal supremo judío",
+      "El ejército romano",
+      "La escuela de los profetas",
+      "El mercado del templo"
+     ],
+     "ref": "Lección 8, introducción",
+     "x": "Tenía funciones legislativas y judiciales."
+    },
+    {
+     "k": "v",
+     "text": "veo los ___ abiertos, y al Hijo del ___ que está a la diestra de Dios",
+     "ans": [
+      "cielos",
+      "hombre"
+     ],
+     "extra": [
+      "mares",
+      "rey"
+     ],
+     "ref": "Hechos 7:56",
+     "x": "Las últimas palabras de su discurso."
+    },
+    {
+     "k": "t",
+     "q": "¿En qué año terminaron las setenta semanas?",
+     "o": [
+      "34 d. C.",
+      "31 d. C.",
+      "70 d. C.",
+      "27 d. C."
+     ],
+     "ref": "Lección 8, introducción",
+     "x": "La semana final fue del 27 al 34."
+    },
+    {
+     "k": "vf",
+     "q": "Hebreos describe a Jesús siempre de pie a la diestra de Dios.",
+     "a": false,
+     "ref": "Hebreos 8:1",
+     "x": "Lo presenta sentado; por eso llama la atención la visión de Esteban."
+    },
+    {
+     "k": "vf",
+     "q": "Después de la muerte de Esteban, la misión se extendió fuera de Jerusalén.",
+     "a": true,
+     "ref": "Hechos 8:1-4",
+     "x": "La persecución terminó llevando el mensaje más lejos."
+    },
+    {
+     "k": "t",
+     "q": "¿En qué ciudad se concentraron primero los discípulos?",
+     "o": [
+      "Jerusalén",
+      "Roma",
+      "Antioquía",
+      "Corinto"
+     ],
+     "ref": "Lección 8, introducción",
+     "x": "Las setenta semanas eran para ese pueblo y esa ciudad."
+    }
+   ],
+   "versiculo": {
+    "ref": "Hechos 7:56",
+    "t": "Veo los cielos abiertos, y al Hijo del hombre que está a la diestra de Dios"
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "ESTEBAN",
+     "SANEDRIN",
+     "CIELO",
+     "JUICIO",
+     "JERUSALEN",
+     "DIESTRA"
+    ],
+    "ayuda": "Seis palabras de Hechos 7."
+   }
+  },
+  {
+   "titulo": "El punto fuerte de Miller",
+   "texto": [
+    "Daniel 8 y 9 son inseparables. Los 2300 días y las setenta semanas empiezan en la misma fecha: 457 antes de Cristo.",
+    "La teoría futurista de la brecha, que separa la última semana, ignora ese vínculo. Los 490 años terminan en el otoño del 34. Quedan 1810 años, que llegan al otoño de 1844.",
+    "Jaime White citó al profesor Bush, que reconocía que Miller tenía razón en el tiempo y se equivocaba en el acontecimiento. Como las setenta semanas se cumplieron en Cristo, la fecha de 1844 es segura."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Cuántos años quedan si a 2300 se le restan 490?",
+     "o": [
+      "1810",
+      "1844",
+      "1260",
+      "1798"
+     ],
+     "ref": "Lección 8, inTerioriza",
+     "x": "Contados desde el 34, llegan a 1844."
+    },
+    {
+     "k": "t",
+     "q": "¿En qué año terminan los 2300 años?",
+     "o": [
+      "1844",
+      "1798",
+      "1755",
+      "1914"
+     ],
+     "ref": "Lección 8, inTerioriza",
+     "x": "En el otoño del hemisferio norte."
+    },
+    {
+     "k": "t",
+     "q": "¿En qué tenía razón Miller, según el profesor Bush?",
+     "o": [
+      "En el tiempo",
+      "En el acontecimiento",
+      "En el lugar",
+      "En nada"
+     ],
+     "ref": "Lección 8, inTerioriza",
+     "x": "Se equivocó en lo que iba a pasar."
+    },
+    {
+     "k": "vf",
+     "q": "La última semana de Daniel 9 todavía no se cumplió.",
+     "a": false,
+     "ref": "Lección 8, inTerioriza",
+     "x": "Esa es la teoría de la brecha, del futurismo."
+    },
+    {
+     "k": "vf",
+     "q": "Los 2300 días y las setenta semanas comparten el punto de partida.",
+     "a": true,
+     "ref": "Lección 8, inTerioriza",
+     "x": "Por eso no se pueden separar."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué cosa ancla la fecha de 1844?",
+     "o": [
+      "El cumplimiento en Jesús",
+      "El calendario romano",
+      "La opinión de los reyes",
+      "Un eclipse de sol"
+     ],
+     "ref": "Lección 8, inTerioriza",
+     "x": "Lo ya cumplido da confianza en el resto."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién citó al profesor Bush?",
+     "o": [
+      "Jaime White",
+      "Martín Lutero",
+      "Josiah Litch",
+      "Juan Calvino"
+     ],
+     "ref": "Lección 8, inTerioriza",
+     "x": "Fue uno de los fundadores de la Iglesia Adventista."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 8:14",
+    "t": "Y el santuario será purificado"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "linea",
+    "ayuda": "Ordená la línea de los 2300 años.",
+    "partes": [
+     "457 a. C.: decreto de Artajerjes",
+     "27: bautismo de Jesús",
+     "31: crucifixión",
+     "34: fin de las setenta semanas",
+     "1844: fin de los 2300 años"
+    ]
+   }
+  },
+  {
+   "titulo": "Lo que realmente pasó",
+   "texto": [
+    "A la mañana siguiente del Gran Chasco, Hiram Edson cruzaba un campo para evitar las burlas. Entonces comprendió que la purificación era la del santuario celestial. Crosier, Hahn y otros desarrollaron el tema.",
+    "Los milleritas habían calculado bien octubre de 1844, a partir del Día de la Expiación. El error fue pensar en un hecho terrenal y no celestial.",
+    "Esa purificación incluye un juicio. Se quitan del libro de la vida los nombres de quienes solo profesan la fe, y se borran los pecados de los verdaderos creyentes."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Quién tuvo la nueva comprensión al día siguiente del chasco?",
+     "o": [
+      "Hiram Edson",
+      "Guillermo Miller",
+      "Jaime White",
+      "José Bates"
+     ],
+     "ref": "Lección 8, inTerpreta",
+     "x": "Caminaba por un campo."
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué iba por el campo y no por el camino?",
+     "o": [
+      "Para evitar las burlas",
+      "Para llegar más tarde",
+      "Para cosechar maíz",
+      "Para rezar en una cueva"
+     ],
+     "ref": "Lección 8, inTerpreta",
+     "x": "Los vecinos se reían de ellos."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué día judío usaron para calcular la fecha de octubre?",
+     "o": [
+      "El Día de la Expiación",
+      "La Fiesta de los Tabernáculos",
+      "El día de Pentecostés",
+      "La Pascua"
+     ],
+     "ref": "Levítico 16",
+     "x": "También llamado Yom Kipur."
+    },
+    {
+     "k": "vf",
+     "q": "Edson entendió que la fecha estaba mal y calculó otra.",
+     "a": false,
+     "ref": "Lección 8, inTerpreta",
+     "x": "La fecha quedó; cambió la comprensión del hecho."
+    },
+    {
+     "k": "vf",
+     "q": "Apocalipsis 3:5 promete que el nombre del vencedor no será borrado.",
+     "a": true,
+     "ref": "Apocalipsis 3:5",
+     "x": "Es una promesa para el que venciere."
+    },
+    {
+     "k": "v",
+     "text": "Porque no entró ___ en el santuario hecho de mano, figura del verdadero, sino en el mismo ___",
+     "ans": [
+      "Cristo",
+      "cielo"
+     ],
+     "extra": [
+      "Moisés",
+      "templo"
+     ],
+     "ref": "Hebreos 9:24",
+     "x": "Se presenta ante Dios por nosotros."
+    },
+    {
+     "k": "t",
+     "q": "¿Dónde publicó Crosier su estudio?",
+     "o": [
+      "En The Day-Star Extra",
+      "En el diario de Roma",
+      "En la Biblia de Ginebra",
+      "En una carta privada"
+     ],
+     "ref": "Lección 8, inTerpreta",
+     "x": "Poco más de un año después del chasco."
+    }
+   ],
+   "versiculo": {
+    "ref": "Hebreos 9:24",
+    "t": "No entró Cristo en el santuario hecho de mano, figura del verdadero, sino en el mismo cielo"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada persona con lo que hizo.",
+    "pares": [
+     [
+      "Hiram Edson",
+      "Entendió el tema cruzando el campo"
+     ],
+     [
+      "O. R. L. Crosier",
+      "Escribió el estudio detallado"
+     ],
+     [
+      "Dr. Hahn",
+      "Lo difundió en The Day-Dawn"
+     ],
+     [
+      "Guillermo Miller",
+      "Calculó la fecha de 1844"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Un santuario en el cielo",
+   "texto": [
+    "Tres verdades bíblicas ayudan a entender la purificación del santuario.",
+    "El santuario celestial: Hebreos enseña que el de la tierra era una copia, y en Apocalipsis 11 se ve el arca en el templo del cielo.",
+    "Los nombres borrados de los libros: aparecen en Éxodo 32, cuando Moisés intercede por el pueblo, en el Salmo 69 y en Apocalipsis 3. Y los pecados borrados de los registros: David pide ser lavado, Isaías dice que Dios los deshizo como a una nube, y Hebreos, que nunca más se acordará de ellos."
+   ],
+   "preguntas": [
+    {
+     "k": "v",
+     "text": "Yo deshice como a ___ tus rebeliones, y como a niebla tus ___",
+     "ans": [
+      "nube",
+      "pecados"
+     ],
+     "extra": [
+      "piedra",
+      "sueños"
+     ],
+     "ref": "Isaías 44:22",
+     "x": "Así trata Dios lo que confesamos."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién pidió ser borrado del libro antes que perder a su pueblo?",
+     "o": [
+      "Moisés",
+      "Aarón",
+      "Josué",
+      "David"
+     ],
+     "ref": "Éxodo 32:32",
+     "x": "Intercedía por Israel."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué era el santuario terrenal, según Hebreos 8?",
+     "o": [
+      "Una copia del celestial",
+      "Un invento de Salomón",
+      "Un palacio para reyes",
+      "Una escuela de sacerdotes"
+     ],
+     "ref": "Hebreos 8:5",
+     "x": "Moisés siguió el modelo que vio en el monte."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué ve Juan en el templo celestial, en Apocalipsis 11:19?",
+     "o": [
+      "El arca del pacto",
+      "El trono de César",
+      "Un altar vacío",
+      "Una espada de oro"
+     ],
+     "ref": "Apocalipsis 11:19",
+     "x": "Estaba en el lugar santísimo."
+    },
+    {
+     "k": "vf",
+     "q": "Dios guarda los pecados perdonados para recordárnoslos más adelante.",
+     "a": false,
+     "ref": "Hebreos 10:17",
+     "x": "Dice que nunca más se acordará de ellos."
+    },
+    {
+     "k": "vf",
+     "q": "David pidió: «lávame de mi maldad».",
+     "a": true,
+     "ref": "Salmo 51:2",
+     "x": "Lo escribió después de su peor caída."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué promete Hebreos 10:17?",
+     "o": [
+      "No recordar más los pecados",
+      "Una vida sin problemas",
+      "Un templo de oro",
+      "Un rey para Israel"
+     ],
+     "ref": "Hebreos 10:17",
+     "x": "Los pecados son borrados del registro."
+    }
+   ],
+   "versiculo": {
+    "ref": "Isaías 44:22",
+    "t": "Yo deshice como a nube tus rebeliones"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada texto con su idea.",
+    "pares": [
+     [
+      "Hebreos 8:5",
+      "El santuario terrenal era una copia"
+     ],
+     [
+      "Éxodo 32:32",
+      "Moisés pide ser borrado él"
+     ],
+     [
+      "Isaías 44:22",
+      "Pecados deshechos como nube"
+     ],
+     [
+      "Hebreos 10:17",
+      "No se acordará más del pecado"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Todo limpio",
+   "texto": [
+    "Hebreos 9 enseña con claridad que el santuario celestial necesita ser purificado. En el santuario terrenal, la sangre de los sacrificios quedaba como registro continuo del pecado.",
+    "Una vez al año, en el Día de la Expiación, el sumo sacerdote entraba en el lugar santísimo y ese registro era limpiado.",
+    "El perdón ya se había recibido al llevar el sacrificio. Levítico nunca promete perdón ese día: lo que se purificaba era el registro. La congregación debía participar."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Cuándo era perdonado el que llevaba su sacrificio?",
+     "o": [
+      "Ese mismo día",
+      "Al terminar el año",
+      "Al cumplir treinta años",
+      "Cuando moría"
+     ],
+     "ref": "Levítico 4",
+     "x": "El perdón estaba disponible cualquier día."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién entraba al lugar santísimo en el Día de la Expiación?",
+     "o": [
+      "El sumo sacerdote",
+      "Todo el pueblo",
+      "El rey",
+      "Los levitas"
+     ],
+     "ref": "Levítico 16",
+     "x": "Una sola vez al año."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué se limpiaba en el Día de la Expiación?",
+     "o": [
+      "El registro del santuario",
+      "La ropa del pueblo",
+      "Las calles de la ciudad",
+      "Las armas del ejército"
+     ],
+     "ref": "Levítico 16:16, 30",
+     "x": "El perdón ya se había dado antes."
+    },
+    {
+     "k": "v",
+     "text": "Si ___ nuestros pecados, él es ___ y justo para que nos perdone",
+     "ans": [
+      "confesamos",
+      "fiel"
+     ],
+     "extra": [
+      "escondemos",
+      "duro"
+     ],
+     "ref": "1 Juan 1:9",
+     "x": "No dice «si somos perfectos»."
+    },
+    {
+     "k": "vf",
+     "q": "En el Antiguo Testamento había que esperar un año para ser perdonado.",
+     "a": false,
+     "ref": "Lección 8, inVita",
+     "x": "Se recibía el perdón al traer el sacrificio."
+    },
+    {
+     "k": "vf",
+     "q": "Hebreos dice que casi todo se purifica con sangre, según la ley.",
+     "a": true,
+     "ref": "Hebreos 9:22",
+     "x": "Apunta al sacrificio de Jesús."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué tenemos los justificados por la fe, según Romanos 5:1?",
+     "o": [
+      "Paz con Dios",
+      "Temor al juicio",
+      "Deudas pendientes",
+      "Riquezas en la tierra"
+     ],
+     "ref": "Romanos 5:1",
+     "x": "Por medio de Jesús."
+    }
+   ],
+   "versiculo": {
+    "ref": "1 Juan 1:9",
+    "t": "Si confesamos nuestros pecados, él es fiel y justo para que nos perdone"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "1 Juan 1:9",
+    "partes": [
+     "Si confesamos",
+     "nuestros pecados,",
+     "él es fiel y justo",
+     "para que nos perdone",
+     "nuestros pecados,",
+     "y nos limpie",
+     "de toda maldad."
+    ]
+   }
+  },
+  {
+   "titulo": "Una fe que crece",
+   "texto": [
+    "Al terminar los 2300 días, en 1844, Cristo entró en el lugar santísimo para comenzar el juicio investigador, la última parte de su obra. Los pecados de los arrepentidos se ponen por fe sobre Cristo y pasan al santuario celestial.",
+    "Después de 1844 hubo un tiempo de gran prueba. Algunos abandonaron sus cálculos. Otros siguieron a Jesús por fe y comprendieron su ministerio celestial.",
+    "Esa comprensión está unida a los mensajes del primer ángel y del tercero, de Apocalipsis 14."
+   ],
+   "preguntas": [
+    {
+     "k": "v",
+     "text": "Lleguémonos con ___ verdadero, en plena certidumbre de ___",
+     "ans": [
+      "corazón",
+      "fe"
+     ],
+     "extra": [
+      "ropa",
+      "ley"
+     ],
+     "ref": "Hebreos 10:22",
+     "x": "Una invitación, no una amenaza."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué comenzó cuando terminaron los 2300 días?",
+     "o": [
+      "El juicio investigador",
+      "El reino milenario",
+      "La Reforma protestante",
+      "El éxodo de Israel"
+     ],
+     "ref": "Lección 8, imPlícate",
+     "x": "La última parte de la obra sacerdotal de Cristo."
+    },
+    {
+     "k": "t",
+     "q": "¿Con qué mensajes se relaciona esta comprensión?",
+     "o": [
+      "Los de los ángeles de Apocalipsis 14",
+      "Los de las cartas de Pablo a Timoteo",
+      "Los de los amigos de Job",
+      "Los de Jonás al pueblo de Nínive"
+     ],
+     "ref": "Lección 8, imPlícate",
+     "x": "El primero anuncia la hora del juicio."
+    },
+    {
+     "k": "vf",
+     "q": "Hebreos aconseja mantenernos lejos de Dios por temor.",
+     "a": false,
+     "ref": "Hebreos 10:19-22",
+     "x": "Nos anima a acercarnos con confianza."
+    },
+    {
+     "k": "vf",
+     "q": "El arrepentido pone por fe sus pecados sobre Cristo.",
+     "a": true,
+     "ref": "Lección 8, imPlícate",
+     "x": "Como el que traía su cordero al santuario."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién es nuestro sumo sacerdote?",
+     "o": [
+      "Jesús",
+      "Gabriel",
+      "Pedro",
+      "Moisés"
+     ],
+     "ref": "Hebreos 10:21",
+     "x": "Por eso podemos acercarnos tranquilos."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué hicieron los que siguieron creyendo después del chasco?",
+     "o": [
+      "Siguieron estudiando por fe",
+      "Fijaron una fecha cada mes",
+      "Volvieron a los sacrificios",
+      "Dejaron de leer a Daniel"
+     ],
+     "ref": "Lección 8, imPlícate",
+     "x": "Así entendieron la nueva obra de Cristo."
+    }
+   ],
+   "versiculo": {
+    "ref": "Hebreos 10:22",
+    "t": "Lleguémonos con corazón verdadero, en plena certidumbre de fe"
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "EDSON",
+     "CROSIER",
+     "SACERDOTE",
+     "REGISTRO",
+     "CERTEZA",
+     "SANGRE"
+    ],
+    "ayuda": "Seis palabras de la semana."
+   }
+  }
+ ],
+ "crucigrama": {
+  "alto": 11,
+  "ancho": 9,
+  "palabras": [
+   [
+    "CONFIANZA",
+    1,
+    3,
+    "v",
+    "Con ella nos acercamos a Dios"
+   ],
+   [
+    "EXPIACION",
+    5,
+    0,
+    "h",
+    "Día en que se limpiaba el santuario"
+   ],
+   [
+    "SANEDRIN",
+    3,
+    8,
+    "v",
+    "Tribunal que juzgó a Esteban"
+   ],
+   [
+    "OCTUBRE",
+    1,
+    2,
+    "h",
+    "Mes del Gran Chasco"
+   ],
+   [
+    "CROSIER",
+    0,
+    0,
+    "v",
+    "Publicó el estudio del santuario"
+   ],
+   [
+    "MOISES",
+    3,
+    6,
+    "v",
+    "Pidió ser borrado del libro"
+   ],
+   [
+    "EDSON",
+    10,
+    4,
+    "h",
+    "Entendió el santuario cruzando un campo"
+   ],
+   [
+    "NUBE",
+    7,
+    3,
+    "h",
+    "Así deshace Dios nuestras rebeliones"
+   ]
+  ]
+ },
+ "debate": [
+  "Contá con tus palabras la línea de tiempo de los 2300 días. ¿Qué sucedió al terminar?",
+  "Hebreos 8:1-5: ¿dónde está el verdadero santuario?",
+  "Hebreos 10:19-25: ¿qué seguridad tenemos en Jesús como Sumo Sacerdote, y cómo influye en tu idea de Dios?"
+ ]
+}

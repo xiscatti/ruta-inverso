@@ -1,0 +1,710 @@
+{
+ "n": 2,
+ "titulo": "Descifrando las profecías",
+ "pasaje": "Daniel 2 y 7",
+ "gancho": "Daniel 2 y 7 confirman el historicismo. Daniel 7 identifica al anticristo y anuncia el juicio.",
+ "dias": [
+  {
+   "titulo": "Un idioma de símbolos",
+   "texto": [
+    "La profecía clásica habla con lenguaje claro, casi siempre sobre la época del profeta. La apocalíptica, la de Daniel y Apocalipsis, usa símbolos y visiones para recorrer la historia hasta el fin. Daniel es la clave para entender Apocalipsis.",
+    "Hay tres principios básicos. La Biblia explica sus propios símbolos. La línea de tiempo va desde los días del profeta hasta la restauración final. Las visiones posteriores repiten y amplían las anteriores.",
+    "Se cumplieron los cuatro imperios, no surgió un quinto y Europa quedó dividida. Por eso podemos confiar en la parte que falta."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Con qué se puede comparar a Daniel respecto de Apocalipsis?",
+     "o": [
+      "Con la matemática de la primaria",
+      "Con el mapa de un tesoro escondido",
+      "Con una novela policial",
+      "Con un diccionario de griego antiguo"
+     ],
+     "ref": "Lección 2, introducción",
+     "x": "Primero lo básico, después el álgebra."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién explica los símbolos de la profecía, según estos principios?",
+     "o": [
+      "La misma Biblia",
+      "Cada lector a su gusto",
+      "Las noticias del día",
+      "Los historiadores"
+     ],
+     "ref": "Lección 2, introducción",
+     "x": "Daniel 2 y 7 traen su propia explicación."
+    },
+    {
+     "k": "vf",
+     "q": "La profecía clásica usa sobre todo visiones y símbolos misteriosos.",
+     "a": false,
+     "ref": "Lección 2, introducción",
+     "x": "Esa es la apocalíptica. La clásica usa lenguaje directo, a menudo poético."
+    },
+    {
+     "k": "t",
+     "q": "¿Dónde empieza la línea de tiempo de una profecía apocalíptica?",
+     "o": [
+      "En la época del profeta",
+      "En el siglo veintiuno",
+      "En la creación del mundo",
+      "En el nacimiento de Jesús"
+     ],
+     "ref": "Daniel 2:37-38",
+     "x": "Y termina con la restauración final."
+    },
+    {
+     "k": "vf",
+     "q": "Después de Roma no surgió un quinto imperio mundial en la región.",
+     "a": true,
+     "ref": "Daniel 2:41-43",
+     "x": "Europa quedó dividida en naciones fuertes y débiles."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué hacen las visiones sucesivas de Daniel?",
+     "o": [
+      "Repiten y amplían las anteriores",
+      "Corrigen los errores previos",
+      "Cambian de tema cada vez",
+      "Resumen los libros de Moisés"
+     ],
+     "ref": "Lección 2, introducción",
+     "x": "Es como volver a ver la película con más detalle."
+    },
+    {
+     "k": "v",
+     "text": "Estas grandes ___, las cuales son cuatro, cuatro ___ son",
+     "ans": [
+      "bestias",
+      "reyes"
+     ],
+     "extra": [
+      "visiones",
+      "ángeles"
+     ],
+     "ref": "Daniel 7:17",
+     "x": "La propia visión trae la clave del símbolo."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 7:17",
+    "t": "Estas grandes bestias, las cuales son cuatro, cuatro reyes son"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "linea",
+    "ayuda": "Ordená los imperios según fueron apareciendo.",
+    "partes": [
+     "Babilonia",
+     "Medo-Persia",
+     "Grecia",
+     "Roma",
+     "Europa dividida"
+    ]
+   }
+  },
+  {
+   "titulo": "Cuatro bestias y un cuerno",
+   "texto": [
+    "Daniel ve un león con alas de águila, que es Babilonia; un oso, Medo-Persia; un leopardo de cuatro cabezas, Grecia; y una bestia de diez cuernos, Roma. Después surge un cuerno pequeño.",
+    "Tiene diez características. Es un poder diferente, aparece después de los diez, arranca tres, habla contra el Altísimo, persigue a su pueblo, intenta cambiar los tiempos y la ley, y gobierna por tiempo, tiempos y medio tiempo.",
+    "Un predicador preguntó en Ucrania qué poder reunía todo eso, y el público contestó: ¡el papado! La descripción que da Dios es inequívoca."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Cuántas cabezas tenía el leopardo?",
+     "o": [
+      "Cuatro",
+      "Siete",
+      "Dos",
+      "Diez"
+     ],
+     "ref": "Daniel 7:6",
+     "x": "También cuatro alas: representa a Grecia, veloz y luego dividida."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué dos elementos nuevos agrega Daniel 7?",
+     "o": [
+      "El cuerno pequeño y el juicio",
+      "La piedra y la gran montaña",
+      "El templo y el arca perdida",
+      "El horno y los tres jóvenes"
+     ],
+     "ref": "Daniel 7:8-10",
+     "x": "La segunda visión amplía la primera."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántos cuernos arranca el cuerno pequeño al surgir?",
+     "o": [
+      "Tres",
+      "Siete",
+      "Cinco",
+      "Diez"
+     ],
+     "ref": "Daniel 7:8",
+     "x": "Es una de las diez características que lo identifican."
+    },
+    {
+     "k": "vf",
+     "q": "El cuerno pequeño aparece antes que los diez cuernos.",
+     "a": false,
+     "ref": "Daniel 7:24",
+     "x": "Surge después, entre ellos, cuando Roma ya está dividida."
+    },
+    {
+     "k": "v",
+     "text": "pensará en mudar los ___ y la ___",
+     "ans": [
+      "tiempos",
+      "ley"
+     ],
+     "extra": [
+      "reyes",
+      "mesa"
+     ],
+     "ref": "Daniel 7:25",
+     "x": "Pretende cambiar lo que solo le corresponde a Dios."
+    },
+    {
+     "k": "t",
+     "q": "¿En qué año cayó y se dividió la Roma occidental?",
+     "o": [
+      "476 d. C.",
+      "70 d. C.",
+      "1517 d. C.",
+      "31 d. C."
+     ],
+     "ref": "Lección 2, inTerioriza",
+     "x": "El cuerno pequeño surge después de ese momento."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué poder es el cuerno pequeño?",
+     "o": [
+      "El papado",
+      "El islam",
+      "Grecia",
+      "Babilonia"
+     ],
+     "ref": "Daniel 7:8, 20-25",
+     "x": "La descripción que da Dios es inequívoca."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 7:25",
+    "t": "Y hablará palabras contra el Altísimo, y a los santos del Altísimo quebrantará"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada bestia con su imperio.",
+    "pares": [
+     [
+      "León con alas",
+      "Babilonia"
+     ],
+     [
+      "Oso levantado de un lado",
+      "Medo-Persia"
+     ],
+     [
+      "Leopardo de cuatro cabezas",
+      "Grecia"
+     ],
+     [
+      "Bestia de diez cuernos",
+      "Roma"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Tres maneras de leer",
+   "texto": [
+    "Hay tres sistemas de interpretación. El historicismo ve la profecía como una línea continua. El futurismo pone al anticristo en el futuro, y nació del comentario que el jesuita Francisco Ribera publicó en 1590. El preterismo ubica el cumplimiento en el primer siglo, y surgió de la obra del jesuita Luis del Alcázar, de 1614.",
+    "Los reformadores entendieron que el cuerno pequeño era el sistema religioso romano. Durante unos trescientos años, el historicismo fue casi universal entre los protestantes. Hoy la Iglesia Adventista es una de las pocas denominaciones mundiales que lo mantiene.",
+    "Daniel 2 y 7 respaldan el historicismo."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué sistema ve la profecía como una línea continua de la historia?",
+     "o": [
+      "Historicismo",
+      "Futurismo",
+      "Preterismo",
+      "Idealismo"
+     ],
+     "ref": "Lección 2, inTerpreta",
+     "x": "Daniel 2 y 7 lo respaldan."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién publicó en 1590 el comentario del que nació el futurismo?",
+     "o": [
+      "Francisco Ribera",
+      "Martín Lutero",
+      "Guillermo Miller",
+      "Luis del Alcázar"
+     ],
+     "ref": "Lección 2, inTerpreta",
+     "x": "Era un jesuita español."
+    },
+    {
+     "k": "t",
+     "q": "¿Con qué sistema se relaciona a Luis del Alcázar?",
+     "o": [
+      "Preterismo",
+      "Historicismo",
+      "Futurismo",
+      "Literalismo"
+     ],
+     "ref": "Lección 2, inTerpreta",
+     "x": "Publicó en 1614 y ubicó el cumplimiento en el siglo primero."
+    },
+    {
+     "k": "vf",
+     "q": "La mayoría de los protestantes fueron futuristas durante los primeros trescientos años.",
+     "a": false,
+     "ref": "Lección 2, inTerpreta",
+     "x": "Fueron historicistas."
+    },
+    {
+     "k": "vf",
+     "q": "La serie Left Behind popularizó la visión futurista.",
+     "a": true,
+     "ref": "Lección 2, inTerpreta",
+     "x": "Libros y películas también forman nuestra manera de leer la Biblia."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué principio de tiempo usa el historicismo para los períodos simbólicos?",
+     "o": [
+      "Un día equivale a un año",
+      "Un día equivale a mil años",
+      "Un año equivale a un día",
+      "Los días son siempre literales"
+     ],
+     "ref": "Lección 2, inTerpreta",
+     "x": "Lo vamos a estudiar a fondo en la lección 6."
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo entendieron los reformadores el cuerno pequeño?",
+     "o": [
+      "Como el sistema religioso romano",
+      "Como un rey griego ya muerto",
+      "Como un líder que aún no nació",
+      "Como el Imperio otomano"
+     ],
+     "ref": "Lección 2, inTerpreta",
+     "x": "Así lo entendió casi todo el protestantismo durante unos trescientos años."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 7:17",
+    "t": "Cuatro reyes son, que se levantarán en la tierra"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada sistema o autor con su idea.",
+    "pares": [
+     [
+      "Historicismo",
+      "Línea continua desde el profeta al fin"
+     ],
+     [
+      "Futurismo",
+      "El anticristo aparece recién al final"
+     ],
+     [
+      "Preterismo",
+      "Se cumplió hace muchos siglos"
+     ],
+     [
+      "Francisco Ribera",
+      "Comentario de Apocalipsis de 1590"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Un tiempo de juicio",
+   "texto": [
+    "Dios estableció un día para juzgar al mundo con justicia, y el primer ángel de Apocalipsis 14 anuncia que esa hora llegó.",
+    "En el Salmo 96 la creación se alegra porque Dios viene a juzgar. En Lucas 18, una viuda pide que se le haga justicia. En Mateo 25, el pastor separa las ovejas de las cabras.",
+    "El juicio es un tiempo de decisión, y es también un juicio a favor del pueblo de Dios. El Juez es Jesús."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "Según el Salmo 96, ¿cómo reacciona la creación ante el juicio de Dios?",
+     "o": [
+      "Se alegra",
+      "Se esconde",
+      "Se queda callada",
+      "Se rebela"
+     ],
+     "ref": "Salmo 96:11-13",
+     "x": "Hasta los árboles del bosque cantan."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién pide justicia en la parábola de Lucas 18?",
+     "o": [
+      "Una viuda",
+      "Un soldado",
+      "Un cobrador de impuestos",
+      "Un rey"
+     ],
+     "ref": "Lucas 18:1-8",
+     "x": "Insiste hasta que el juez la escucha."
+    },
+    {
+     "k": "v",
+     "text": "Juzgará al mundo con ___, y a los pueblos con su ___.",
+     "ans": [
+      "justicia",
+      "verdad"
+     ],
+     "extra": [
+      "dureza",
+      "espada"
+     ],
+     "ref": "Salmo 96:13",
+     "x": "Así son los juicios de Dios."
+    },
+    {
+     "k": "t",
+     "q": "Según Juan 5:22, ¿a quién le dio el Padre todo el juicio?",
+     "o": [
+      "Al Hijo",
+      "A los ángeles",
+      "A los apóstoles",
+      "A Moisés"
+     ],
+     "ref": "Juan 5:22",
+     "x": "El Juez es también nuestro Salvador."
+    },
+    {
+     "k": "vf",
+     "q": "El juicio de Daniel 7 ocurre antes de que aparezca el cuerno pequeño.",
+     "a": false,
+     "ref": "Daniel 7:8-10",
+     "x": "Viene después, y es la respuesta de Dios a su injusticia."
+    },
+    {
+     "k": "vf",
+     "q": "Apocalipsis 14 anuncia que ha llegado la hora del juicio.",
+     "a": true,
+     "ref": "Apocalipsis 14:6-7",
+     "x": "Y lo presenta dentro del evangelio eterno."
+    },
+    {
+     "k": "t",
+     "q": "En Mateo 25:31-33, ¿con qué compara Jesús la separación de las naciones?",
+     "o": [
+      "Ovejas y cabras",
+      "Trigo y cizaña",
+      "Peces buenos y malos",
+      "Vírgenes y lámparas"
+     ],
+     "ref": "Mateo 25:31-33",
+     "x": "El pastor conoce a cada una."
+    }
+   ],
+   "versiculo": {
+    "ref": "Salmo 96:13",
+    "t": "Juzgará al mundo con justicia, y a los pueblos con su verdad."
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "Hechos 17:31",
+    "partes": [
+     "Por cuanto ha establecido un día,",
+     "en el cual ha de juzgar",
+     "al mundo con justicia,",
+     "por aquel varón",
+     "al cual determinó"
+    ]
+   }
+  },
+  {
+   "titulo": "El que gana es Jesús",
+   "texto": [
+    "El tiempo del fin puede dar miedo, sobre todo a los chicos. Pero el mensaje principal de la profecía es una buena noticia.",
+    "El juicio de Daniel 7 es la respuesta de Dios a las injusticias del anticristo, y pondrá fin a su poder. No es un último intento de asustar a la gente: es el rescate de su pueblo.",
+    "En el centro de la escena está Jesús, el Hijo del hombre que llega ante el Anciano de días. Y el reino será entregado al pueblo de los santos."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Cuál es el mensaje principal de la profecía?",
+     "o": [
+      "Una buena noticia",
+      "Una amenaza",
+      "Un acertijo",
+      "Una lista de fechas"
+     ],
+     "ref": "Lección 2, inVita",
+     "x": "No hay motivo para tenerle miedo."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién llega ante el Anciano de días en Daniel 7:13?",
+     "o": [
+      "Uno como un hijo de hombre",
+      "El joven rey Nabucodonosor",
+      "El cuerno pequeño",
+      "El ángel Gabriel con un rollo"
+     ],
+     "ref": "Daniel 7:13",
+     "x": "Jesús usó ese título para hablar de sí mismo."
+    },
+    {
+     "k": "vf",
+     "q": "El juicio de Daniel 7 es una trampa para asustar a la gente y que crea.",
+     "a": false,
+     "ref": "Lección 2, inVita",
+     "x": "Es un rescate del pueblo de Dios."
+    },
+    {
+     "k": "t",
+     "q": "Según Daniel 7:27, ¿a quién se le da el reino?",
+     "o": [
+      "Al pueblo de los santos",
+      "A los diez reyes",
+      "Al imperio romano",
+      "A los sabios de Babilonia"
+     ],
+     "ref": "Daniel 7:27",
+     "x": "Lo que Jesús gana lo comparte con los suyos."
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo era el vestido del Anciano de días?",
+     "o": [
+      "Blanco como la nieve",
+      "Rojo como el fuego",
+      "Azul como el mar",
+      "Dorado como el sol"
+     ],
+     "ref": "Daniel 7:9",
+     "x": "Un símbolo de pureza y justicia."
+    },
+    {
+     "k": "v",
+     "text": "su señorío, señorío ___, que no será ___",
+     "ans": [
+      "eterno",
+      "transitorio"
+     ],
+     "extra": [
+      "terrenal",
+      "poderoso"
+     ],
+     "ref": "Daniel 7:14",
+     "x": "Todos los reinos anteriores pasaron."
+    },
+    {
+     "k": "vf",
+     "q": "Daniel vio que se abrían libros en el juicio.",
+     "a": true,
+     "ref": "Daniel 7:10",
+     "x": "El juez se sentó y los libros se abrieron."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 7:14",
+    "t": "Su señorío, señorío eterno, que no será transitorio"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "linea",
+    "ayuda": "Ordená las escenas de Daniel 7.",
+    "partes": [
+     "Suben cuatro bestias del mar",
+     "Surge el cuerno pequeño",
+     "Se sienta el Anciano de días",
+     "Llega el Hijo del hombre",
+     "Los santos reciben el reino"
+    ]
+   }
+  },
+  {
+   "titulo": "La justicia final",
+   "texto": [
+    "Elena de White advierte que serán juzgados los que pretenden ser cristianos y oprimen a los pobres o persiguen a los hijos de Dios. A Babilonia, símbolo de la iglesia apóstata, Dios le pagará el doble.",
+    "El clamor de los oprimidos llega hasta el cielo. Las sentencias injustas de la tierra serán revertidas, y la tierra será purificada con fuego.",
+    "Los redimidos recibirán ropas blancas, serán llamados redimidos del Señor y verán su rostro."
+   ],
+   "preguntas": [
+    {
+     "k": "v",
+     "text": "Y verán su ___; y su ___ estará en sus frentes.",
+     "ans": [
+      "cara",
+      "nombre"
+     ],
+     "extra": [
+      "gloria",
+      "corona"
+     ],
+     "ref": "Apocalipsis 22:4",
+     "x": "La recompensa más grande es estar con él."
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo será juzgado quien no tuvo misericordia, según Santiago 2:13?",
+     "o": [
+      "Sin misericordia",
+      "Con una multa",
+      "En secreto",
+      "Por los ángeles"
+     ],
+     "ref": "Santiago 2:13",
+     "x": "Dios toma en serio cómo tratamos a los demás."
+    },
+    {
+     "k": "t",
+     "q": "¿Con qué será purificada la tierra al final?",
+     "o": [
+      "Con fuego",
+      "Con agua",
+      "Con viento",
+      "Con sal"
+     ],
+     "ref": "Lección 2, imPlícate",
+     "x": "No con agua, como en los días de Noé."
+    },
+    {
+     "k": "vf",
+     "q": "Las injusticias que sufren los creyentes pasan inadvertidas para Dios.",
+     "a": false,
+     "ref": "Lección 2, imPlícate",
+     "x": "El clamor de los oprimidos llega hasta él."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué recibirán los redimidos?",
+     "o": [
+      "Ropas blancas",
+      "Cascos de bronce",
+      "Coronas de laurel",
+      "Mantos de púrpura"
+     ],
+     "ref": "Lección 2, imPlícate",
+     "x": "Y serán llamados redimidos del Señor."
+    },
+    {
+     "k": "vf",
+     "q": "El juicio es buena noticia porque Jesús juzga a favor de su pueblo.",
+     "a": true,
+     "ref": "Lección 2, inQuiere",
+     "x": "Es el rescate de su pueblo."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué simboliza Babilonia?",
+     "o": [
+      "La iglesia apóstata",
+      "El pueblo de Israel",
+      "La ciudad de Jerusalén",
+      "El Imperio persa"
+     ],
+     "ref": "Lección 2, imPlícate",
+     "x": "Dios le pagará el doble por lo que hizo."
+    }
+   ],
+   "versiculo": {
+    "ref": "Apocalipsis 22:4",
+    "t": "Y verán su cara; y su nombre estará en sus frentes."
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "JUSTICIA",
+     "JUEZ",
+     "RESCATE",
+     "LEOPARDO",
+     "CUERNO",
+     "TRONO"
+    ],
+    "ayuda": "Seis palabras de Daniel 7."
+   }
+  }
+ ],
+ "crucigrama": {
+  "alto": 8,
+  "ancho": 12,
+  "palabras": [
+   [
+    "HISTORICISMO",
+    2,
+    0,
+    "h",
+    "Lee la profecía como una línea continua"
+   ],
+   [
+    "LEOPARDO",
+    0,
+    11,
+    "v",
+    "Tenía cuatro cabezas"
+   ],
+   [
+    "RIBERA",
+    1,
+    1,
+    "v",
+    "Jesuita de cuyo libro nació el futurismo"
+   ],
+   [
+    "CUERNO",
+    2,
+    7,
+    "v",
+    "El pequeño arrancó tres"
+   ],
+   [
+    "JUICIO",
+    7,
+    2,
+    "h",
+    "Respuesta de Dios a la injusticia"
+   ],
+   [
+    "ROMA",
+    2,
+    5,
+    "v",
+    "Imperio de la bestia terrible"
+   ],
+   [
+    "LEON",
+    4,
+    0,
+    "h",
+    "Bestia que representa a Babilonia"
+   ],
+   [
+    "OSO",
+    7,
+    9,
+    "h",
+    "Bestia que representa a Medo-Persia"
+   ]
+  ]
+ },
+ "debate": [
+  "¿Dónde comienza y dónde termina la línea de tiempo de Daniel 2 y 7?",
+  "¿Qué características tiene el cuerno pequeño y cómo afecta al pueblo de Dios?",
+  "¿Quién es el Juez, y por qué el juicio es una buena noticia?"
+ ]
+}

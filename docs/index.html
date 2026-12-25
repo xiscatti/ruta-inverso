@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruta InVerso</title>
+<meta name="claude:search" content="Juego de estudio bíblico para celular organizado por trimestres, con una posta por día que se abre en su fecha. Cada posta trae una lectura corta con audio, un juego (sopa de letras, parejas, ordenar, crucigrama) y siete preguntas. Suma puntos, estrellas, racha diaria y puntaje semanal, al estilo Duolingo. Colores nocturnos con estrellas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#24103a;--bg2:#341a52;--card:#40225f;--ink:#fff6ea;--mute:#cdb9e6;--sky:#6cc4ff;--acc:#d92f4c;--bad:#ff8093;--star:#ffd23f;--ok:#3ddc97;--late:#ff9f43}
+:root[data-theme=light]{color-scheme:light;--bg:#fff3e6;--bg2:#ffe2c7;--card:#fff;--ink:#2a1338;--mute:#6b5580;--sky:#1a6fae;--bad:#b81f3b;--star:#9a6c00;--ok:#13a06b;--late:#b85a00}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2,h3{font-family:"Baloo 2",Nunito,system-ui,sans-serif;line-height:1.1;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;border:0;min-height:44px;border-radius:14px;background:none}
+button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.wrap{max-width:600px;margin:0 auto;padding-inline:16px}.hide{display:none!important}
+.note{font-size:14px;color:var(--mute);margin:8px 0 0}.row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.btn{background:var(--acc);color:#fff;font-weight:800;padding:8px 18px}.btn.sec{background:var(--bg2);color:var(--ink)}.btn[disabled]{opacity:.45;cursor:default}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg)}
+.hud{display:flex;gap:6px;align-items:center;padding-block:8px}
+.hud h1{font-size:21px;flex:1;white-space:nowrap}@media(max-width:420px){.hud h1{font-size:17px}.hud .pill{font-size:14px;padding:5px 8px}}
+.pill{background:var(--bg2);border-radius:99px;padding:5px 10px;font-weight:800;display:flex;gap:4px;align-items:center;font-size:15px;white-space:nowrap}
+.pill svg{width:17px;height:17px}
+</style>
+<header><div class="wrap hud">
+  <h1 id="logo">Ruta InVerso</h1>
+  <span class="pill" title="Racha de días"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff8a3d" d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-3-1-6 1-9z"/></svg><span id="hStreak">0</span></span>
+  <span class="pill" title="Estrellas para comodines"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="var(--star)" d="m12 2 3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21l1.5-7L2 9.3l7-.8z"/></svg><span id="hStars">0</span></span>
+  <span class="pill" title="Puntos de la semana"><span id="hPts">0</span> pts</span>
+</div></header>
+
+<style>
+.scene{display:block;width:100%;height:auto;max-height:230px}
+.hero{padding-block:14px 4px}.hero small{color:var(--sky);font-weight:800;font-size:15px}.hero h2{font-size:32px;margin-top:2px}.hero p{color:var(--mute);margin:6px 0 0}
+.hoy{background:var(--sky);color:#0d2340;border-radius:20px;padding:14px 16px;margin:14px 0}
+:root[data-theme=light] .hoy{color:#fff}
+.hoy h3{font-size:20px}.hoy p{margin:2px 0 10px}.hoy .btn{width:100%;margin-top:6px}
+.weeks{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 0 10px;margin-top:10px}
+.weeks button{flex:none;width:52px;height:52px;border-radius:50%;background:var(--bg2);font:800 18px "Baloo 2",sans-serif;scroll-snap-align:center;color:var(--mute)}
+.weeks button.past{color:var(--ink)}.weeks button.full{background:var(--ok);color:#06301f}.weeks button.sel{outline:3px solid var(--sky);outline-offset:-3px;color:var(--ink)}.weeks button.full.sel{color:#06301f}
+.week{background:var(--card);border-radius:22px;padding:18px;margin:6px 0 16px}
+.trail{margin-top:14px;display:grid;gap:14px}
+.node{display:flex;align-items:center;gap:14px;text-align:left;padding:0;width:100%}.node:nth-child(even){padding-left:32px}
+.dot{flex:none;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font:800 16px "Baloo 2",sans-serif;background:var(--bg2);color:var(--mute);box-shadow:inset 0 -5px 0 #0003}.dot svg{width:22px;height:22px}
+.open .dot{background:var(--sky);color:#0d2340;animation:pulse 1.6s infinite}.late .dot{background:var(--late);color:#2d1400}.done .dot{background:var(--ok);color:#06301f}.donelate .dot{background:var(--ok);color:#06301f;box-shadow:0 0 0 3px var(--late)}
+:root[data-theme=light] :is(.open,.late) .dot{color:#fff}
+.node b,.node .t{display:block;line-height:1.3}.node .t{color:var(--mute);font-size:14px;margin-top:2px}.node.late .t:last-child{color:var(--late);font-weight:700}
+.node[disabled]{cursor:default}.node[disabled] b{color:var(--mute)}
+@keyframes pulse{50%{transform:scale(1.07)}}
+details{background:var(--bg2);border-radius:18px;padding:12px 16px;margin:12px 0}summary{font-weight:800;cursor:pointer;min-height:32px}
+details ul{margin:6px 0;padding-left:20px}
+input{font:inherit;font-size:16px;padding:10px 12px;border-radius:12px;border:2px solid var(--mute);background:var(--bg);color:var(--ink);min-height:44px;width:100%}
+select{font:inherit;font-size:16px;min-height:44px;border-radius:12px;border:2px solid var(--mute);background:var(--bg);color:var(--ink);padding:0 10px;max-width:100%}
+#teach{border:2px dashed var(--late)}
+</style>
+<svg id="scene" class="scene" viewBox="0 0 600 190" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Un camino con trece postas sube de noche hacia una gran piedra luminosa">
+  <defs><radialGradient id="g"><stop offset="0" stop-color="#ffe9a3"/><stop offset=".4" stop-color="#ff9f43" stop-opacity=".45"/><stop offset="1" stop-color="#ff5d73" stop-opacity="0"/></radialGradient><linearGradient id="s" x2="0" y2="1"><stop stop-color="#1a0a30"/><stop offset="1" stop-color="#6a2b74"/></linearGradient></defs>
+  <rect width="600" height="190" fill="url(#s)"/><g id="stars" fill="#fff6ea"></g>
+  <circle cx="455" cy="62" r="120" fill="url(#g)"/>
+  <path d="M300 190 380 100l28-14 20-42 34-12 28 22 14 38 34 22 62 60v16z" fill="#3b1a55"/><path d="m408 86 20-42 34-12 28 22 14 38-42 10z" fill="#ffd98a"/><path d="m428 44 34-12-6 44-48 10z" fill="#fff3cf"/>
+  <path d="M0 150q90-34 190-6t410 10v36H0z" fill="#2d1346"/><path d="M0 172q140-26 300-4t300-6v28H0z" fill="#24103a"/>
+  <path d="M30 182C120 150 150 178 230 160s90-40 150-34 60-14 62-40" fill="none" stroke="#ffd23f" stroke-width="4" stroke-dasharray="1 13" stroke-linecap="round"/>
+</svg>
+<main id="map" class="wrap">
+  <div class="hero"><small id="mSub">Cargando…</small><h2 id="mTit">Ruta InVerso</h2><p id="mGan"></p></div>
+  <section class="rules hide" id="nov" style="background:var(--bg2);border-radius:18px;padding:14px 16px;margin:14px 0"><b>Novedades</b><p id="novT" style="margin:4px 0 10px"></p><button class="btn sec" id="novB" style="background:var(--card)">Entendido</button></section>
+  <section class="hoy" id="hoy"></section>
+  <label id="qBox" class="note hide">Trimestre <select id="qSel"></select></label>
+  <div class="weeks" id="weeks" aria-label="Semanas del trimestre"></div>
+  <section class="week"><h3 id="wTit"></h3><p class="note" id="wRange" style="margin-top:2px"></p><div class="trail" id="trail"></div></section>
+  <div class="row"><button class="btn" id="bRank">Ver ranking</button><button class="btn sec hide" id="bIns">Instalar en el celular</button></div>
+  <details><summary>Cómo se juega</summary><ul>
+    <li>Cada posta se abre a las 0:00 de su día. No se pueden adelantar.</li>
+    <li>La lectura suma 5 puntos, el juego hasta 15 y cada acierto 10. Si respondés rápido, 5 más.</li>
+    <li>Una posta atrasada se puede hacer, pero vale la mitad.</li>
+    <li>Cada día sin hacer su posta a tiempo resta 10 puntos de la semana. Se cuenta desde tu primer día, y nunca bajás de cero.</li>
+    <li>El viernes es el repaso: vuelven las preguntas que te costaron.</li>
+    <li>El desafío del sábado es para la clase: suma, pero no resta si faltás.</li>
+    <li>Si salís a la mitad, seguís donde estabas.</li></ul></details>
+  <details id="teach" class="hide"><summary>Modo docente</summary>
+    <p class="note">El avance de este modo se guarda aparte: no toca tu progreso real.</p>
+    <label class="note" for="simDate">Simular la fecha</label><input type="date" id="simDate" >
+    <div class="row"><button class="btn sec" id="bReset">Borrar avance de prueba</button><button class="btn sec" id="bOut">Salir del modo docente</button></div></details>
+  <p class="note" style="margin-bottom:30px">Las lecturas son un resumen de la guía InVerso de cada trimestre. No es una publicación oficial. Biblia Reina-Valera 1909. Voz: Piper «daniela», datos de OpenSLR 61, CC BY-SA 4.0.</p>
+</main>
+
+<style>#login form{display:grid;gap:12px;margin:16px 0 30px}#login label{font-weight:800}#login label input{margin-top:4px;font-weight:400}#lErr{color:var(--bad);font-weight:700;margin:0}.tabs{display:flex;gap:6px;margin:14px 0 0}.tabs button{flex:1 1 auto;background:var(--bg2);font-weight:800;font-size:14px;padding:0 6px}.tabs .sel{background:var(--sky);color:#0d2340}:root[data-theme=light] .tabs .sel{color:#fff}</style>
+<main id="login" class="wrap hide"><div class="hero"><h2>¿Quién juega?</h2><p>La primera vez, elegí un apodo y un PIN. Después usá siempre los mismos, en cualquier celular.</p></div>
+  <form id="lForm"><label for="lGru">Código del grupo<input id="lGru" autocomplete="off" autocapitalize="characters" maxlength="20" required></label>
+  <label for="lNom">Nombre o apodo<input id="lNom" autocomplete="off" maxlength="24" required></label><p class="note" style="margin:-6px 0 0">Lo van a ver los demás en el ranking. No pongas tu apellido.</p>
+  <label for="lPin">PIN de 4 números<input id="lPin" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="off" required></label><p class="note" style="margin:-6px 0 0">Inventá uno nuevo: no uses el del celular ni el del banco.</p>
+  <p id="lErr" role="alert"></p><button class="btn" id="lBtn">Entrar</button></form></main>
+
+<style>
+#play{padding-bottom:40px}
+.top{display:flex;align-items:center;gap:10px;padding-block:12px}.top button{background:var(--bg2);width:44px;padding:0;font-size:20px}.cnt{font-weight:800;color:var(--mute);font-size:14px}
+.bar{flex:1;height:12px;background:var(--bg2);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+.kind{display:inline-block;font-weight:800;font-size:14px;padding:4px 10px;border-radius:99px;background:var(--bg2);color:var(--sky);margin-right:6px}.kind.l{background:var(--late);color:#2d1400}
+.q{font:800 23px/1.2 "Baloo 2",Nunito,sans-serif;margin:12px 0 6px}.sub{color:var(--mute);margin:0 0 12px}
+.timer{height:8px;background:var(--bg2);border-radius:6px;overflow:hidden;margin:10px 0 16px}.timer i{display:block;height:100%;background:var(--star)}
+.opts{display:grid;gap:10px}.opt,.pairs button{background:var(--card);text-align:left;padding:12px 16px;font-weight:700;box-shadow:inset 0 -4px 0 #0002}
+#stage .ok:not(.fb){background:var(--ok);color:#06301f}#stage .bad:not(.fb){background:var(--acc);color:#fff}.gone{opacity:.25;pointer-events:none}
+.vf{grid-template-columns:1fr 1fr}.vf .opt{text-align:center;font-size:19px;min-height:72px}
+.verse{background:var(--card);border-radius:16px;padding:16px;font-size:19px;line-height:1.9}.slot{display:inline-block;min-width:80px;border-bottom:3px solid var(--sky);text-align:center;font-weight:800;margin:0 2px;line-height:1.3;border-radius:6px}
+.bank{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.bank button{background:var(--bg2);padding:6px 14px;font-weight:800;text-align:left}.used{opacity:.25}
+.shake{animation:shake .3s;background:var(--acc)!important;color:#fff}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.jok{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}.jok button{background:var(--bg2);padding:0 12px;font-weight:800;font-size:14px}.jok button[disabled]{opacity:.4}
+.hint{background:var(--bg2);padding:12px 14px;border-radius:12px}
+.fb{margin-top:16px;border-radius:18px;padding:16px;background:var(--card)}.fb h3{font-size:22px}.fb.ok h3{color:var(--ok)}.fb.bad h3{color:var(--bad)}.fb p{margin:6px 0 12px}.fb .btn{width:100%}
+.read{background:var(--card);border-radius:20px;padding:18px;margin-top:14px}.read p{margin:0 0 12px;font-size:17px;line-height:1.6}.read li{margin-bottom:12px;font-size:17px}
+blockquote{margin:14px 0 0;padding:14px;background:var(--bg2);border-radius:12px;font-weight:700}cite{display:block;font-style:normal;color:var(--mute);font-size:14px;margin-top:4px}
+.listen{display:flex;gap:12px;align-items:center;margin-top:12px}.listen .bar{height:8px}.listen .bar i{background:var(--sky)}
+.grid{display:grid;gap:2px;margin:12px 0;user-select:none;-webkit-user-select:none;touch-action:none}.grid button{min-height:0;aspect-ratio:1;border-radius:7px;background:var(--card);font:800 clamp(15px,4.6vw,21px) "Baloo 2",sans-serif;padding:0}
+.grid .sel{background:var(--sky);color:#0d2340}.grid .f{background:var(--ok);color:#06301f}.grid .show{background:var(--late);color:#2d1400}
+.words{display:flex;flex-wrap:wrap;gap:6px}.words span{background:var(--bg2);border-radius:99px;padding:3px 12px;font-weight:800;font-size:14px}.words .f{background:var(--ok);color:#06301f;text-decoration:line-through}
+.pairs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.pairs div{display:grid;gap:10px;align-content:start}.pairs button{padding:10px 12px;font-size:15px;line-height:1.3}.pairs .sel{outline:3px solid var(--sky)}.pairs .ok{pointer-events:none}
+.built{background:var(--card);border-radius:16px;padding:14px 14px 14px 34px;min-height:70px;font-size:17px;margin:0;font-weight:700}.built.v{padding-left:14px;list-style:none}.built.v li{display:inline}
+.cw{display:grid;gap:2px;margin:12px auto;max-width:460px}.cw span{aspect-ratio:1;border-radius:5px;background:var(--card);display:grid;place-items:center;font:800 clamp(14px,4vw,20px) "Baloo 2",sans-serif;position:relative;cursor:pointer}.cw span.x{background:none;cursor:default}.cw .now{outline:3px solid var(--sky);outline-offset:-2px}.cw .f{background:var(--ok);color:#06301f}.cw .show{background:var(--late);color:#2d1400}.cw i{position:absolute;top:1px;left:3px;font:700 10px Nunito,sans-serif;opacity:.8}
+.clue{background:var(--bg2);border-radius:14px;padding:12px 14px;margin-bottom:10px;font-weight:700}
+.clues{display:grid;gap:6px;margin-top:12px}.clues button{background:var(--card);text-align:left;padding:8px 12px;font-size:15px}.clues .f{opacity:.5;text-decoration:line-through}
+</style>
+<main id="play" class="wrap hide">
+  <div class="top"><button id="bExit" aria-label="Salir y guardar">✕</button><div class="bar"><i id="prog"></i></div><span class="cnt" id="cnt"></span></div>
+  <div id="stage"></div>
+</main>
+
+<style>
+#end,#rank{text-align:center;padding-block:24px 40px}#end h2,#rank h2{font-size:34px}.big{font:800 58px/1.1 "Baloo 2",sans-serif;color:var(--star);margin:8px 0}
+.stats{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:14px 0}.stats div{background:var(--card);border-radius:16px;padding:12px 16px;min-width:96px}.stats b{display:block;font:800 26px/1.1 "Baloo 2",sans-serif}
+.board{text-align:left;background:var(--card);border-radius:20px;padding:8px;margin:12px 0}.board div,.sum div{display:flex;gap:12px;padding:8px 12px;border-radius:14px;justify-content:space-between;align-items:center}.board .me{background:var(--bg2);outline:2px solid var(--sky)}.board b{flex:1}
+.sum{text-align:left;background:var(--bg2);border-radius:16px;padding:8px 4px;margin:14px 0}
+</style>
+<main id="end" class="wrap hide"><h2 id="eTit"></h2><div class="big" id="ePts"></div><div class="stats" id="eStats"></div><p id="eNote"></p><div class="row" style="justify-content:center"><button class="btn" id="bBack">Volver al mapa</button><button class="btn sec" id="bCopy">Copiar resultado para WhatsApp</button></div></main>
+<main id="rank" class="wrap hide"><h2 id="rTit">Mi semana</h2><div class="big" id="rTot"></div><div class="sum" id="rSum"></div>
+  <div id="rLoc"><label class="note" for="name" style="display:block;text-align:left">Tu nombre</label><input id="name" maxlength="24" autocomplete="off"></div>
+  <h3 style="margin-top:22px" id="rH">Así se verá el ranking</h3><div class="tabs hide" id="tabs"></div><p class="note" id="rNote">Los demás nombres son de ejemplo hasta conectar la planilla de la clase.</p><div class="board" id="board"></div>
+  <div class="row" style="justify-content:center"><button class="btn" id="bRB">Volver al mapa</button><button class="btn sec hide" id="bSal">Cambiar de jugador</button></div></main>
+
+<script src="config.js"></script>
+<script>
+{
+const API=(window.RUTA&&RUTA.api||"").trim();
+const VER=1; // al publicar una mejora: subir este número y el de version.json
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const mix=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const PTS={read:5,game:15,ok:10,fast:5,miss:10,perfect:20},COST={fifty:2,time:1,cite:1},TIME=25,WAIT=12;
+const DN=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"],AB=["Sáb","Dom","Lun","Mar","Mié","Jue","Vie","Sáb"];
+const LOCK='<svg viewBox="0 0 24 24" aria-label="Cerrada"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zm2 0h6V7a3 3 0 0 0-6 0z"/></svg>';
+let r0=7,st="";const rnd=()=>(r0=r0*16807%2147483647)/2147483647;for(let i=0;i<70;i++)st+=`<circle cx="${(rnd()*600).toFixed()}" cy="${(rnd()*120).toFixed()}" r="${(.5+rnd()*1.3).toFixed(1)}" opacity="${(.4+rnd()*.6).toFixed(1)}"/>`;$("stars").innerHTML=st;
+
+// ---- estado: el modo docente usa otra memoria ----
+let docente=!API&&location.hash==="#docente";
+const key=()=>docente?"rutaInverso.docente":"rutaInverso";
+const fresh=()=>({visto:0,token:"",grupo:"",pend:[],off:0,stars:5,days:{},prog:{},miss:{},first:"",name:"",sim:""});let S;
+function load(){S=fresh();try{S={...S,...JSON.parse(localStorage.getItem(key())||"{}")}}catch(e){}if(docente&&!S.sim)S.sim="2026-12-28"}
+const save=()=>{try{localStorage.setItem(key(),JSON.stringify(S))}catch(e){}};
+load();
+
+// ---- fechas ----
+const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const D=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)},add=(s,n)=>{const d=D(s);d.setDate(d.getDate()+n);return ymd(d)};
+const nice=s=>{const d=D(s);return DN[d.getDay()]+" "+d.getDate()+"/"+(d.getMonth()+1)};
+const TZ=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Argentina/Buenos_Aires",year:"numeric",month:"2-digit",day:"2-digit"});
+const today=()=>docente?S.sim:API?TZ.format(Date.now()+S.off):ymd(new Date());
+
+// ---- lecciones ----
+let IDX=[],QS=[],sel=1;const LEC={};
+const lec=async n=>LEC[n]||(LEC[n]=await fetch(`${IDX[n-1].t}/l${String(IDX[n-1].l).padStart(2,"0")}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}));
+const lk=n=>IDX[n-1].t+"-"+IDX[n-1].l,id=(n,i)=>lk(n)+"-"+i,date=(n,i)=>add(IDX[n-1].inicio,i);
+const curWeek=()=>{let w=1;for(const x of IDX)if(today()>=x.inicio)w=x.n;return w};
+function status(n,i){const r=S.days[id(n,i)],d=date(n,i),t=today();return r?(r.on?"done":"donelate"):t<d?"locked":t===d?"open":"late"}
+const title=(L,i)=>i<6?L.dias[i].titulo:i===6?"Repaso de la semana":"Desafío en clase";
+const GN={sopa:"Sopa de letras",pares:"Unir parejas",orden:"Ordenar"};
+
+function week(n){let got=0,miss=0;for(let i=0;i<8;i++){const r=S.days[id(n,i)];if(r)got+=r.pts;const d=date(n,i);if(i<7&&S.first&&d>=S.first&&d<today()&&!(r&&r.on))miss++}return{got,miss,tot:Math.max(0,got-miss*PTS.miss)}}
+function streak(){const on={};for(const x of IDX)for(let i=0;i<7;i++){const r=S.days[id(x.n,i)];if(r&&r.on)on[date(x.n,i)]=1}let d=today(),c=0;if(!on[d])d=add(d,-1);while(on[d]){c++;d=add(d,-1)}return c}
+function hud(){$("hStars").textContent=S.stars;$("hStreak").textContent=streak();$("hPts").textContent=week(curWeek()).tot}
+function show(v){for(const m of["map","play","end","rank","login"])$(m).classList.toggle("hide",m!==v);$("scene").classList.toggle("hide",v!=="map");scrollTo(0,0)}
+
+// ---- mapa ----
+async function map(){
+  $("teach").classList.toggle("hide",!docente);if(docente){$("teach").open=true;$("simDate").value=S.sim}
+  let L;try{L=await lec(sel)}catch(e){$("mSub").textContent="No se pudo cargar la lección. Revisá la conexión y volvé a entrar.";return}
+  const w=IDX[sel-1],t=today();
+  $("mSub").textContent=`${w.q.nombre} · Lección ${w.l} · ${w.pasaje}`;$("mTit").textContent=w.titulo;$("mGan").textContent=w.gancho;
+  $("wTit").textContent="Estación "+w.l;$("qBox").classList.toggle("hide",QS.length<2);$("qSel").innerHTML=QS.map(q=>`<option value="${esc(q.id)}" ${q.id===w.t?"selected":""}>${esc(q.nombre)}</option>`).join("");$("wRange").textContent=`Del ${nice(date(sel,0))} al ${nice(date(sel,7))}`;
+  $("weeks").innerHTML=IDX.filter(x=>x.t===w.t).map(x=>{const full=[0,1,2,3,4,5,6].every(i=>S.days[id(x.n,i)]);return`<button data-n="${x.n}" class="${x.n===sel?"sel ":""}${full?"full ":""}${x.inicio<=t?"past":""}" aria-label="Lección ${x.l}: ${esc(x.titulo)}">${x.l}</button>`}).join("");
+  const sb=$("weeks").querySelector(".sel");$("weeks").scrollLeft=sb.offsetLeft-$("weeks").offsetLeft-120;
+  $("trail").innerHTML=AB.map((a,i)=>{const s=status(sel,i),r=S.days[id(sel,i)],p=S.prog[id(sel,i)];
+    const what=i<6?`Lectura · ${GN[L.dias[i].juego.k]} · 7 preguntas`:i===6?"Crucigrama · 7 preguntas que te costaron":"Para conversar · 7 preguntas";
+    const sub=s==="locked"?`Se abre el ${nice(date(sel,i))}`:r?`${r.on?"Hecha a tiempo":"Hecha con atraso"} · ${r.ok}/7 · ${r.pts} pts`:p?"Empezada: seguí donde estabas":s==="open"?"Disponible hoy":i===7?"Todavía podés hacerla":"Atrasada: vale la mitad";
+    return`<button class="node ${s}" data-i="${i}" ${s==="open"||s==="late"?"":"disabled"}><span class="dot">${r?"✓":s==="locked"?LOCK:a}</span><span><b>${esc(title(L,i))}</b><span class="t">${what}</span><span class="t">${sub}</span></span></button>`}).join("");
+  // para hoy
+  const td=[];for(const x of IDX)for(let i=0;i<8;i++)if(date(x.n,i)===t)td.push([x.n,i]);
+  let h="";
+  const nx=IDX.find(x=>x.inicio>t);if(!td.length&&nx){const n=Math.round((D(nx.inicio)-D(t))/864e5);h=`<h3>${n===1?"Empieza mañana":"Faltan "+n+" días"}</h3><p style="margin:2px 0 0">${esc(nx.q.nombre)}: ${esc(nx.q.tema)}. La primera posta se abre el ${nice(nx.inicio)} a las 0:00.</p>`}
+  else if(!td.length)h=`<h3>Trimestre completo</h3><p style="margin:2px 0 0">El próximo va a aparecer acá solo. Mientras tanto, podés hacer las postas que te faltaron.</p>`;
+  else{h=`<h3>Hoy, ${nice(t)}</h3>`;const nq=td.find(([n,i])=>n>1&&IDX[n-1].l===1&&i===0);if(nq)h+=`<p style="margin:2px 0 6px"><b>¡Trimestre nuevo!</b> ${esc(IDX[nq[0]-1].q.tema)}. El ranking arranca de cero; tu racha y tus estrellas siguen.</p>`;for(const[n,i]of td){const X=await lec(n),r=S.days[id(n,i)];h+=r?`<p style="margin:6px 0 0">✓ ${esc(title(X,i))}: hecha</p>`:`<button class="btn" data-go="${n}-${i}">${S.prog[id(n,i)]?"Seguir":"Jugar"}: ${esc(title(X,i))}</button>`}}
+  $("hoy").innerHTML=h;hud();
+  const nv=S.visto&&S.visto<VER&&NOV;$("nov").classList.toggle("hide",!nv);if(nv)$("novT").textContent=NOV;else if(S.visto!==VER){S.visto=VER;save()}
+}
+$("novB").onclick=()=>{S.visto=VER;save();$("nov").classList.add("hide")};
+$("weeks").onclick=e=>{const b=e.target.closest("button");if(b){sel=+b.dataset.n;map()}};
+$("trail").onclick=e=>{const b=e.target.closest(".node");if(b&&!b.disabled)start(sel,+b.dataset.i)};
+$("hoy").onclick=e=>{const b=e.target.closest("[data-go]");if(b)start(...b.dataset.go.split("-").map(Number))};
+function setDoc(v){docente=v;load();sel=curWeek();show("map");map()}
+let taps=0,tt;$("logo").onclick=()=>{clearTimeout(tt);tt=setTimeout(()=>taps=0,1500);if(++taps>=5&&!API){taps=0;leave();setDoc(!docente)}};
+addEventListener("hashchange",()=>{if(!API&&location.hash==="#docente"&&!docente){leave();setDoc(true)}});
+$("simDate").onchange=e=>{if(e.target.value){S.sim=e.target.value;save();sel=curWeek();map()}};
+$("bOut").onclick=()=>setDoc(false);
+$("bReset").onclick=()=>{const s=S.sim;S=fresh();S.sim=s;save();map()};
+
+// ---- audio ----
+const au=new Audio();au.preload="none";
+const aui=()=>{const b=$("bSpk");if(b){b.textContent=au.paused?"Escuchar":"Pausar";$("aProg").style.width=(au.duration?au.currentTime/au.duration*100:0)+"%"}};
+for(const e of["play","pause","timeupdate","ended"])au.addEventListener(e,aui);
+au.addEventListener("error",()=>{const m=$("aMsg");if(m)m.textContent="No se pudo cargar el audio. Podés leer el texto."});
+const hush=()=>{try{au.pause()}catch(e){}};
+
+// ---- partida ----
+let G=null,tick=0;
+const stop=()=>{clearInterval(tick);tick=0},leave=()=>{stop();hush();G=null};
+async function start(n,i){
+  const s=status(n,i);if(s!=="open"&&s!=="late")return;const L=await lec(n),k=id(n,i);
+  let p=S.prog[k];
+  if(!p){p={n:0,ok:0,raw:0,stars:0};
+    if(i>5){const all=[];L.dias.forEach((d,a)=>d.preguntas.forEach((q,b)=>all.push(a+"."+b)));
+      const bad=(S.miss[lk(n)]||[]),used=i===7&&S.prog["r"+lk(n)]||[];p.qs=mix(bad.filter(x=>!used.includes(x))).concat(mix(all.filter(x=>!bad.includes(x)&&!used.includes(x)))).slice(0,7);if(i===6)S.prog["r"+lk(n)]=p.qs}
+    S.prog[k]=p;if(!S.first)S.first=today();save()}
+  const ids=p.qs||[0,1,2,3,4,5,6].map(b=>i+"."+b),qs=ids.map(x=>{const[a,b]=x.split(".");return{...L.dias[a].preguntas[b],id:x,day:L.dias[a]}});
+  const first=i<6?[{k:"read"},{k:L.dias[i].juego.k}]:i===6?[{k:"cruci"}]:[{k:"debate"}];
+  G={n,i,k,L,p,day:L.dias[i],steps:[...first,...qs]};show("play");step()}
+const isLate=()=>G.i<7&&today()!==date(G.n,G.i);
+const head=t=>`<span class="kind">${t}</span>${isLate()?'<span class="kind l">Atrasada: mitad de puntos</span>':""}`;
+function step(){stop();hush();const s=G.steps[G.p.n];G.done=false;$("prog").style.width=G.p.n/G.steps.length*100+"%";$("cnt").textContent=`${G.p.n+1}/${G.steps.length}`;
+  ({read,sopa,pares,orden,cruci,debate}[s.k]||ask)(s);scrollTo(0,0)}
+function award(base,ok,txt,x,ref){ // se guarda al instante: salir y volver no paga dos veces
+  G.done=true;stop();const pts=isLate()?Math.floor(base/2):base,p=G.p;p.raw+=pts;p.base=(p.base||0)+base;if(ok){p.stars++;S.stars++}p.n++;p.seen=-1;save();hud();
+  $("fb").innerHTML=`<div class="fb ${ok?"ok":"bad"}"><h3>${txt}${pts?` +${pts} pts`:""}</h3>${x?`<p>${esc(x)}${ref&&!ref.startsWith("Lección")?` <b>(${esc(ref)})</b>`:""}</p>`:""}<button class="btn" id="next">${p.n>=G.steps.length?"Terminar":"Siguiente"}</button></div>`;
+  $("fb").scrollIntoView({block:"nearest",behavior:"smooth"})}
+const FB='<div id="fb"></div>';
+
+function read(){const d=G.day;$("stage").innerHTML=`${head("Lectura de un minuto")}<div class="q">${esc(d.titulo)}</div><p class="sub">Leela o escuchala. No hace falta haber abierto el folleto.</p>
+  <div class="listen"><button class="btn" id="bSpk">Escuchar</button><div class="bar"><i id="aProg"></i></div></div><p class="note" id="aMsg"></p>
+  <div class="read">${d.texto.map(p=>`<p>${esc(p)}</p>`).join("")}<blockquote>${esc(d.versiculo.t)}<cite>${esc(d.versiculo.ref)}</cite></blockquote></div>
+  <div id="fb"><div class="row"><button class="btn" id="bRead" disabled style="width:100%">Ya lo leí (${WAIT})</button></div></div>`;
+  au.src=`${IDX[G.n-1].t}/audio/l${String(IDX[G.n-1].l).padStart(2,"0")}d${G.i}.mp3`;$("bSpk").onclick=()=>au.paused?au.play().catch(()=>{$("aMsg").textContent="No se pudo reproducir. Probá otra vez."}):au.pause();
+  let w=WAIT;tick=setInterval(()=>{const b=$("bRead");if(!b)return stop();if(--w<=0){stop();b.disabled=false;b.textContent="Ya lo leí"}else b.textContent=`Ya lo leí (${w})`},1000);
+  $("bRead").onclick=()=>{hush();award(PTS.read,true,"¡Lectura completa!","Ahora, a jugar con lo que leíste.")}}
+function debate(){$("stage").innerHTML=`${head("Para conversar en clase")}<div class="q">Antes de jugar, charlen</div><div class="read"><ol style="margin:0;padding-left:22px">${G.L.debate.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></div><div id="fb"><button class="btn" id="bRead" style="width:100%;margin-top:14px">Empezar el desafío</button></div>`;
+  $("bRead").onclick=()=>{G.p.n++;save();step()}}
+
+// sopa de letras: arrastrar, o tocar primera y última letra
+const Z=10,DR=[[0,1],[1,0],[1,1],[-1,1]];
+function build(ws){for(let v=0;;v++){const g=Array(Z*Z).fill(""),pos={},hv=mix([0,1]),dg=mix([2,3]);let ok=true;
+  // reparto fijo: dos palabras en diagonal (una baja, otra sube) y el resto alternando horizontal y vertical
+  const di=mix(ws.filter(w=>w.length<9)).slice(0,2),dir={};di.forEach((w,i)=>dir[w]=dg[i]);ws.filter(w=>!di.includes(w)).forEach((w,i)=>dir[w]=hv[i%2]);
+  for(const w of ws.slice().sort((x,y)=>y.length-x.length)){const[a,b]=DR[v<300?dir[w]:Math.random()*4|0],L=w.length-1;let put=false;
+    for(const p of mix([...g.keys()])){const r=p/Z|0,c=p%Z,R=r+a*L,C=c+b*L;if(R<0||R>=Z||C>=Z)continue;
+      const ix=[...w].map((_,i)=>(r+a*i)*Z+c+b*i);if(ix.every((x,i)=>!g[x]||g[x]===w[i])){ix.forEach((x,i)=>g[x]=w[i]);pos[w]=ix;put=true;break}}if(!put){ok=false;break}}
+  if(ok)return{c:g.map(x=>x||"ABCDEFGHILMNOPRSTUV"[Math.random()*19|0]),pos}}}
+function sopa(){const j=G.day.juego,b=build(j.palabras),found=new Set();let a=null;
+  $("stage").innerHTML=`${head("Sopa de letras")}<div class="q">Encontrá las palabras</div><p class="sub">Hay palabras en horizontal, vertical y diagonal. Deslizá el dedo sobre cada una, o tocá la primera letra y después la última.</p><div class="words">${j.palabras.map(w=>`<span data-w="${w}">${w}</span>`).join("")}</div><div class="grid" id="sg" style="grid-template-columns:repeat(${Z},minmax(0,1fr))">${b.c.map((c,k)=>`<button data-k="${k}">${c}</button>`).join("")}</div><button class="btn sec" id="give">Mostrar las que faltan</button>${FB}`;
+  const g=$("sg"),C=g.children,line=(x,y)=>{const r=x/Z|0,c=x%Z,R=y/Z|0,K=y%Z,dr=Math.sign(R-r),dc=Math.sign(K-c),l=Math.max(Math.abs(R-r),Math.abs(K-c));if(R!==r&&K!==c&&Math.abs(R-r)!==Math.abs(K-c))return null;return Array.from({length:l+1},(_,i)=>(r+dr*i)*Z+c+dc*i)};
+  const paint=ix=>{for(const e of C)e.classList.remove("sel");ix&&ix.forEach(i=>C[i].classList.add("sel"))},at=e=>{const t=document.elementFromPoint(e.clientX,e.clientY)?.closest("#sg button");return t?+t.dataset.k:null};
+  const end=()=>{$("give").classList.add("hide");const n=found.size,t=j.palabras.length;award(Math.round(PTS.game*n/t),n===t,n===t?"¡Las encontraste todas!":`Encontraste ${n} de ${t}`,"Son las palabras clave de hoy.")};
+  const chk=(x,y)=>{const ix=line(x,y);if(!ix)return;const s=ix.map(i=>b.c[i]).join(""),w=j.palabras.find(w=>!found.has(w)&&(w===s||w===[...s].reverse().join("")));if(!w)return;found.add(w);ix.forEach(i=>C[i].classList.add("f"));document.querySelector(`[data-w="${w}"]`).classList.add("f");if(found.size===j.palabras.length)end()};
+  let down=null;g.onpointerdown=e=>{if(G.done)return;const k=at(e);if(k==null)return;down=k;if(a!==null&&a!==k){const o=a;a=null;paint();chk(o,k);down=null}else paint([k])};
+  g.onpointermove=e=>{if(down===null)return;const k=at(e);if(k!=null)paint(line(down,k)||[down])};
+  g.onpointerup=e=>{if(down===null)return;const k=at(e);if(k===down||k==null)a=down;else{a=null;paint();chk(down,k)}down=null};
+  $("give").onclick=()=>{j.palabras.forEach(w=>{if(!found.has(w))b.pos[w].forEach(i=>C[i].classList.add("show"))});end()}}
+const shake=b=>{b.classList.add("shake");setTimeout(()=>b.classList.remove("shake"),350)},errs=n=>n?`Listo, con ${n} error${n>1?"es":""}.`:"¡Perfecto!";
+function pares(){const j=G.day.juego;let s=null,er=0,n=0;$("stage").innerHTML=`${head("Unir parejas")}<div class="q">${esc(j.ayuda)}</div><p class="sub">Tocá uno de la izquierda y después su pareja.</p><div class="pairs"><div>${j.pares.map((p,k)=>`<button data-l="${k}">${esc(p[0])}</button>`).join("")}</div><div>${mix(j.pares.map((_,k)=>k)).map(k=>`<button data-r="${k}">${esc(j.pares[k][1])}</button>`).join("")}</div></div>${FB}`;
+  document.querySelector(".pairs").onclick=e=>{const b=e.target.closest("button");if(!b||G.done)return;if(b.dataset.l){document.querySelectorAll("[data-l]").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");s=b}else if(s){if(b.dataset.r===s.dataset.l){b.classList.add("ok");s.classList.remove("sel");s.classList.add("ok");s=null;if(++n===j.pares.length)award(Math.max(5,PTS.game-3*er),!er,errs(er),"Estas ideas te van a servir en las preguntas.")}else{er++;shake(b)}}}}
+function orden(){const j=G.day.juego,v=j.modo==="versiculo";let n=0,er=0;$("stage").innerHTML=`${head(v?"Armar el versículo":"Línea de tiempo")}<div class="q">${v?"Ordená "+esc(j.ayuda):esc(j.ayuda)}</div><p class="sub">Tocá los fragmentos en orden.</p><ol class="built ${v?"v":""}" id="bu"></ol><div class="bank" id="ob">${mix(j.partes.map((_,k)=>k)).map(k=>`<button data-o="${k}">${esc(j.partes[k])}</button>`).join("")}</div>${FB}`;
+  $("ob").onclick=e=>{const b=e.target.closest("button");if(!b||G.done||b.classList.contains("used"))return;const t=j.partes[b.dataset.o];if(t===j.partes[n]){b.classList.add("used");n++;$("bu").insertAdjacentHTML("beforeend",`<li>${esc(t)} </li>`);if(n===j.partes.length)award(Math.max(5,PTS.game-3*er),!er,errs(er),v?"Leelo una vez más, en voz alta.":"Tener el orden claro ayuda a entender todo lo demás.")}else{er++;shake(b)}}}
+function cruci(){const c=G.L.crucigrama,W=c.palabras.map(([w,r,k,d,cl])=>({w,cl,ix:[...w].map((_,i)=>d==="h"?r*c.ancho+k+i:(r+i)*c.ancho+k)}));W.sort((a,b)=>a.ix[0]-b.ix[0]);
+  const num={};let q=0;W.forEach(x=>{num[x.ix[0]]??=++q;x.n=num[x.ix[0]]});const on=new Set(W.flatMap(x=>x.ix));let cur=0,n=0;
+  $("stage").innerHTML=`${head("Crucigrama")}<div class="q">El crucigrama de la semana</div><div class="cw" id="cw" style="grid-template-columns:repeat(${c.ancho},minmax(0,1fr))">${Array.from({length:c.alto*c.ancho},(_,i)=>on.has(i)?`<span data-c="${i}">${num[i]?`<i>${num[i]}</i>`:""}<b></b></span>`:'<span class="x"></span>').join("")}</div><div class="clue" id="clue"></div><form id="cf" style="display:flex;gap:8px"><input id="cin" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Tu respuesta"><button class="btn" style="flex:none">Poner</button></form><div class="clues" id="cl"></div><button class="btn sec" id="give" style="margin-top:12px">Mostrar las que faltan</button>${FB}`;
+  const C=$("cw").children,nm=s=>s.toUpperCase().normalize("NFD").replace(/[^A-Z\u0303]/g,"").normalize("NFC");
+  const put=(x,cls)=>x.ix.forEach((i,k)=>{C[i].querySelector("b").textContent=x.w[k];if(!C[i].classList.contains("f"))C[i].classList.add(cls)});
+  const go=i=>{cur=i;const x=W[i];for(const e of C)e.classList.remove("now");x.ix.forEach(k=>C[k].classList.add("now"));$("clue").textContent=`${x.n}. ${x.cl} (${x.w.length} letras)`;$("cl").innerHTML=W.map((y,k)=>`<button data-k="${k}" class="${y.ok?"f":""}">${y.n}. ${esc(y.cl)}</button>`).join("")};
+  const end=()=>{for(const e of["cf","cl","clue","give"])$(e).classList.add("hide");for(const e of C)e.classList.remove("now");award(Math.round(PTS.game*n/W.length),n===W.length,n===W.length?"¡Crucigrama completo!":`Completaste ${n} de ${W.length}`,"Ahora vuelven las preguntas que más te costaron.")};
+  $("cl").onclick=e=>{const b=e.target.closest("button");if(b){go(+b.dataset.k);$("cin").focus()}};$("cw").onclick=e=>{const s=e.target.closest("[data-c]");if(!s||G.done)return;const k=W.findIndex((x,i)=>!x.ok&&x.ix.includes(+s.dataset.c));if(k>=0)go(k)};
+  $("cf").onsubmit=e=>{e.preventDefault();const x=W[cur];if(G.done||x.ok)return;if(nm($("cin").value)===x.w){x.ok=true;n++;put(x,"f");$("cin").value="";const k=W.findIndex(y=>!y.ok);k<0?end():go(k)}else shake($("cin"))};
+  $("give").onclick=()=>{W.forEach(x=>{if(!x.ok)put(x,"show")});end()};go(0)}
+
+function ask(q){let left=TIME,pause=false,slow=G.p.seen===G.p.n;G.p.seen=G.p.n;save();const fill=[],ord=q.k==="t"?mix([0,1,2,3]):0,ws=q.k==="v"?mix([...q.ans,...q.extra]):0;let n=0,b="";
+  if(q.k==="t")b=`<div class="timer"><i id="tb"></i></div><div class="opts" id="op">${ord.map(j=>`<button class="opt" data-j="${j}">${esc(q.o[j])}</button>`).join("")}</div>`;
+  if(q.k==="vf")b='<div class="opts vf" id="op"><button class="opt" data-j="1">Verdadero</button><button class="opt" data-j="0">Falso</button></div>';
+  if(q.k==="v")b=`<div class="verse">${esc(q.text).replace(/___/g,()=>`<span class="slot" id="s${n++}">&nbsp;</span>`)}</div><div class="bank" id="op">${ws.map((w,j)=>`<button data-j="${j}">${esc(w)}</button>`).join("")}</div>`;
+  const cita=!q.ref.startsWith("Lección")&&q.k!=="v",dis=c=>S.stars<c?"disabled":"";
+  $("stage").innerHTML=`${head({t:"Trivia con tiempo",vf:"¿Verdadero o falso?",v:"Versículo oculto · "+esc(q.ref)}[q.k])}<div class="q">${q.k==="v"?"Completá el texto":esc(q.q)}</div>${b}<div class="jok" id="jk">${q.k==="t"?`<button id="jF" ${dis(COST.fifty)}>50/50 · ${COST.fifty}★</button><button id="jT" ${dis(COST.time)}>+10 s · ${COST.time}★</button>`:""}${cita?`<button id="jC" ${dis(COST.cite)}>Ver cita · ${COST.cite}★</button>`:""}<button id="jR">Releer la lectura</button></div><div id="hint"></div>${FB}`;
+  if(q.k==="t")tick=setInterval(()=>{if(pause)return;left-=.1;$("tb").style.width=Math.max(0,Math.min(1,left/TIME))*100+"%";if(left<=0)fin(false,"Se acabó el tiempo")},100);
+  const fin=(ok,msg)=>{if(G.done)return;$("jk").classList.add("hide");$("hint").innerHTML="";let base=0;if(ok){base=PTS.ok;G.p.ok++;if(q.k==="t"&&!slow&&left>TIME/2){base+=PTS.fast;msg="¡Rápido y certero!"}}
+    const m=S.miss[lk(G.n)]=(S.miss[lk(G.n)]||[]).filter(x=>x!==q.id);if(!ok){m.push(q.id);(G.p.fail=G.p.fail||[]).push(q.id)}
+    if(q.k!=="v")for(const e of $("op").children){const j=+e.dataset.j;if(q.k==="t"?j===0:!!j===q.a)e.classList.add("ok")}
+    award(base,ok,msg||(ok?"¡Correcto!":"Casi…"),q.x,q.ref)};
+  $("op").onclick=e=>{const t=e.target.closest("button");if(!t||G.done)return;const j=+t.dataset.j;
+    if(q.k==="v"){if(t.classList.contains("used"))return;t.classList.add("used");$("s"+fill.length).textContent=ws[j];fill.push(ws[j]);if(fill.length===q.ans.length){const ok=q.ans.every((a,i)=>a===fill[i]);q.ans.forEach((a,i)=>{$("s"+i).classList.add(a===fill[i]?"ok":"bad");$("s"+i).textContent=a});fin(ok)}return}
+    const ok=q.k==="t"?j===0:!!j===q.a;if(!ok)t.classList.add("bad");fin(ok)};
+  const pay=(b,c)=>{S.stars-=c;b.disabled=true;save();hud()};
+  $("jk").onclick=e=>{const t=e.target;if(t.id==="jF"&&!t.disabled){pay(t,COST.fifty);mix([1,2,3]).slice(0,2).forEach(j=>$("op").querySelector(`[data-j="${j}"]`).classList.add("gone"))}
+    if(t.id==="jT"&&!t.disabled){pay(t,COST.time);left+=10}if(t.id==="jC"&&!t.disabled){pay(t,COST.cite);$("hint").innerHTML=`<div class="hint">Buscá <b>${esc(q.ref)}</b> en tu Biblia. El reloj está en pausa.</div>`;pause=true;slow=true}
+    if(t.id==="jR"){if(pause&&$("hint").dataset.r){pause=false;delete $("hint").dataset.r;$("hint").innerHTML="";t.textContent="Releer la lectura"}else{pause=slow=true;$("hint").dataset.r=1;$("hint").innerHTML=`<div class="hint">${q.day.texto.map(p=>`<p style="margin:0 0 8px">${esc(p)}</p>`).join("")}</div>`;t.textContent="Cerrar y seguir"}}}}
+
+$("stage").addEventListener("click",e=>{if(e.target.id==="next"&&G)G.p.n>=G.steps.length?finish():step()});
+$("bExit").onclick=()=>{leave();show("map");map()};
+let share="";
+function finish(){stop();const p=G.p,late=isLate(),b=!late&&p.ok===7?PTS.perfect:0;if(b)S.stars+=3;S.days[G.k]={on:!late,ok:p.ok,pts:p.raw+b,date:today()};delete S.prog[G.k];save();hud();
+  const s=streak(),t=title(G.L,G.i);$("eTit").textContent=G.i===7?"¡Desafío superado!":"¡Posta completada!";$("ePts").textContent=`+${p.raw+b} pts`;
+  $("eStats").innerHTML=`<div><b>${p.ok}/7</b>aciertos</div><div><b>${s}</b>${s===1?"día":"días"} de racha</div><div><b>+${p.stars+(b?3:0)}★</b>estrellas</div>${b?`<div><b>+${b}</b>posta perfecta</div>`:""}`;
+  $("eNote").textContent=late?"Lo importante es que la hiciste. Mañana, en su día, vale el doble.":G.i===7?"Gracias por jugar en clase.":G.i===6?"Mañana nos vemos en la clase para el desafío.":"Volvé mañana y seguí la racha.";
+  share=`Ruta InVerso, lección ${IDX[G.n-1].l}: «${t}»\n${p.ok}/7 aciertos, ${p.raw+b} puntos y ${s} ${s===1?"día":"días"} de racha. ¿Me alcanzás?`;$("bCopy").textContent="Copiar resultado para WhatsApp";const k=G.k;
+  if(API){S.pend.push({t:IDX[G.n-1].t,n:IDX[G.n-1].l,i:G.i,ok:p.ok,base:p.base||0,fall:p.fail||[]});save();const l=S.days[k];sync().then(()=>{const d=S.days[k];hud();if(!d){$("eNote").textContent="Esta posta todavía no está abierta. Revisá la fecha del celular.";$("ePts").textContent="0 pts"}else if(ERR)$("eNote").textContent=ERR;else if(d.pts!==l.pts){$("ePts").textContent=`+${d.pts} pts`;$("eNote").textContent=d.on?"Terminada a tiempo: vale el puntaje completo.":"Se registró fuera de su día: vale la mitad."}})}
+  G=null;show("end")}
+$("bCopy").onclick=e=>navigator.clipboard.writeText(share).then(()=>e.target.textContent="Copiado",()=>e.target.textContent="No se pudo copiar");
+$("bBack").onclick=$("bRB").onclick=()=>{show("map");map()};
+function rank(){const w=week(curWeek());$("rTot").textContent=w.tot+" pts";$("rSum").innerHTML=`<div><span>Puntos ganados</span><b>${w.got}</b></div><div><span>Días sin posta a tiempo: ${w.miss}</span><b>−${w.miss*PTS.miss}</b></div><div><span>Racha actual</span><b>${streak()}</b></div>`;
+  if(API)return board();
+  const L=[["Lucía",430],["Mateo",350],["Sofía",240],["Joaquín",130]].map(([a,b])=>({a,b})).concat({a:S.name||"Vos",b:w.tot,me:1}).sort((x,y)=>y.b-x.b);$("board").innerHTML=L.map((p,i)=>`<div class="${p.me?"me":""}"><span>${i+1}</span><b>${esc(p.a)}</b><span>${p.b} pts</span></div>`).join("")}
+let tab="";
+function board(){$("rLoc").classList.add("hide");$("bSal").classList.remove("hide");$("tabs").classList.remove("hide");$("rTit").textContent=S.name;$("rH").textContent="Ranking de "+(S.grupo||"la clase");
+  const T=[["actual","Esta semana"],["pasada","La pasada"],["trimestre","Trimestre"],["anterior","Anterior"]].filter(([k])=>NET&&NET[k]);if(!T.some(t=>t[0]===tab))tab=NET&&NET.pasada&&D(today()).getDay()===6?"pasada":"actual"; // el sabado en clase se muestra la semana que cierra
+  $("tabs").innerHTML=T.map(([k,t])=>`<button data-t="${k}" class="${k===tab?"sel":""}">${t}</button>`).join("");$("rNote").textContent=ERR||(NET?"":"Cargando…");
+  $("board").innerHTML=NET?NET[tab].map((p,i)=>`<div class="${p.me?"me":""}"><span>${i+1}</span><b>${esc(p.n)}</b><span>${+p.p} pts${p.r?` · racha ${+p.r}`:""}</span></div>`).join(""):""}
+$("tabs").onclick=e=>{const b=e.target.closest("button");if(b){tab=b.dataset.t;board()}};
+$("bSal").onclick=e=>{const b=e.target;if(S.pend.length){$("rNote").textContent="Tenés puntos sin enviar. Conectate antes de cambiar de jugador.";return}if(!b.dataset.c){b.dataset.c=1;b.textContent="Tocá otra vez para salir";return}delete b.dataset.c;b.textContent="Cambiar de jugador";NET=null;S=fresh();save();home()};
+$("bRank").onclick=()=>{$("name").value=S.name;tab="";rank();show("rank");if(API)sync().then(()=>S.token?rank():home())};$("name").oninput=e=>{S.name=e.target.value.trim();save();rank()};
+
+// ---- servidor (planilla) ----
+let NET=null,ERR="";const pk=x=>x.t+"-"+x.n+"-"+x.i;
+async function call(d){const c=new AbortController(),t=setTimeout(()=>c.abort(),25000);try{const r=await fetch(API,{method:"POST",body:JSON.stringify(d),signal:c.signal});const j=await r.json();if(!j.ok){const e=new Error(j.error);e.srv=true;throw e}return j}finally{clearTimeout(t)}}
+function take(j){NET=j;ERR="";S.off=j.ms-Date.now();S.name=j.nombre;S.grupo=j.grupo;if(j.token)S.token=j.token;const mine={};for(const x of S.pend){const k=pk(x);if(S.days[k])mine[k]=S.days[k]}S.days={...mine,...j.days};S.first=j.alta;for(const k in j.days)delete S.prog[k];save()}
+let busy=null;
+function sync(){if(!API||!S.token)return Promise.resolve();return busy=busy||(async()=>{try{while(S.pend.length){const x=S.pend[0];let j;try{j=await call({a:"posta",token:S.token,...x})}catch(e){if(!e.srv||e.message==="SESION"||e.message==="TRIMESTRE")throw e;S.pend.shift();delete S.days[pk(x)];save();continue}S.pend.shift();take(j)}take(await call({a:"estado",token:S.token}))}catch(e){if(e.srv&&e.message==="SESION"){S.token="";save()}ERR="Sin conexión con el ranking. Tus puntos quedan guardados en este celular y se envían cuando vuelva."}finally{busy=null}})()}
+async function home(){if(API&&!S.token){$("lGru").value=new URLSearchParams(location.search).get("grupo")||"";show("login");return}show("map");map()}
+$("lForm").onsubmit=async e=>{e.preventDefault();$("lErr").textContent="";$("lBtn").disabled=true;$("lBtn").textContent="Entrando…";try{const j=await call({a:"entrar",grupo:$("lGru").value,nombre:$("lNom").value,pin:$("lPin").value});S=fresh();take(j);$("lPin").value="";sel=curWeek();home()}catch(x){$("lErr").textContent=x.srv?x.message:"No hay conexión. Probá de nuevo."}$("lBtn").disabled=false;$("lBtn").textContent="Entrar"};
+addEventListener("online",()=>sync().then(hud));document.addEventListener("visibilitychange",()=>{if(!document.hidden&&API&&!G&&S.token)cargar().catch(()=>{}).then(sync).then(()=>{if(!S.token)home();else if(!$("map").classList.contains("hide"))map()})});
+if(API){for(const[r,h]of[["manifest","manifest.webmanifest"],["apple-touch-icon","icono-192.png"],["icon","icono-192.png"]]){const l=document.createElement("link");l.rel=r;l.href=h;document.head.append(l)}if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});let ins;addEventListener("beforeinstallprompt",e=>{e.preventDefault();ins=e;$("bIns").classList.remove("hide")});$("bIns").onclick=()=>{ins.prompt();$("bIns").classList.add("hide")}}
+
+$("qSel").onchange=e=>{const q=e.target.value,c=curWeek();sel=IDX[c-1].t===q?c:IDX.find(x=>x.t===q).n;map()};
+// Todos los trimestres publicados, uno detrás del otro. Agregar uno es sumar su carpeta y volver a armar trimestres.json.
+let NOV="";
+async function version(){try{const v=await fetch("version.json",{cache:"no-store"}).then(r=>r.json());if(v.v===VER)NOV=v.novedades||"";if(v.v>VER&&!G&&$("login").classList.contains("hide")&&sessionStorage.getItem("ver")!==String(v.v)){sessionStorage.setItem("ver",v.v);location.reload()}}catch(e){}}
+async function cargar(){await version();const x=await fetch("trimestres.json").then(r=>{if(!r.ok)throw 0;return r.json()});x.sort((a,b)=>a.inicio<b.inicio?-1:1);const I=[];for(const q of x)for(const l of q.lecciones)I.push({...l,t:q.id,q,l:l.n,n:I.length+1,inicio:add(q.inicio,7*(l.n-1))});if(I.length!==IDX.length)for(const k in LEC)delete LEC[k];QS=x;IDX=I}
+const guardar=()=>{if(API&&navigator.onLine)for(const x of IDX)if(x.t===IDX[curWeek()-1].t)lec(x.n).catch(()=>{})}; // para jugar sin conexión
+cargar().then(()=>{sel=curWeek();home();setTimeout(guardar,4000);if(API&&S.token)sync().then(()=>{if(!G){sel=curWeek();if(!S.token||!$("map").classList.contains("hide"))home()}});let l=today();setInterval(()=>{if(!G&&IDX.length&&today()!==l){l=today();cargar().catch(()=>{}).then(()=>{sel=curWeek();if(!$("map").classList.contains("hide"))map();sync()})}},30000)}).catch(()=>$("mSub").textContent="No se pudieron cargar las lecciones. Revisá la conexión y volvé a entrar.");
+}
+</script>
+</body>
+</html>

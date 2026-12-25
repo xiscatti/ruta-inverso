@@ -1,0 +1,709 @@
+{
+ "n": 3,
+ "titulo": "El dilema del profeta",
+ "pasaje": "Daniel 8",
+ "gancho": "El chasco de 1844 no prueba que Dios no guiara el movimiento. Daniel 8 repite y amplía la profecía.",
+ "dias": [
+  {
+   "titulo": "El chasco no es una derrota",
+   "texto": [
+    "Guillermo Miller, granjero bautista de Low Hampton, Nueva York, encontró que la historia coincidía con las profecías de Daniel. Creyó que el juicio y la segunda venida eran casi el mismo acontecimiento, y al llegar a los 2300 días esperó a Jesús en unos doce años.",
+    "Las fechas de 1843 y 1844 pasaron. El Gran Chasco se debió a una mala interpretación de la profecía.",
+    "Pero una interpretación fallida no prueba que Dios no guiara el movimiento. Los discípulos también sufrieron un chasco en el año 31, cuando vieron a Jesús en la cruz."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿A qué se dedicaba Guillermo Miller?",
+     "o": [
+      "Era granjero",
+      "Era abogado",
+      "Era médico",
+      "Era marinero"
+     ],
+     "ref": "Lección 3, introducción",
+     "x": "Vivía en Low Hampton, Nueva York."
+    },
+    {
+     "k": "t",
+     "q": "¿A qué iglesia pertenecía Miller?",
+     "o": [
+      "Bautista",
+      "Católica",
+      "Anglicana",
+      "Luterana"
+     ],
+     "ref": "Lección 3, introducción",
+     "x": "Nació en 1782 y murió en 1849."
+    },
+    {
+     "k": "v",
+     "text": "Hasta dos mil y trescientos días de ___ y mañana; y el ___ será purificado.",
+     "ans": [
+      "tarde",
+      "santuario"
+     ],
+     "extra": [
+      "noche",
+      "mundo"
+     ],
+     "ref": "Daniel 8:14",
+     "x": "El versículo clave de la semana."
+    },
+    {
+     "k": "t",
+     "q": "¿A qué otro chasco se parece el de 1844?",
+     "o": [
+      "Al de los discípulos ante la cruz",
+      "Al de Israel en el desierto",
+      "Al de Jonás en Nínive",
+      "Al de Elías en la cueva"
+     ],
+     "ref": "Lección 3, introducción",
+     "x": "También esperaban algo distinto de lo que Dios estaba haciendo."
+    },
+    {
+     "k": "vf",
+     "q": "El chasco prueba que Dios no guiaba el movimiento.",
+     "a": false,
+     "ref": "Lección 3, introducción",
+     "x": "Tampoco la cruz probó que Jesús fuera un fracaso."
+    },
+    {
+     "k": "vf",
+     "q": "Los discípulos esperaban un reino terrenal.",
+     "a": true,
+     "ref": "Lección 3, introducción",
+     "x": "Por eso la cruz los dejó destrozados."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántos años creía Miller que faltaban cuando hizo sus cálculos?",
+     "o": [
+      "Unos doce",
+      "Unos cien",
+      "Unos dos",
+      "Unos cincuenta"
+     ],
+     "ref": "Lección 3, introducción",
+     "x": "Por eso sintió urgencia de avisar."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 8:14",
+    "t": "Hasta dos mil y trescientos días de tarde y mañana; y el santuario será purificado."
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "linea",
+    "ayuda": "Ordená lo que vivió Miller.",
+    "partes": [
+     "Estudia el libro de Daniel",
+     "Encuentra los 2300 días",
+     "Predica que Jesús vuelve pronto",
+     "Pasa 1844 y Jesús no viene",
+     "Nace un movimiento que sigue estudiando"
+    ]
+   }
+  },
+  {
+   "titulo": "Un carnero y un macho cabrío",
+   "texto": [
+    "Daniel 8 repite y amplía la sucesión de imperios. Como Babilonia estaba en sus últimos días, comienza con Medo-Persia. Gabriel nombra al carnero, que son los reyes de Media y Persia, y al macho cabrío, que es Grecia. El gran cuerno es su primer rey, Alejandro Magno.",
+    "Sus generales se repartieron el reino: Ptolomeo, Seleuco, Casandro y Lisímaco. Roxana, su esposa, y su hijo fueron asesinados por orden de Casandro.",
+    "La Roma pagana y la Roma papal están representadas por el mismo cuerno pequeño. Las dos persiguieron al pueblo de Dios y las dos tuvieron su sede en la misma ciudad. El punto central de la profecía es la purificación del santuario."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué ángel le explica la visión a Daniel?",
+     "o": [
+      "Gabriel",
+      "Miguel",
+      "Rafael",
+      "Uriel"
+     ],
+     "ref": "Daniel 8:16",
+     "x": "El mismo que siglos después visitó a María."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué representa el carnero de dos cuernos?",
+     "o": [
+      "Media y Persia",
+      "Grecia y Roma",
+      "Judá e Israel",
+      "Egipto y Asiria"
+     ],
+     "ref": "Daniel 8:20",
+     "x": "Los dos cuernos son los dos pueblos."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién era Roxana?",
+     "o": [
+      "La esposa de Alejandro Magno",
+      "La reina de Babilonia",
+      "La madre de Daniel",
+      "Una profetisa de Persia"
+     ],
+     "ref": "Lección 3, inTerioriza",
+     "x": "Quedó embarazada cuando él murió."
+    },
+    {
+     "k": "vf",
+     "q": "Daniel 8 comienza con Babilonia, igual que Daniel 2 y 7.",
+     "a": false,
+     "ref": "Daniel 8:20",
+     "x": "Comienza con Medo-Persia: a Babilonia le quedaba muy poco."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuál de estos fue uno de los generales que heredaron el imperio?",
+     "o": [
+      "Ptolomeo",
+      "Pilato",
+      "Nerón",
+      "Artajerjes"
+     ],
+     "ref": "Lección 3, inTerioriza",
+     "x": "Los otros tres fueron Seleuco, Casandro y Lisímaco."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué representa el cuerno pequeño de Daniel 8?",
+     "o": [
+      "A la Roma pagana y a la papal",
+      "Solo a la Roma de los césares",
+      "A los cuatro generales griegos",
+      "A los reyes de Persia"
+     ],
+     "ref": "Lección 3, inTerioriza",
+     "x": "Las dos tuvieron su sede en la misma ciudad y persiguieron al pueblo de Dios."
+    },
+    {
+     "k": "t",
+     "q": "¿Con qué escena termina la visión de Daniel 8?",
+     "o": [
+      "El santuario purificado",
+      "La caída de Jerusalén",
+      "Una boda en el cielo",
+      "El arca de Noé"
+     ],
+     "ref": "Daniel 8:14",
+     "x": "En Daniel 7, en ese mismo lugar está el juicio."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 8:20",
+    "t": "Aquel carnero que viste, que tenía cuernos, son los reyes de Media y de Persia."
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada símbolo de Daniel 8 con su significado.",
+    "pares": [
+     [
+      "Carnero de dos cuernos",
+      "Media y Persia"
+     ],
+     [
+      "Macho cabrío",
+      "Grecia"
+     ],
+     [
+      "Gran cuerno",
+      "Alejandro Magno"
+     ],
+     [
+      "Cuerno que crece",
+      "Roma en sus dos fases"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Una palabra difícil: «continuo»",
+   "texto": [
+    "La palabra hebrea tamid significa continuo, perpetuo o diario. La palabra sacrificio la agregaron muchos traductores. Hay dos interpretaciones historicistas y adventistas.",
+    "Para Miller y los primeros adventistas, el continuo era la rebelión abierta de la Roma pagana, reemplazada hacia el año 508 por la rebelión disfrazada del papado.",
+    "Para autores posteriores es el ministerio diario de Cristo en el santuario celestial, y la abominación es la misa, con la transubstanciación, que reemplaza a Cristo como Sumo Sacerdote. Ambas tienen argumentos sólidos, y la segunda es hoy la más consolidada en el adventismo."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué significa la palabra hebrea «tamid»?",
+     "o": [
+      "Permanente o diario",
+      "Santo o apartado",
+      "Fuerte o poderoso",
+      "Secreto o sellado"
+     ],
+     "ref": "Lección 3, inTerpreta",
+     "x": "En las versiones en español se traduce «continuo»."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué entendían Miller y los primeros adventistas por «el continuo»?",
+     "o": [
+      "El paganismo",
+      "El sábado",
+      "El templo de Salomón",
+      "La oración"
+     ],
+     "ref": "Lección 3, inTerpreta",
+     "x": "Es la interpretación más antigua dentro del movimiento."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuál es hoy la interpretación más aceptada entre los adventistas?",
+     "o": [
+      "El ministerio de Cristo en el cielo",
+      "El culto pagano del Imperio romano",
+      "El templo de Jerusalén",
+      "El reino dividido de Alejandro"
+     ],
+     "ref": "Lección 3, inTerpreta",
+     "x": "Relaciona Daniel 8 con el santuario celestial."
+    },
+    {
+     "k": "vf",
+     "q": "Las dos interpretaciones del «continuo» son historicistas.",
+     "a": true,
+     "ref": "Lección 3, inTerpreta",
+     "x": "Difieren en el detalle, no en el método."
+    },
+    {
+     "k": "t",
+     "q": "¿Alrededor de qué año ubican ambas posturas un cambio importante?",
+     "o": [
+      "508 d. C.",
+      "31 d. C.",
+      "1798 d. C.",
+      "605 a. C."
+     ],
+     "ref": "Lección 3, inTerpreta",
+     "x": "En eso también coinciden."
+    },
+    {
+     "k": "vf",
+     "q": "En la segunda interpretación, la abominación es la misa, que reemplaza a Cristo como Sumo Sacerdote.",
+     "a": true,
+     "ref": "Lección 3, inTerpreta",
+     "x": "Se refiere a la transubstanciación."
+    },
+    {
+     "k": "v",
+     "text": "y el ___ será ___.",
+     "ans": [
+      "santuario",
+      "purificado"
+     ],
+     "extra": [
+      "ejército",
+      "destruido"
+     ],
+     "ref": "Daniel 8:14",
+     "x": "Es la respuesta directa a la pregunta del versículo 13."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 8:13",
+    "t": "¿Hasta cuándo durará la visión del continuo sacrificio"
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "CONTINUO",
+     "TAMID",
+     "SANTUARIO",
+     "CARNERO",
+     "GRECIA",
+     "GABRIEL"
+    ],
+    "ayuda": "Seis palabras de Daniel 8."
+   }
+  },
+  {
+   "titulo": "Un Juez que está de tu lado",
+   "texto": [
+    "Cristo está presente en todo el juicio. Es Juez y vindicador: el Padre le entregó todo el juicio, y en Zacarías 3 defiende a Josué y le cambia la ropa sucia.",
+    "Es Testigo, Abogado y Mediador: vive siempre para interceder por nosotros.",
+    "Y es Sustituto. Isaías 53 anuncia que sufriría en nuestro lugar, y Romanos 5 dice que murió por los impíos. El juicio es buena noticia porque Cristo está en el centro."
+   ],
+   "preguntas": [
+    {
+     "k": "v",
+     "text": "___ tenemos para con el Padre, a ___ el justo",
+     "ans": [
+      "abogado",
+      "Jesucristo"
+     ],
+     "extra": [
+      "enemigo",
+      "Moisés"
+     ],
+     "ref": "1 Juan 2:1",
+     "x": "Jesús es nuestro abogado."
+    },
+    {
+     "k": "t",
+     "q": "En Zacarías 3, ¿qué hace el Señor con la ropa sucia de Josué?",
+     "o": [
+      "Se la cambia por ropa de gala",
+      "Se la hace lavar en el río",
+      "La muestra como prueba",
+      "La quema junto con el altar"
+     ],
+     "ref": "Zacarías 3:1-4",
+     "x": "Dios defiende a su siervo ante el acusador."
+    },
+    {
+     "k": "t",
+     "q": "¿Quién acusa a Josué en Zacarías 3?",
+     "o": [
+      "Satanás",
+      "Moisés",
+      "El rey",
+      "Un sacerdote"
+     ],
+     "ref": "Zacarías 3:1",
+     "x": "Y Dios lo reprende a él, no a Josué."
+    },
+    {
+     "k": "t",
+     "q": "Según Hebreos 7:25, ¿para qué vive siempre Jesús?",
+     "o": [
+      "Para interceder por nosotros",
+      "Para anotar cada pecado",
+      "Para gobernar a los ángeles",
+      "Para castigar a Roma"
+     ],
+     "ref": "Hebreos 7:25",
+     "x": "Por eso puede salvar por completo."
+    },
+    {
+     "k": "vf",
+     "q": "Isaías 53 describe a alguien que sufre en lugar de otros.",
+     "a": true,
+     "ref": "Isaías 53",
+     "x": "Siglos antes de la cruz."
+    },
+    {
+     "k": "vf",
+     "q": "Según Romanos 5:6, Cristo murió por personas que ya eran buenas.",
+     "a": false,
+     "ref": "Romanos 5:6",
+     "x": "Murió por los impíos, cuando no teníamos fuerza."
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué el juicio es buena noticia?",
+     "o": [
+      "Porque Jesús está en el centro",
+      "Porque nadie será juzgado",
+      "Porque ya terminó hace siglos",
+      "Porque solo juzga a los reyes"
+     ],
+     "ref": "Lección 3, inVestiga",
+     "x": "El Juez es el mismo que dio su vida."
+    }
+   ],
+   "versiculo": {
+    "ref": "1 Juan 2:1",
+    "t": "Abogado tenemos para con el Padre, a Jesucristo el justo"
+   },
+   "juego": {
+    "k": "pares",
+    "ayuda": "Uní cada texto con el papel de Jesús.",
+    "pares": [
+     [
+      "Juan 5:22",
+      "Juez"
+     ],
+     [
+      "1 Juan 2:1",
+      "Abogado"
+     ],
+     [
+      "Apocalipsis 3:14",
+      "Testigo fiel"
+     ],
+     [
+      "Romanos 5:6",
+      "Sustituto que murió por nosotros"
+     ]
+    ]
+   }
+  },
+  {
+   "titulo": "Cuando no hay respuesta",
+   "texto": [
+    "Daniel oyó la pregunta «¿hasta cuándo?», que probablemente él mismo ya se había hecho. La respuesta fue: hasta dos mil trescientos días, y luego el santuario será purificado.",
+    "Es comprensible que Miller no captara el matiz. El fin de los 2300 días no marca la segunda venida, sino el comienzo del juicio, que culminará con ella.",
+    "A Daniel la visión lo dejó enfermo y sin explicación. Aun así volvió a ocuparse de los asuntos del rey. Podemos confiar en Dios aunque las preguntas sigan sin respuesta."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Cómo quedó Daniel después de la visión?",
+     "o": [
+      "Enfermo varios días",
+      "Contento y tranquilo",
+      "Enojado con el rey",
+      "Listo para viajar"
+     ],
+     "ref": "Daniel 8:27",
+     "x": "La profecía lo afectó en el cuerpo y en el ánimo."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué hizo Daniel cuando se recuperó?",
+     "o": [
+      "Volvió a su trabajo",
+      "Se escapó a Jerusalén",
+      "Renunció a su cargo",
+      "Escribió al faraón"
+     ],
+     "ref": "Daniel 8:27",
+     "x": "Siguió adelante con la pregunta sin responder."
+    },
+    {
+     "k": "v",
+     "text": "Empero del día y ___ nadie sabe, ni aun los ___ de los cielos",
+     "ans": [
+      "hora",
+      "ángeles"
+     ],
+     "extra": [
+      "lugar",
+      "profetas"
+     ],
+     "ref": "Mateo 24:36",
+     "x": "Por eso ninguna fecha para la venida de Jesús es confiable."
+    },
+    {
+     "k": "t",
+     "q": "¿Cuándo será destruido el poder del anticristo, según 2 Tesalonicenses 2:8?",
+     "o": [
+      "En la venida de Jesús",
+      "En la caída de Roma",
+      "En la Reforma",
+      "En el diluvio"
+     ],
+     "ref": "2 Tesalonicenses 2:8",
+     "x": "Lo dice Pablo."
+    },
+    {
+     "k": "vf",
+     "q": "El fin de los 2300 días marcaba la segunda venida, y por eso Miller tenía razón en todo.",
+     "a": false,
+     "ref": "Daniel 7:22",
+     "x": "Marca el comienzo del juicio, que culmina con la segunda venida."
+    },
+    {
+     "k": "vf",
+     "q": "Daniel guardó en su corazón el asunto de Daniel 7.",
+     "a": true,
+     "ref": "Daniel 7:28",
+     "x": "No todo se entiende en el momento."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué aprendemos de Daniel en esta situación?",
+     "o": [
+      "Confiar cuando no hay respuesta",
+      "Calcular mejor las fechas",
+      "No leer las profecías",
+      "Consultar a los sabios"
+     ],
+     "ref": "Lección 3, inVita",
+     "x": "Las respuestas no siempre llegan rápido."
+    }
+   ],
+   "versiculo": {
+    "ref": "Daniel 8:27",
+    "t": "Y cuando convalecí, hice el negocio del rey"
+   },
+   "juego": {
+    "k": "orden",
+    "modo": "versiculo",
+    "ayuda": "Daniel 8:27",
+    "partes": [
+     "Y yo Daniel fui quebrantado,",
+     "y estuve enfermo algunos días:",
+     "y cuando convalecí,",
+     "hice el negocio del rey;",
+     "mas estaba espantado",
+     "acerca de la visión"
+    ]
+   }
+  },
+  {
+   "titulo": "Luz en el santuario",
+   "texto": [
+    "Los 2300 días terminaron en el otoño de 1844. Los adventistas, como el resto del mundo cristiano, creían que el santuario era la tierra, y que sería purificada con fuego en la venida de Jesús.",
+    "Cuando pasó la fecha, algunos volvieron a estudiar con oración. No encontraron ninguna prueba bíblica de que la tierra fuera el santuario.",
+    "Descubrieron en cambio que hay un santuario en el cielo. En 1844, Cristo no vino a la tierra: entró en el lugar santísimo para completar su obra antes de volver."
+   ],
+   "preguntas": [
+    {
+     "k": "t",
+     "q": "¿Qué creían los milleritas que era el santuario?",
+     "o": [
+      "La tierra",
+      "El cielo",
+      "La iglesia",
+      "El corazón"
+     ],
+     "ref": "Lección 3, imPlícate",
+     "x": "Por eso esperaban una purificación con fuego."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué descubrieron al volver a estudiar la Biblia?",
+     "o": [
+      "Que hay un santuario en el cielo",
+      "Que la fecha era en otro siglo",
+      "Que el templo sería reconstruido",
+      "Que Daniel no era profeta"
+     ],
+     "ref": "Lección 3, imPlícate",
+     "x": "El libro de Hebreos lo describe con claridad."
+    },
+    {
+     "k": "t",
+     "q": "¿En qué época del año de 1844 terminaban los 2300 días?",
+     "o": [
+      "En otoño",
+      "En verano",
+      "En primavera",
+      "En invierno"
+     ],
+     "ref": "Lección 3, imPlícate",
+     "x": "Otoño del hemisferio norte: octubre."
+    },
+    {
+     "k": "vf",
+     "q": "Después del chasco, todos los creyentes abandonaron el estudio de la Biblia.",
+     "a": false,
+     "ref": "Lección 3, imPlícate",
+     "x": "Muchos se fueron, pero otros oraron y siguieron buscando."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué texto era el fundamento de la fe adventista, según Elena de White?",
+     "o": [
+      "Daniel 8:14",
+      "Génesis 1:1",
+      "Juan 11:35",
+      "Mateo 5:3"
+     ],
+     "ref": "Lección 3, imPlícate",
+     "x": "Lo llama fundamento y columna central."
+    },
+    {
+     "k": "vf",
+     "q": "Cristo entró en el lugar santísimo para completar su obra antes de volver.",
+     "a": true,
+     "ref": "Lección 3, imPlícate",
+     "x": "Es lo que entendieron después de 1844."
+    },
+    {
+     "k": "t",
+     "q": "¿En qué libro cuenta Elena de White esta historia?",
+     "o": [
+      "El conflicto de los siglos",
+      "El ministerio de curación",
+      "Patriarcas y profetas",
+      "La educación"
+     ],
+     "ref": "Lección 3, imPlícate",
+     "x": "En el capítulo 24."
+    }
+   ],
+   "versiculo": {
+    "ref": "Hebreos 8:1",
+    "t": "Tenemos tal pontífice que se asentó a la diestra del trono de la Majestad en los cielos"
+   },
+   "juego": {
+    "k": "sopa",
+    "palabras": [
+     "CHASCO",
+     "MILLER",
+     "OTOÑO",
+     "CIELO",
+     "JUICIO",
+     "HEBREOS"
+    ],
+    "ayuda": "Seis palabras de 1844."
+   }
+  }
+ ],
+ "crucigrama": {
+  "alto": 12,
+  "ancho": 9,
+  "palabras": [
+   [
+    "SANTUARIO",
+    7,
+    0,
+    "h",
+    "Será purificado según Daniel 8"
+   ],
+   [
+    "ALEJANDRO",
+    3,
+    5,
+    "v",
+    "Primer rey de Grecia en la visión"
+   ],
+   [
+    "ABOGADO",
+    9,
+    0,
+    "h",
+    "Eso es Jesús ante el Padre"
+   ],
+   [
+    "CARNERO",
+    1,
+    8,
+    "v",
+    "Animal que representa a Media y Persia"
+   ],
+   [
+    "GABRIEL",
+    5,
+    0,
+    "h",
+    "Ángel que explicó la visión"
+   ],
+   [
+    "CHASCO",
+    11,
+    0,
+    "h",
+    "Nombre de la desilusión de 1844"
+   ],
+   [
+    "MILLER",
+    0,
+    3,
+    "v",
+    "Granjero que predicó sobre 1844"
+   ],
+   [
+    "TAMID",
+    1,
+    0,
+    "h",
+    "Palabra hebrea para continuo"
+   ]
+  ]
+ },
+ "debate": [
+  "¿Qué representan el carnero, el macho cabrío, el gran cuerno y el cuerno pequeño?",
+  "Daniel 8:12-14: ¿cuándo enfrentarán el juicio los que pisotearon la verdad?",
+  "Salmo 96 y Daniel 7:26-27: ¿qué relación hay entre el juicio y la vindicación del pueblo de Dios?"
+ ]
+}
