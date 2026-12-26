@@ -1,0 +1,616 @@
+{
+ "n": 2,
+ "titulo": "La ley inflexible se une con el amor inquebrantable",
+ "pasaje": "Génesis 3",
+ "gancho": "Adán y Eva quebrantan la confianza en su Creador.",
+ "lista": true,
+ "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-02.html",
+ "dias": [
+  {
+   "d": "Sáb",
+   "titulo": "¿Qué opinás?",
+   "sub": "Tu opinión y una encuesta",
+   "pasos": [
+    {
+     "k": "opina",
+     "q": "El verdadero pecado en el jardín no fue escuchar la mentira de la serpiente, sino desconfiar de lo que Dios ya había dicho."
+    },
+    {
+     "k": "opina",
+     "q": "El plan de salvación nos permite estar más cerca de Dios que Adán y Eva antes de la caída."
+    },
+    {
+     "k": "opina",
+     "q": "Que Cristo haya muerto para pagar la deuda del pecado muestra que la ley de amor de Dios es inflexible."
+    },
+    {
+     "k": "dato",
+     "q": "Encuesta: «Si una persona es buena, se gana un lugar en el cielo». De cada 100, ¿cuántas están firmemente de acuerdo?",
+     "o": [
+      31,
+      7,
+      55,
+      90
+     ],
+     "a": 31,
+     "x": "Son 31 de cada 100. Otras 31 están firmemente en desacuerdo. (Barna Research Group)"
+    },
+    {
+     "k": "dato",
+     "q": "«El concepto de pecado es anticuado». De cada 100, ¿cuántas están firmemente en desacuerdo?",
+     "o": [
+      68,
+      12,
+      33,
+      95
+     ],
+     "a": 68,
+     "x": "Son 68 de cada 100. ¿Qué te dice esto sobre cómo entiende la gente el pecado y la salvación? (Barna Research Group)"
+    },
+    {
+     "k": "comp",
+     "t": "por la ___ de un hombre los muchos fueron constituídos pecadores, así por la ___ de uno los muchos serán constituídos justos",
+     "ans": [
+      "desobediencia",
+      "obediencia"
+     ],
+     "extra": [
+      "serpiente",
+      "respuesta"
+     ],
+     "ref": "Romanos 5:19",
+     "x": "¿Qué parte del versículo es la más importante para vos?"
+    }
+   ]
+  },
+  {
+   "d": "Dom",
+   "titulo": "Entrá en la historia",
+   "sub": "Génesis 3 en cinco escenas",
+   "pasos": [
+    {
+     "k": "historia",
+     "esc": [
+      {
+       "t": "El huerto",
+       "arte": "huerto",
+       "au": "l02e0",
+       "p": [
+        "Dios había puesto a Adán y a Eva en un huerto lleno de árboles.",
+        "Podían comer de todos, menos de uno: el que estaba en medio del huerto."
+       ]
+      },
+      {
+       "t": "La mentira",
+       "arte": "mentira",
+       "au": "l02e1",
+       "p": [
+        "La serpiente, el más astuto de los animales, le dijo a la mujer: «¿Conque Dios les dijo que no coman de todo árbol del huerto? No van a morir. Se les van a abrir los ojos y van a ser como Dios».",
+        "Ella vio que el fruto era bueno y agradable, comió, y le dio también a su marido."
+       ]
+      },
+      {
+       "t": "El escondite",
+       "arte": "escondite",
+       "au": "l02e2",
+       "p": [
+        "Se les abrieron los ojos y se dieron cuenta de que estaban desnudos. Cosieron hojas de higuera para cubrirse.",
+        "Cuando oyeron la voz de Dios, que se paseaba por el huerto, se escondieron entre los árboles."
+       ]
+      },
+      {
+       "t": "La pregunta",
+       "arte": "pregunta",
+       "au": "l02e3",
+       "p": [
+        "Dios llamó al hombre: «¿Dónde estás tú?».",
+        "Adán respondió que tuvo miedo y se escondió. Después le echó la culpa a la mujer, y la mujer a la serpiente."
+       ]
+      },
+      {
+       "t": "La salida",
+       "arte": "salida",
+       "au": "l02e4",
+       "p": [
+        "Dios les hizo túnicas de pieles y los vistió.",
+        "Después los sacó del huerto, y puso querubines y una espada encendida para guardar el camino al árbol de la vida."
+       ]
+      }
+     ]
+    },
+    {
+     "k": "orden",
+     "modo": "linea",
+     "ayuda": "Ordená las cinco escenas.",
+     "partes": [
+      "Dios les pone un solo límite",
+      "La serpiente miente y ellos comen",
+      "Se cosen hojas y se esconden",
+      "Dios pregunta: «¿Dónde estás tú?»",
+      "Dios los viste y salen del huerto"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Qué les dijo la serpiente que iba a pasar si comían?",
+     "o": [
+      "Que no iban a morir",
+      "Que iban a dormirse",
+      "Que Dios se iba a ir",
+      "Que el árbol se secaría"
+     ],
+     "x": "Dios había dicho lo contrario.",
+     "ref": "Génesis 3:4"
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué se escondió Adán?",
+     "o": [
+      "Porque tuvo miedo",
+      "Porque quería jugar",
+      "Porque buscaba comida",
+      "Porque hacía mucho frío"
+     ],
+     "x": "«Tuve miedo, porque estaba desnudo; y escondíme».",
+     "ref": "Génesis 3:10"
+    },
+    {
+     "k": "vf",
+     "q": "Cuando Dios preguntó, Adán reconoció enseguida que la culpa era suya.",
+     "a": false,
+     "x": "Le echó la culpa a la mujer, y ella a la serpiente.",
+     "ref": "Génesis 3:12-13"
+    },
+    {
+     "k": "elige",
+     "q": "¿Conocés a alguien que se esté alejando de Dios porque se siente avergonzado o solo? ¿Qué podés hacer por esa persona?",
+     "o": [
+      "Escribirle",
+      "Llamarla",
+      "Orar por ella",
+      "Invitarla"
+     ],
+     "x": "Elegí un momento de esta semana para hacerlo."
+    }
+   ]
+  },
+  {
+   "d": "Lun",
+   "titulo": "¿Dónde estás tú?",
+   "sub": "El texto clave y las emociones",
+   "pasos": [
+    {
+     "k": "orden",
+     "modo": "versiculo",
+     "ayuda": "Génesis 3:9",
+     "partes": [
+      "Y llamó",
+      "Jehová Dios",
+      "al hombre,",
+      "y le dijo:",
+      "¿Dónde estás tú?"
+     ]
+    },
+    {
+     "k": "elige",
+     "multi": 1,
+     "q": "¿Qué emociones creés que sentían Adán y Eva escondidos entre los árboles?",
+     "o": [
+      "Miedo",
+      "Vergüenza",
+      "Culpa",
+      "Tristeza",
+      "Soledad",
+      "Enojo",
+      "Confusión",
+      "Alivio"
+     ],
+     "x": "Dios fue a buscarlos igual."
+    },
+    {
+     "k": "nota",
+     "id": "l1",
+     "q": "Escribí Génesis 3:8-9 con tus palabras. Incluí lo que sentían Adán y Eva.",
+     "v": "Génesis 3:8-9"
+    },
+    {
+     "k": "comp",
+     "t": "siendo aún ___, Cristo ___ por nosotros",
+     "ans": [
+      "pecadores",
+      "murió"
+     ],
+     "extra": [
+      "niños",
+      "habló"
+     ],
+     "ref": "Romanos 5:8",
+     "x": "No esperó a que saliéramos del escondite."
+    },
+    {
+     "k": "nota",
+     "id": "l2",
+     "q": "¿Cuándo tocó Dios tu corazón «mientras» andabas lejos de él?"
+    }
+   ]
+  },
+  {
+   "d": "Mar",
+   "titulo": "Más que luz",
+   "sub": "El día en que el cielo se alegró",
+   "pasos": [
+    {
+     "k": "lee",
+     "t": "El plan",
+     "au": "l02luz",
+     "p": [
+      "Jesús les pidió a los ángeles que aceptaran el plan de su Padre y que se alegraran, porque con su muerte el ser humano podría reconciliarse con Dios.",
+      "Entonces un gozo indescriptible llenó el cielo. La gloria de un mundo redimido era más grande que la angustia y el sacrificio del Príncipe de la vida."
+     ],
+     "f": "Elena de White, Patriarcas y profetas, p. 51"
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué se alegraron los ángeles?",
+     "o": [
+      "Porque el mundo iba a ser redimido",
+      "Porque la serpiente se había ido",
+      "Porque Adán volvió al huerto",
+      "Porque terminó la creación"
+     ],
+     "x": "La gloria de un mundo redimido era más grande que la angustia y el sacrificio.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿Qué iba a lograr la muerte de Jesús?",
+     "o": [
+      "Reconciliar al ser humano con Dios",
+      "Hacer crecer otra vez el huerto",
+      "Cambiar la ley de Dios",
+      "Terminar con los ángeles"
+     ],
+     "x": "Ese era el plan que su Padre había aceptado.",
+     "ref": ""
+    },
+    {
+     "k": "sopa",
+     "palabras": [
+      "GOZO",
+      "PLAN",
+      "ANGELES",
+      "GLORIA",
+      "CIELO",
+      "REDIMIDO"
+     ],
+     "ayuda": ""
+    },
+    {
+     "k": "vf",
+     "q": "En Cristo llegamos a estar más unidos a Dios que si nunca hubiéramos pecado.",
+     "a": true,
+     "x": "Satanás quería una separación eterna. En Cristo pasó lo contrario. (Elena de White)",
+     "ref": ""
+    },
+    {
+     "k": "nota",
+     "id": "m1",
+     "q": "¿Conocés a alguien que sepa ver el panorama completo de la vida? ¿Cómo te ayudó a verlo a vos?"
+    }
+   ]
+  },
+  {
+   "d": "Mié",
+   "titulo": "Puntos de impacto",
+   "sub": "Versículos para vos y para compartir",
+   "pasos": [
+    {
+     "k": "comp",
+     "t": "la paga del pecado es ___: mas la dádiva de Dios es ___ eterna",
+     "ans": [
+      "muerte",
+      "vida"
+     ],
+     "extra": [
+      "miedo",
+      "casa"
+     ],
+     "ref": "Romanos 6:23",
+     "x": "Una cosa se cobra. La otra se regala."
+    },
+    {
+     "k": "comp",
+     "t": "si fuere ___ de la tierra, a ___ traeré a mí mismo",
+     "ans": [
+      "levantado",
+      "todos"
+     ],
+     "extra": [
+      "sacado",
+      "pocos"
+     ],
+     "ref": "Juan 12:32",
+     "x": "Lo dijo Jesús."
+    },
+    {
+     "k": "pares",
+     "ayuda": "Uní cada texto con su idea.",
+     "pares": [
+      [
+       "Romanos 5:19",
+       "La obediencia de uno"
+      ],
+      [
+       "Romanos 6:23",
+       "Un regalo: vida eterna"
+      ],
+      [
+       "Juan 12:32",
+       "Jesús nos atrae a él"
+      ],
+      [
+       "Romanos 5:17",
+       "Más gracia que muerte"
+      ]
+     ]
+    },
+    {
+     "k": "compartir",
+     "q": "¿Cuál te da más consuelo? Elegilo para mandárselo a alguien que necesite el amor de Cristo esta semana.",
+     "o": [
+      [
+       "la dádiva de Dios es vida eterna en Cristo Jesús Señor nuestro",
+       "Romanos 6:23"
+      ],
+      [
+       "siendo aún pecadores, Cristo murió por nosotros",
+       "Romanos 5:8"
+      ],
+      [
+       "ninguna condenación hay para los que están en Cristo Jesús",
+       "Romanos 8:1"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "d": "Jue",
+   "titulo": "Detectives del texto",
+   "sub": "Subrayar, encerrar en círculos y anotar",
+   "pasos": [
+    {
+     "k": "marcar",
+     "A": {
+      "min": [
+       3,
+       2
+      ],
+      "pasos": [
+       "Subrayá todas las preguntas que aparecen en la historia.",
+       "Encerrá en un círculo las palabras y las emociones clave.",
+       "Si querés, uní con flechas lo que se relaciona."
+      ],
+      "hojas": [
+       {
+        "t": "Génesis 3:1-13",
+        "v": [
+         [
+          1,
+          "Empero la serpiente era astuta, más que todos los animales del campo que Jehová Dios había hecho; la cual dijo a la mujer: ¿Conque Dios os ha dicho: No comáis de todo árbol del huerto?"
+         ],
+         [
+          2,
+          "Y la mujer respondió a la serpiente: Del fruto de los árboles del huerto comemos;"
+         ],
+         [
+          3,
+          "Mas del fruto del árbol que está en medio del huerto dijo Dios: No comeréis de él, ni le tocaréis, porque no muráis."
+         ],
+         [
+          4,
+          "Entonces la serpiente dijo a la mujer: No moriréis;"
+         ],
+         [
+          5,
+          "Mas sabe Dios que el día que comiereis de él, serán abiertos vuestros ojos, y seréis como dioses sabiendo el bien y el mal."
+         ],
+         [
+          6,
+          "Y vio la mujer que el árbol era bueno para comer, y que era agradable a los ojos, y árbol codiciable para alcanzar la sabiduría; y tomó de su fruto, y comió; y dio también a su marido, el cual comió así como ella."
+         ],
+         [
+          7,
+          "Y fueron abiertos los ojos de entrambos, y conocieron que estaban desnudos: entonces cosieron hojas de higuera, y se hicieron delantales."
+         ],
+         [
+          8,
+          "Y oyeron la voz de Jehová Dios que se paseaba en el huerto al aire del día: y escondióse el hombre y su mujer de la presencia de Jehová Dios entre los árboles del huerto."
+         ],
+         [
+          9,
+          "Y llamó Jehová Dios al hombre, y le dijo: ¿Dónde estás tú?"
+         ],
+         [
+          10,
+          "Y él respondió: Oí tu voz en el huerto, y tuve miedo, porque estaba desnudo; y escondíme."
+         ],
+         [
+          11,
+          "Y díjole: ¿Quién te enseñó que estabas desnudo? ¿Has comido del árbol de que yo te mandé no comieses?"
+         ],
+         [
+          12,
+          "Y el hombre respondió: La mujer que me diste por compañera me dio del árbol, y yo comí."
+         ],
+         [
+          13,
+          "Entonces Jehová Dios dijo a la mujer: ¿Qué es lo que has hecho? Y dijo la mujer: La serpiente me engañó, y comí."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 3:21-24",
+        "v": [
+         [
+          21,
+          "Y Jehová Dios hizo al hombre y a su mujer túnicas de pieles, y vistiólos."
+         ],
+         [
+          22,
+          "Y dijo Jehová Dios: He aquí el hombre es como uno de Nos sabiendo el bien y el mal: ahora, pues, porque no alargue su mano, y tome también del árbol de la vida, y coma, y viva para siempre:"
+         ],
+         [
+          23,
+          "Y sacólo Jehová del huerto de Edén, para que labrase la tierra de que fue tomado."
+         ],
+         [
+          24,
+          "Echó, pues, fuera al hombre, y puso al oriente del huerto de Edén querubines, y una espada encendida que se revolvía a todos lados, para guardar el camino del árbol de la vida."
+         ]
+        ]
+       }
+      ],
+      "notas": [
+       "¿Qué es lo más importante de cada pregunta?",
+       "Leé los capítulos 3 y 4 de Patriarcas y profetas (Los Escogidos). ¿Qué palabras describen las emociones de Dios?",
+       "Preguntale a alguien que haya aceptado la salvación cómo aprendió a descansar en la gracia de Dios. ¿Qué te contó?"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "d": "Vie",
+   "titulo": "Tu respuesta",
+   "sub": "Entre Dios y vos",
+   "pasos": [
+    {
+     "k": "nota",
+     "id": "v1",
+     "q": "Si Dios te preguntara hoy «¿Dónde estás tú?», ¿qué le responderías?"
+    },
+    {
+     "k": "nota",
+     "id": "v2",
+     "q": "¿De qué aspectos del carácter de Dios estás completamente seguro? ¿Sobre cuáles tenés preguntas?"
+    },
+    {
+     "k": "nota",
+     "id": "v3",
+     "q": "Escribile una oración al Dios que te ofrece la misma salvación que les ofreció a Adán y Eva."
+    },
+    {
+     "k": "t",
+     "q": "¿Con qué los vistió Dios antes de sacarlos del huerto?",
+     "o": [
+      "Con túnicas de pieles",
+      "Con hojas de higuera",
+      "Con mantos de lana",
+      "Con ropa de lino"
+     ],
+     "x": "Las hojas de higuera las habían cosido ellos.",
+     "ref": "Génesis 3:21"
+    },
+    {
+     "k": "comp",
+     "t": "ninguna ___ hay para los que están en Cristo ___",
+     "ans": [
+      "condenación",
+      "Jesús"
+     ],
+     "extra": [
+      "pregunta",
+      "Adán"
+     ],
+     "ref": "Romanos 8:1",
+     "x": ""
+    }
+   ]
+  },
+  {
+   "d": "Clase",
+   "titulo": "Desafío en clase",
+   "sub": "Para conversar y jugar juntos",
+   "pasos": [
+    {
+     "k": "charla",
+     "o": [
+      "Dividan la historia en al menos cuatro escenas. ¿Qué título le pone cada uno a cada parte?",
+      "¿Qué encuentran en esta historia: una advertencia, un ejemplo, una oración, una promesa, un pecado que confesar o una verdad que creer?",
+      "Si tuvieran que elegir tres versículos clave para entender el plan de Dios, ¿cuáles serían?"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Qué les dijo la serpiente que iba a pasar si comían?",
+     "o": [
+      "Que no iban a morir",
+      "Que iban a dormirse",
+      "Que Dios se iba a ir",
+      "Que el árbol se secaría"
+     ],
+     "x": "Dios había dicho lo contrario.",
+     "ref": "Génesis 3:4"
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué se escondió Adán?",
+     "o": [
+      "Porque tuvo miedo",
+      "Porque quería jugar",
+      "Porque buscaba comida",
+      "Porque hacía mucho frío"
+     ],
+     "x": "«Tuve miedo, porque estaba desnudo; y escondíme».",
+     "ref": "Génesis 3:10"
+    },
+    {
+     "k": "t",
+     "q": "¿Con qué los vistió Dios antes de sacarlos del huerto?",
+     "o": [
+      "Con túnicas de pieles",
+      "Con hojas de higuera",
+      "Con mantos de lana",
+      "Con ropa de lino"
+     ],
+     "x": "Las hojas de higuera las habían cosido ellos.",
+     "ref": "Génesis 3:21"
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué se alegraron los ángeles?",
+     "o": [
+      "Porque el mundo iba a ser redimido",
+      "Porque la serpiente se había ido",
+      "Porque Adán volvió al huerto",
+      "Porque terminó la creación"
+     ],
+     "x": "La gloria de un mundo redimido era más grande que la angustia y el sacrificio.",
+     "ref": ""
+    },
+    {
+     "k": "vf",
+     "q": "En Cristo llegamos a estar más unidos a Dios que si nunca hubiéramos pecado.",
+     "a": true,
+     "x": "Satanás quería una separación eterna. En Cristo pasó lo contrario. (Elena de White)",
+     "ref": ""
+    },
+    {
+     "k": "comp",
+     "t": "la paga del pecado es ___: mas la dádiva de Dios es ___ eterna",
+     "ans": [
+      "muerte",
+      "vida"
+     ],
+     "extra": [
+      "miedo",
+      "casa"
+     ],
+     "ref": "Romanos 6:23",
+     "x": "Una cosa se cobra. La otra se regala."
+    }
+   ]
+  }
+ ]
+}

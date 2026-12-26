@@ -1,0 +1,113 @@
+[
+ {
+  "id": "2027t1",
+  "nombre": "Primer trimestre de 2027",
+  "inicio": "2026-12-26",
+  "lecciones": [
+   {
+    "n": 1,
+    "titulo": "Caminos de dos mundos",
+    "pasaje": "Isaías 14; Apocalipsis 12; Génesis 1 y 2",
+    "gancho": "Dos comienzos: la caída de Lucifer y la creación del mundo.",
+    "lista": true,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-01.html"
+   },
+   {
+    "n": 2,
+    "titulo": "La ley inflexible se une con el amor inquebrantable",
+    "pasaje": "Génesis 3",
+    "gancho": "Adán y Eva quebrantan la confianza en su Creador.",
+    "lista": true,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-02.html"
+   },
+   {
+    "n": 3,
+    "titulo": "Fuera de control",
+    "pasaje": "",
+    "gancho": "",
+    "lista": false,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-03.html"
+   },
+   {
+    "n": 4,
+    "titulo": "Una caminata con Dios",
+    "pasaje": "",
+    "gancho": "",
+    "lista": false,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-04.html"
+   },
+   {
+    "n": 5,
+    "titulo": "Al estilo de Noé",
+    "pasaje": "",
+    "gancho": "",
+    "lista": false,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-05.html"
+   },
+   {
+    "n": 6,
+    "titulo": "Tocando la puerta celestial",
+    "pasaje": "",
+    "gancho": "",
+    "lista": false,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-06.html"
+   },
+   {
+    "n": 7,
+    "titulo": "Un viaje largo e inusual",
+    "pasaje": "",
+    "gancho": "",
+    "lista": false,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-07.html"
+   },
+   {
+    "n": 8,
+    "titulo": "El niño maravilla",
+    "pasaje": "",
+    "gancho": "",
+    "lista": false,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-08.html"
+   },
+   {
+    "n": 9,
+    "titulo": "No es para la risa",
+    "pasaje": "",
+    "gancho": "",
+    "lista": false,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-09.html"
+   },
+   {
+    "n": 10,
+    "titulo": "Atractivos y bondadosos",
+    "pasaje": "",
+    "gancho": "",
+    "lista": false,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-10.html"
+   },
+   {
+    "n": 11,
+    "titulo": "Robo de identidad",
+    "pasaje": "",
+    "gancho": "",
+    "lista": false,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-11.html"
+   },
+   {
+    "n": 12,
+    "titulo": "Lucha libre con Dios",
+    "pasaje": "",
+    "gancho": "",
+    "lista": false,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-12.html"
+   },
+   {
+    "n": 13,
+    "titulo": "Fracasos de familia",
+    "pasaje": "",
+    "gancho": "",
+    "lista": false,
+    "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-13.html"
+   }
+  ]
+ }
+]
