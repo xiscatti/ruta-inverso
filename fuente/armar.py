@@ -2,7 +2,7 @@
 y arma docs/trimestres.json. Uso: python3 armar.py   (SpaRV.json = Reina-Valera 1909)"""
 import json,re,random,sys,os,glob,unicodedata,datetime
 sys.path.insert(0,'/tmp')
-from biblia import get,ES,N
+from biblia import get,versos,ES,N
 H=os.path.dirname(os.path.abspath(__file__));SITIO=H+'/../docs'
 err=[];st=dict(t=0,larga=0,v=0,f=0,h=0)
 sq=lambda s:re.sub(r'\s+',' ',re.sub(r'[^\w ]','',s.lower())).strip()
@@ -62,13 +62,21 @@ for T in sorted(os.path.basename(x) for x in glob.glob(H+'/[0-9][0-9][0-9][0-9]t
     if sig and START!=sig: err.append(f'{T}: empieza el {START} y el anterior termina el {sig}: las fechas se pisan o dejan un hueco')
     idx=[]
     for n in range(1,len(glob.glob(f'{H}/{T}/l*.txt'))+1):
-        L=None;D=[];deb=[];cl={}
+        L=None;D=[];deb=[];cl={};mk=dict(hojas=[],pasos=[],notas=[])
         for ln in open(f'{H}/{T}/l{n:02d}.txt',encoding='utf8').read().split('\n'):
             if not ln.strip(): continue
             w=f'{T} L{n} "{ln[:50]}"'
             if ln[0]=='#': a=ln[1:].split('|');L=dict(n=int(a[0]),titulo=a[1],pasaje=a[2],gancho=a[3]);pdf=a[4] if len(a)>4 else '';continue
             if ln[0]=='@': D.append(dict(titulo=ln[1:],texto=[],preguntas=[]));continue
             k,b=ln.split(' ',1);d=D[-1]
+            if k=='mh': mk['hojas'].append(dict(t=b.replace('+',' y ').replace(' y Daniel 8:',' y ') if '+' in b else b,v=[v for r in b.split('+') for v in versos(r)]));continue
+            if k=='mp': mk['pasos'].append(b);continue
+            if k=='mn': mk['notas'].append(b);continue
+            if k in('mb','mc','ml'):
+                a=b.split('|');h=dict(t=a[0])
+                if k=='mc': h['cols']=a[1:]
+                if k=='ml': h['linea']=[x.split('=') for x in a[1].split(';') if x]
+                mk['hojas'].append(h);continue
             if k=='p': d['texto'].append(b)
             elif k=='*': r,f=b.split(' ^ ');verse(r,f,w);d['versiculo']=dict(ref=r,t=f[0].upper()+f[1:])
             elif k=='gs':
@@ -95,10 +103,11 @@ for T in sorted(os.path.basename(x) for x in glob.glob(H+'/[0-9][0-9][0-9][0-9]t
         if len(D)!=6: err.append(f'L{n}: {len(D)} días')
         for i,d in enumerate(D):
             if len(d['preguntas'])!=7 or 'juego' not in d or 'versiculo' not in d: err.append(f'L{n} día {i}: {len(d["preguntas"])} preguntas')
+        if not any('v' in h for h in mk['hojas']): err.append(f'L{n}: falta el pasaje para marcar (mh)')
         b=cruci(list(cl),n)
         if b[0][0]!=8: err.append(f'L{n}: crucigrama {b[0][0]}/8')
         s=START+datetime.timedelta(7*(n-1))
-        L.update(dias=D,crucigrama=dict(alto=b[2],ancho=b[3],palabras=[[*p,cl[p[0]]] for p in b[1]]),debate=deb)
+        L.update(dias=D,marcar=mk,crucigrama=dict(alto=b[2],ancho=b[3],palabras=[[*p,cl[p[0]]] for p in b[1]]),debate=deb)
         json.dump(L,open(f'{OUT}/l{n:02d}.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
         idx.append({k:L[k] for k in('n','titulo','pasaje','gancho')}|({'pdf':pdf} if pdf.startswith('https://') else {}));print(n,L['titulo'],s,'crucigrama',b[0][0],f'{b[2]}x{b[3]}')
     TR.append(dict(id=T,nombre=nom,tema=tema,inicio=ini,lecciones=idx));sig=START+datetime.timedelta(7*len(idx))

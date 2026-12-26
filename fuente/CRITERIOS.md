@@ -13,8 +13,10 @@ Este archivo guarda los acuerdos con los que se hizo el primer trimestre. Si lo 
 - Los temas para conversar salen de la sección inQuiere.
 
 ## Días
-Sábado: introducción. Domingo a jueves: inTerioriza, inTerpreta, inVestiga, inVita, imPlícate.
-El repaso del viernes y el desafío del sábado se arman solos con las preguntas de la semana.
+Sábado: introducción. Domingo: la actividad del recuadro que cierra la introducción (marcar el pasaje).
+Lunes a viernes: inTerioriza, inTerpreta, inVestiga, inVita, imPlícate.
+Sábado siguiente, en clase: desafío, con los temas de inQuiere, el crucigrama y el repaso de las preguntas falladas. El repaso se arma solo.
+En los archivos, los 6 bloques `@` van en orden: introducción y las cinco secciones. El domingo se escribe aparte, con las líneas `m`.
 
 ## Archivos
 Una carpeta por trimestre (`2027t2`) con `trimestre.txt` (`nombre|tema|fecha del sábado inicial`) y un archivo por lección, `l01.txt`, `l02.txt`... La cantidad de lecciones es libre.
@@ -33,5 +35,11 @@ Una carpeta por trimestre (`2027t2`) con `trimestre.txt` (`nombre|tema|fecha del
     h texto con [palabra] y [palabra]|distractor,distractor|cita|explicación
     c PALABRA=pista;...             crucigrama (8 palabras)
     d tema para conversar           (3 por lección)
+    mh Cita-Cita                    domingo: hoja con el pasaje (una línea por hoja; con + se juntan dos citas)
+    mp consigna                     otra consigna del recuadro
+    mn pregunta                     pregunta para escribir
+    mb título                       hoja en blanco (esquema, mapa mental)
+    mc título|columna|columna       hoja con columnas
+    ml título|año=hecho;año=hecho   hoja con línea de tiempo (los hechos son opcionales)
 
 Después: `python3 armar.py` (revisa y genera el sitio) y `python3 audios.py` (graba solo los audios que faltan).

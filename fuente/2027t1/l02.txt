@@ -81,3 +81,7 @@ c HISTORICISMO=Lee la profecía como una línea continua;LEON=Bestia que represe
 d ¿Dónde comienza y dónde termina la línea de tiempo de Daniel 2 y 7?
 d ¿Qué características tiene el cuerno pequeño y cómo afecta al pueblo de Dios?
 d ¿Quién es el Juez, y por qué el juicio es una buena noticia?
+mh Daniel 2:31-45
+mh Daniel 7:1-28
+mp Leé Daniel 2 y 7 y compará las dos profecías: los símbolos principales y lo que representan.
+mc Cuadro comparativo|Daniel 2|Daniel 7

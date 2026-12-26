@@ -81,3 +81,6 @@ c DANIEL=Joven cautivo que interpretó el sueño;MARDUK=Dios protector de Babilo
 d Daniel 1:1-9: ¿qué desafíos a su fe y a sus valores enfrentó Daniel, y cuáles enfrentamos nosotros?
 d Daniel 2:26-28: ¿cómo compartir la verdad en una cultura que le es hostil?
 d Daniel 2:19-23 y Juan 14:29: ¿cuál es el propósito principal de la profecía?
+mh Daniel 1:2-9
+mp Leé Daniel 1 y 2 y fijate en las situaciones y los temas.
+mn ¿Qué papel tuvo Dios? ¿Cómo influyeron las decisiones humanas en el resultado?

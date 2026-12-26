@@ -81,3 +81,5 @@ c INCIENSO=Sube junto con las oraciones;ALARICO=Líder godo de la primera trompe
 d ¿Qué relación hay entre las oraciones de los santos y los juicios sobre los perseguidores?
 d ¿Qué paralelos encontrás entre Daniel 12 y Apocalipsis 10?
 d ¿Por qué debemos rechazar que se fijen fechas para la venida de Cristo?
+mh Apocalipsis 8:1-6
+mn ¿Cómo te ayuda este pasaje a entender la forma en que Dios recibe y responde nuestras oraciones?

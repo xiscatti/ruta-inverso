@@ -23,6 +23,15 @@
 Con el código en el enlace, los chicos no tienen que escribirlo:
 `https://xiscatti.github.io/ruta-inverso/?grupo=CLASE1`
 
+## Panel de maestros
+`https://xiscatti.github.io/ruta-inverso/maestros.html?grupo=CLASE1`
+
+1. En la planilla: menú **Ruta InVerso > Claves de maestros**. Crea una clave por grupo en la hoja *Grupos* y la muestra.
+2. Pasá el enlace y la clave solo a los maestros de ese grupo. Cada clave abre únicamente su grupo, y solo para mirar.
+3. **Cambiar una clave:** borrá la celda y repetí el paso 1. La anterior deja de servir.
+
+Para verlo con datos inventados, usá `fuente/ejemplo-maestros.js` en lugar de `config.js`. No lo subas a `docs/`.
+
 ## Uso diario
 - **Ver cómo van:** en la planilla, menú **Ruta InVerso > Actualizar resumen**. Se completan las hojas *Resumen* y *Preguntas dificiles*.
 - **Alguien olvidó el PIN:** en *Alumnos*, borrá su celda `clave`. El próximo PIN que escriba queda como nuevo.

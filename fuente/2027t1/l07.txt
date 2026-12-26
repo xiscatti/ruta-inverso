@@ -81,3 +81,6 @@ c MESIAS=Significa ungido;ESDRAS=Recibió el decreto de 457;CIRO=Autorizó recon
 d ¿Qué profecía anuncia el año de la unción del Mesías, y qué relato ayuda a fechar su bautismo?
 d Lucas 24:25-27 y Juan 14:29: ¿cómo fortalece la fe una profecía cumplida?
 d ¿Habría reconocido la gente de esa época al Mesías, aun conociendo las profecías?
+mh Daniel 9:24-27
+mp Anotá en la línea de tiempo qué frases del pasaje corresponden a cada acontecimiento.
+ml Línea de tiempo|457 a. C.=Decreto;27=Bautismo;31=Cruz;34=Esteban

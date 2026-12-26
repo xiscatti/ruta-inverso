@@ -10,7 +10,7 @@ const CFG = {
   PERFECTA: 20
 };
 const HOJAS = {
-  Grupos: ['codigo', 'nombre'],
+  Grupos: ['codigo', 'nombre', 'clave_maestro'],       // la clave abre maestros.html: menu > Claves de maestros
   Trimestres: ['id', 'nombre', 'inicio', 'semanas'],   // una fila por trimestre: menu > Agregar trimestre
   Alumnos: ['id', 'grupo', 'nombre', 'clave', 'alta', 'token'],
   Resultados: ['fecha_hora', 'alumno', 'grupo', 'nombre', 'trimestre', 'leccion', 'posta', 'aciertos', 'puntos', 'a_tiempo', 'falladas']
@@ -19,7 +19,7 @@ const HOJAS = {
 // ---------- instalacion y menu ----------
 function onOpen() {
   SpreadsheetApp.getUi().createMenu('Ruta InVerso')
-    .addItem('Actualizar resumen', 'resumen').addItem('Agregar trimestre', 'agregarTrimestre').addItem('Instalar hojas', 'instalar').addToUi();
+    .addItem('Actualizar resumen', 'resumen').addItem('Claves de maestros', 'claves').addItem('Agregar trimestre', 'agregarTrimestre').addItem('Instalar hojas', 'instalar').addToUi();
 }
 function instalar() {
   const ss = SpreadsheetApp.getActive();
@@ -34,6 +34,21 @@ function instalar() {
   if (filas_('Grupos').length === 0) agregar_('Grupos', ['CLASE1', 'Mi clase']);
   const p = PropertiesService.getScriptProperties();
   if (!p.getProperty('SAL')) p.setProperty('SAL', Utilities.getUuid());
+}
+
+// crea la clave de cada grupo que no la tenga y las muestra. Para cambiar una: borrar la celda y repetir.
+function claves() {
+  const h = hoja_('Grupos'), c = h.getRange(1, 3), ui = SpreadsheetApp.getUi(), cab = c.getDisplayValues()[0][0].trim();
+  if (cab && cab !== 'clave_maestro') { ui.alert('La columna C de Grupos está ocupada', 'Pasá "' + cab + '" a otra columna y volvé a intentar.', ui.ButtonSet.OK); return; }
+  c.setValue('clave_maestro').setFontWeight('bold');
+  const l = filas_('Grupos').map(g => {
+    if (g.clave_maestro.trim().length < 8) {
+      const u = Utilities.getUuid().replace(/-/g, '').toUpperCase(); g.clave_maestro = u.slice(0, 5) + '-' + u.slice(5, 10);
+      h.getRange(g._fila, 3).setNumberFormat('@').setValue(g.clave_maestro);
+    }
+    return g.codigo + ':  ' + g.clave_maestro;
+  });
+  ui.alert('Claves de maestros', l.join('\n') + '\n\nPasalas solo a los maestros de cada grupo.', ui.ButtonSet.OK);
 }
 
 function agregarTrimestre() {
@@ -77,6 +92,7 @@ function doPost(e) {
     if (d.a === 'entrar') return salida_(conCerrojo_(() => entrar_(d)));
     if (d.a === 'estado') return salida_(estado_(quien_(d.token)));
     if (d.a === 'posta') return salida_(conCerrojo_(() => posta_(d)));
+    if (d.a === 'maestro') return salida_(maestro_(d));
     throw new Error('Pedido desconocido');
   } catch (x) {
     return salida_({ ok: false, error: String(x.message || x) });
@@ -122,7 +138,7 @@ function entrar_(d) {
 
 function posta_(d) {
   const a = quien_(d.token), t = String(d.t), w = semanas_().find(x => x.t === t && x.n === Number(d.n)), n = Number(d.n), i = Number(d.i), ok = Number(d.ok), base = Math.floor(Number(d.base));
-  const tope = i < 6 ? 125 : i === 6 ? 120 : 105;
+  const tope = 125;      // domingo (posta 1): marcar el texto, 100 fijos y sin preguntas; viernes y desafio: hasta 125 y 120
   if (!trimestres_().some(x => x.id === t)) throw new Error('TRIMESTRE'); // falta la fila en la hoja Trimestres: el celular guarda y reintenta
   if (!(w && Number.isInteger(i) && i >= 0 && i <= 7)) throw new Error('Posta inválida');
   if (!(Number.isInteger(ok) && ok >= 0 && ok <= 7 && base >= 0 && base <= tope && base >= ok * 10)) throw new Error('Puntaje inválido');
@@ -175,6 +191,23 @@ function estado_(a) {
   };
 }
 
+// ---------- panel de maestros: solo lectura, un grupo, sin PIN ni sesiones de los chicos ----------
+function maestro_(d) {
+  const cod = String(d.grupo || '').trim().toUpperCase(), cl = String(d.clave || '').trim().toUpperCase();
+  const g = filas_('Grupos').find(x => x.codigo.trim().toUpperCase() === cod), real = g ? g.clave_maestro.trim().toUpperCase() : '';
+  if (real.length < 8 || cl !== real) throw new Error('CLAVE');
+  const ms = Date.now(), hoy = dia_(ms), T = trimestres_(), W = semanas_(), k = actual_(W, hoy);
+  const t = T.some(x => x.id === d.t) ? d.t : W[k].t, V = W.slice(0, k + 1).filter(x => x.t === t && x.ini <= hoy);
+  const gente = filas_('Alumnos').filter(x => x.grupo === cod), ids = {}; gente.forEach(x => ids[x.id] = 1);
+  const res = filas_('Resultados').filter(r => ids[r.alumno]), m = porAlumno_(res), ult = {};
+  res.forEach(r => { if (!(ult[r.alumno] >= r.fecha_hora)) ult[r.alumno] = r.fecha_hora; });
+  return {
+    ok: true, hoy: hoy, grupo: g.nombre, t: t, trimestres: T.filter(x => x.inicio <= hoy || x.id === t),
+    alumnos: gente.map(a => ({ id: a.id, n: a.nombre, alta: a.alta, racha: racha_(m[a.id] || {}, W, hoy), ult: ult[a.id] || '', sem: V.map(w => puntosSemana_(m[a.id] || {}, a.alta, w, hoy)) })),
+    res: res.filter(r => r.trimestre === t).map(r => [r.alumno, Number(r.leccion), Number(r.posta), Number(r.aciertos), Number(r.puntos), r.a_tiempo === 'si' ? 1 : 0, r.falladas])
+  };
+}
+
 // ---------- resumen para el docente ----------
 function resumen() {
   const ss = SpreadsheetApp.getActive(), hoy = dia_(Date.now()), W = semanas_(), k = actual_(W, hoy), t = W[k].t, V = W.slice(0, k + 1).filter(x => x.t === t);
@@ -186,7 +219,7 @@ function resumen() {
   }).sort((x, y) => x[0] < y[0] ? -1 : x[0] > y[0] ? 1 : y[3] - x[3]);
   poner_(ss, 'Resumen ' + t, [cab].concat(f)); // una hoja por trimestre: las anteriores quedan de archivo
   const c = {}; res.forEach(r => r.falladas.split(' ').filter(String).forEach(q => { const k = r.leccion + '|' + q; c[k] = (c[k] || 0) + 1; }));
-  const DIAS = ['Sábado', 'Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves'];
+  const DIAS = ['Sábado', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes']; // el domingo no tiene preguntas
   poner_(ss, 'Dificiles ' + t, [['Lección', 'Día', 'Pregunta n.º', 'Veces fallada']].concat(
     Object.keys(c).sort((x, y) => c[y] - c[x]).slice(0, 50).map(k => { const p = k.split('|'), q = p[1].split('.'); return [Number(p[0]), DIAS[q[0]], Number(q[1]) + 1, c[k]]; })));
 }

@@ -81,3 +81,9 @@ c PATMOS=Isla donde estaba preso Juan;MAKARIOS=Palabra griega para feliz;CANDELE
 d ¿Quién es la figura central de Apocalipsis? ¿Qué buenas noticias hay en Apocalipsis 1:4-6?
 d ¿Qué vio Juan primero, y qué visión parecida tuvo Daniel en el capítulo 10?
 d ¿Cuántos versículos de Apocalipsis 1 no hacen ninguna referencia a Jesús?
+mh Apocalipsis 1:1-11
+mh Apocalipsis 1:12-20
+mp Hacé un esquema de Apocalipsis 1.
+mb Esquema
+mn ¿Qué aprendés sobre Jesús en Apocalipsis 1?
+mn Si querés, escribí Apocalipsis 1:12-20 con tus palabras.

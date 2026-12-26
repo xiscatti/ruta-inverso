@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ruta InVerso: maestros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbf4ec;--card:#fff;--soft:#f3e8dc;--line:#e2d3c4;--ink:#2a1338;--mute:#665278;--link:#1a6fae;--acc:#c8283f;--ok:#13a06b;--late:#d97b12;--no:#cfc3d6;--okb:#bfe8d4;--okt:#0b4a31;--lateb:#ffd9ad;--latet:#6b3500}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#24103a;--card:#341a52;--soft:#40225f;--line:#573a78;--ink:#fff6ea;--mute:#cdb9e6;--link:#6cc4ff;--acc:#d92f4c;--ok:#2fb67f;--late:#d9822b;--no:#6b5487;--okb:#1d6a4b;--okt:#eafff5;--lateb:#85500f;--latet:#fff3e2}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#24103a;--card:#341a52;--soft:#40225f;--line:#573a78;--ink:#fff6ea;--mute:#cdb9e6;--link:#6cc4ff;--acc:#d92f4c;--ok:#2fb67f;--late:#d9822b;--no:#6b5487;--okb:#1d6a4b;--okt:#eafff5;--lateb:#85500f;--latet:#fff3e2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Nunito,system-ui,sans-serif;line-height:1.15;margin:0}h2{font-size:22px}
+button,input,select{font:inherit;color:inherit;min-height:44px;border-radius:12px}
+button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+input,select{border:1px solid var(--mute);background:var(--card);padding:8px 12px;width:100%}
+.wrap{max-width:960px;margin:0 auto;padding:16px}.hide{display:none!important}.note{color:var(--mute);font-size:14px;margin:4px 0 0}
+.btn{background:var(--acc);color:#fff;font-weight:800;padding:8px 18px}.sec{background:var(--soft);font-weight:800;padding:8px 16px}
+header{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}header h1{font-size:26px}
+.demo{background:var(--lateb);color:var(--latet);border-radius:12px;padding:10px 14px;margin-bottom:14px;font-weight:700}
+.filtros{display:flex;gap:10px;margin:14px 0;flex-wrap:wrap}.filtros label{flex:1 1 220px;font-size:14px;font-weight:700}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:18px}.tabs button{flex:1;font-weight:800;color:var(--mute);border-radius:10px 10px 0 0;border-bottom:3px solid transparent}.tabs [aria-selected=true]{color:var(--ink);border-color:var(--acc)}
+section{margin-bottom:28px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:26px}.kpis div{background:var(--card);border-radius:16px;padding:12px 14px}.kpis b{display:block;font:800 30px/1.1 "Baloo 2",sans-serif}.kpis span{font-size:14px;color:var(--mute);display:block;line-height:1.35}.kpis .k{color:var(--ink);font-weight:800}
+.list{display:grid;gap:8px;margin-top:10px}.item{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);border-radius:14px;padding:10px 14px}.item b{display:block}.item span span{color:var(--mute);font-size:15px;display:block;line-height:1.35}.item::after{content:"›";margin-left:auto;font-size:24px;color:var(--mute)}
+.two{display:grid;gap:0 24px}@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.scroll{overflow-x:auto;background:var(--card);border-radius:16px;padding:8px;margin-top:10px}
+table{border-collapse:separate;border-spacing:3px;width:100%}th{font-size:13px;color:var(--mute);font-weight:700;text-align:center;padding:4px 2px;white-space:nowrap}th button{min-height:36px;font-weight:700}th[aria-sort] button{color:var(--ink);text-decoration:underline}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--card);z-index:1}td:first-child button{font-weight:800;text-align:left;max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:6px;color:var(--link)}
+td{text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums;padding:2px}.num td{border-top:1px solid var(--line);padding:4px 6px}.num table,table.num{border-spacing:0}
+.c{display:grid;place-items:center;min-width:32px;height:36px;border-radius:8px;font-weight:800;font-size:15px}.c.on{background:var(--okb);color:var(--okt)}.c.tarde{background:var(--lateb);color:var(--latet);text-decoration:underline}.c.falta{border:1.5px dashed var(--mute);color:var(--mute)}.c.nada{color:var(--mute)}
+.ley{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:14px;margin-top:10px;color:var(--mute)}.ley span{display:flex;gap:6px;align-items:center}.ley i{font-style:normal;width:24px;min-width:24px;height:22px;font-size:12px}
+.bars{display:grid;gap:8px;background:var(--card);border-radius:16px;padding:14px;margin-top:10px}.bars div{display:grid;grid-template-columns:34px 1fr 48px;gap:10px;align-items:center;font-size:14px}.bars p{display:flex;gap:2px;height:16px;margin:0}.bars i{border-radius:3px}.bars em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.sq{width:14px!important;min-width:14px!important;height:14px!important;border-radius:4px}
+.preg{background:var(--card);border-radius:14px;padding:14px 16px}.preg b.q{display:block;font-size:17px;line-height:1.35}.preg p{margin:6px 0 0}.preg small{color:var(--mute);font-size:14px}.meter{height:8px;background:var(--soft);border-radius:5px;margin-top:8px;overflow:hidden}.meter i{display:block;height:100%;background:var(--link);border-radius:5px}
+#login{max-width:440px}#login form{display:grid;gap:14px;margin-top:16px}#login label{font-weight:800}#login label input:not([type=checkbox]){margin-top:4px;font-weight:400}.chk{display:flex;gap:10px;align-items:center}.chk input{width:22px;min-height:22px}.err{color:var(--acc);font-weight:700;margin:0}:root[data-theme=dark] .err{color:#ff8093}
+@media(max-width:520px){table:not(.num){border-spacing:2px}table:not(.num) td{padding:1px 0}.c{min-width:27px;height:34px;font-size:14px}table:not(.num) td:first-child button{max-width:88px;font-size:14px}.scroll{padding:6px}th{font-size:12px}.kpis{gap:6px}.kpis div{padding:10px}.kpis b{font-size:24px}.kpis span{font-size:13px}}
+</style>
+</head>
+<body>
+<main id="login" class="wrap hide"><h1>Ruta InVerso: maestros</h1><p class="note">Resultados de tu grupo. La clave está en la planilla, hoja Grupos.</p>
+<form id="fL"><label>Código del grupo<input id="iG" autocomplete="username" autocapitalize="characters" required></label><label>Clave de maestro<input id="iC" type="password" autocomplete="current-password" required></label>
+<label class="chk"><input type="checkbox" id="iR">Recordar en este dispositivo</label><p class="err" id="eL" role="alert"></p><button class="btn" id="bL">Entrar</button></form></main>
+<main id="panel" class="wrap hide">
+<p class="demo hide" id="demo">Datos de ejemplo: estos alumnos no existen. Sirve para conocer la herramienta.</p>
+<header><div><h1 id="hG"></h1><p class="note" id="hF"></p></div><div style="display:flex;gap:8px"><button class="sec" id="bA">Actualizar</button><button class="sec" id="bS">Salir</button></div></header>
+<div id="vista">
+<div class="filtros"><label id="lT">Trimestre<select id="sT"></select></label><label>Qué mirar<select id="sL"></select></label></div>
+<div class="tabs" role="tablist"><button role="tab" data-v="clase">Clase</button><button role="tab" data-v="alumnos">Alumnos</button><button role="tab" data-v="preguntas">Preguntas</button></div>
+<div id="cuerpo"></div></div>
+<div id="ficha" class="hide"></div>
+</main>
+<script src="config.js"></script>
+<script>
+{
+const API=(window.RUTA&&RUTA.api||"").trim(),K="rutaMaestros",$=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=s=>Math.round(Date.parse(s+"T00:00:00Z")/864e5),dia=n=>new Date(n*864e5).toISOString().slice(0,10),corta=s=>+s.slice(8,10)+"/"+ +s.slice(5,7);
+const DS=["Sáb","Dom","Lun","Mar","Mié","Jue","Vie","Clase"],DL=["sábado","domingo","lunes","martes","miércoles","jueves","viernes","desafío en clase"],PO=i=>i?i+1:0;
+const pc=(a,b)=>b?Math.round(a/b*100)+"%":"–",pl=(n,a,b)=>n+" "+(n===1?a:b);
+let cred=null,X=null,IDX=[],LEC={},R={},NS=[],alc=0,vista="clase",orden=["pts",-1];
+
+// ---- entrar y cargar ----
+const mem=(v)=>{for(const s of["localStorage","sessionStorage"])try{const o=window[s];if(v===undefined){const x=o.getItem(K);if(x)return JSON.parse(x)}else if(v===null)o.removeItem(K);else if((s==="localStorage")===!!v.r)o.setItem(K,JSON.stringify(v))}catch(e){}return null};
+async function pedir(t){
+  if(window.EJEMPLO)return EJEMPLO(t);
+  if(!API)throw Error("Falta conectar la planilla en config.js.");
+  let r;try{r=await(await fetch(API,{method:"POST",body:JSON.stringify({a:"maestro",grupo:cred.g,clave:cred.c,t})})).json()}catch(e){throw Error("No se pudo leer la planilla. Revisá la conexión y probá de nuevo.")}
+  if(!r.ok)throw Error(r.error==="CLAVE"?"El código del grupo o la clave no coinciden.":r.error==="Pedido desconocido"?"Falta actualizar el código de la planilla (Apps Script).":r.error);
+  return r}
+async function cargar(t){
+  const d=await pedir(t);
+  if(!IDX.length)IDX=await fetch("trimestres.json").then(r=>r.json());
+  const q=d.trimestres.find(x=>x.id===d.t),n=Math.min(q.semanas,Math.floor((num(d.hoy)-num(q.inicio))/7)+1),ns=Array.from({length:Math.max(0,n)},(_,i)=>i+1),lec={};
+  await Promise.all(ns.map(async k=>{try{const r=await fetch(`${d.t}/l${String(k).padStart(2,"0")}.json`);if(r.ok)lec[k]=await r.json()}catch(e){}}));
+  const nuevo=!X||X.t!==d.t;X=d;X.q=q;NS=ns;LEC=lec;R={};for(const[a,l,i,ok,pts,on,f]of d.res)(R[a]=R[a]||{})[l+"-"+i]={ok,pts,on,f:f?f.split(" "):[]};
+  // el sabado conviene ver la leccion que se cierra en clase, no la que recien empieza
+  if(nuevo)alc=n>1&&num(d.hoy)===num(q.inicio)+7*(n-1)?n-1:n>0?n:0;
+  pintar()}
+const mostrar=p=>{$("login").classList.toggle("hide",p);$("panel").classList.toggle("hide",!p)};
+$("fL").onsubmit=async e=>{e.preventDefault();cred={g:$("iG").value.trim().toUpperCase(),c:$("iC").value.trim(),r:$("iR").checked};$("eL").textContent="";$("bL").disabled=true;$("bL").textContent="Entrando…";
+  try{await cargar();mem(null);mem(cred);$("iC").value="";mostrar(true)}catch(x){$("eL").textContent=x.message}$("bL").disabled=false;$("bL").textContent="Entrar"};
+$("bS").onclick=()=>{mem(null);cred=X=null;R={};$("cuerpo").innerHTML=$("ficha").innerHTML="";cerrar();mostrar(false)};
+async function otra(t){const b=$("bA");b.disabled=true;b.textContent="Leyendo…";try{await cargar(t)}catch(x){$("hF").textContent=x.message}b.disabled=false;b.textContent="Actualizar"}
+$("bA").onclick=()=>{cerrar();otra(X.t)};$("sT").onchange=e=>otra(e.target.value);$("sL").onchange=e=>{alc=+e.target.value;pintar()};
+
+// ---- cuentas (las mismas reglas que el juego) ----
+const fecha=(n,i)=>num(X.q.inicio)+7*(n-1)+i,res=(a,n,i)=>(R[a.id]||{})[n+"-"+i];
+function est(a,n,i){const r=res(a,n,i),f=fecha(n,i),h=num(X.hoy);return r?(r.on?"on":"tarde"):f>h?"futuro":f===h?"hoy":i===7?"opc":f<num(a.alta)?"antes":"falta"}
+function cuenta(a,ns){const c={on:0,tarde:0,falta:0,deb:0,ok:0,hechas:0,resp:0,pts:0};for(const n of ns){c.pts+=a.sem[n-1]||0;for(let i=0;i<8;i++){const r=res(a,n,i),f=fecha(n,i);if(r){c.hechas++;if(i!==1){c.resp+=7;c.ok+=r.ok}}if(i<7){const deb=f<num(X.hoy)&&(f>=num(a.alta)||(r&&r.on));if(deb){c.deb++;c[r?(r.on?"on":"tarde"):"falta"]++}}}}return c}
+const suma=l=>l.reduce((s,c)=>{for(const k in c)s[k]=(s[k]||0)+c[k];return s},{on:0,tarde:0,falta:0,deb:0,ok:0,hechas:0,resp:0,pts:0});
+const ambito=()=>alc?[alc]:NS;
+function sinHacer(a){let c=0;const e=[];for(const n of NS)for(let i=0;i<7;i++){const f=fecha(n,i);if(f>=num(a.alta)&&f<num(X.hoy))e.push(est(a,n,i))}while(e.length&&e.pop()==="falta")c++;return c}
+function dificiles(ns,quien=X.alumnos){const o=[];for(const n of ns)for(let i=0;i<6;i++){const hizo=quien.filter(a=>res(a,n,PO(i)));for(let b=0;b<7;b++){const k=i+"."+b,mal=hizo.filter(a=>res(a,n,PO(i)).f.includes(k)),rep=quien.filter(a=>res(a,n,7)&&res(a,n,7).f.includes(k));if(mal.length||rep.length)o.push({n,i,b,hizo:hizo.length,mal:mal.length,rep:rep.length})}}
+  return o.sort((x,y)=>y.mal-x.mal||y.mal/y.hizo-x.mal/x.hizo||y.rep-x.rep)}
+function preg(d,uno){const q=LEC[d.n]&&LEC[d.n].dias[d.i].preguntas[d.b],donde=`Lección ${d.n}, ${DL[PO(d.i)]}`;if(!q)return`<div class="preg"><b class="q">Pregunta ${d.b+1}</b><small>${donde}</small></div>`;
+  let j=0;const txt=q.k==="v"?q.text.replace(/___/g,()=>"_____"):q.q,sol=q.k==="t"?q.o[0]:q.k==="vf"?(q.a?"Verdadero":"Falso"):q.ans.join(", ");
+  return`<div class="preg"><b class="q">${esc(txt)}</b><p>Respuesta: <b>${esc(sol)}</b>${q.ref&&!q.ref.startsWith("Lección")?` (${esc(q.ref)})`:""}</p>${q.x?`<p>${esc(q.x)}</p>`:""}${uno?"":`<div class="meter"><i style="width:${d.hizo?d.mal/d.hizo*100:0}%"></i></div>`}<p><small>${donde}${uno?(d.rep?". Volvió a fallarla en el repaso.":""):`. La fallaron ${d.mal} de ${d.hizo}${d.rep?`; ${d.rep} otra vez en el repaso`:""}.`}</small></p></div>`}
+
+// ---- vistas ----
+const item=(a,t)=>`<button class="item" data-a="${a.id}"><span><b>${esc(a.n)}</b><span>${t}</span></span></button>`;
+const celda=(a,n,i)=>{const e=est(a,n,i),r=res(a,n,i),t={on:"a tiempo",tarde:"con atraso",falta:"sin hacer",hoy:"disponible hoy, todavía sin hacer",futuro:"todavía no se abrió",antes:"antes de que se sumara",opc:"no hizo el desafío (no resta)"}[e];
+  const s=`${DL[i]}: ${r&&i!==1?r.ok+" de 7 aciertos, ":""}${t}`;return`<td><span class="c ${r?e:e==="falta"?"falta":"nada"}" title="${s}" role="img" aria-label="${s}">${r?i===1?"✓":r.ok:e==="falta"?"✕":e==="antes"||e==="opc"?"–":"·"}</span></td>`};
+const LEY='<div class="ley"><span><i class="c on">6</i>A tiempo, con sus aciertos (de 7)</span><span><i class="c tarde">6</i>Con atraso</span><span><i class="c on">✓</i>Marcó el texto (domingo, sin preguntas)</span><span><i class="c falta">✕</i>Sin hacer</span><span><i class="c nada">–</i>No le corresponde o no resta</span></div>';
+function clase(){
+  const ns=ambito(),G=X.alumnos,cs=G.map(a=>cuenta(a,ns)),T=suma(cs),jug=cs.filter(c=>c.hechas).length;
+  const ac=[],fe=[];for(const a of G){const c=cuenta(a,NS),u=NS.slice(-2),r=cuenta(a,u),s=sinHacer(a),m=[];
+    if(!a.ult)num(a.alta)<num(X.hoy)&&m.push(`Se anotó el ${corta(a.alta)} y todavía no jugó`);else if(s>=3)m.push(`Lleva ${s} días seguidos sin hacer su posta. Jugó por última vez el ${corta(a.ult)}`);
+    if(r.hechas>=3&&r.ok/r.resp<.6)m.push(`Acierta ${pc(r.ok,r.resp)} en las últimas dos lecciones: puede estar costándole el tema`);
+    if(!m.length&&c.deb>=7&&c.tarde/c.deb>=.4)m.push(`Hace las postas, pero ${c.tarde} de ${c.deb} con atraso`);
+    if(m.length)ac.push([a.ult?s:999,item(a,m.join(". ")+".")]);
+    const b=[];if(a.racha>=7)b.push(`Racha de ${a.racha} días`);const w=cuenta(a,ns);if(alc&&w.on===7)b.push(`Completó a tiempo toda la lección ${alc}`);if(w.hechas>=5&&w.ok/w.resp>=.9)b.push(`Acertó ${pc(w.ok,w.resp)}`);if(b.length)fe.push([a.racha,item(a,b.join(". ")+".")])}
+  const ord=l=>l.sort((x,y)=>y[0]-x[0]).map(x=>x[1]).join(""),df=dificiles(ns).filter(d=>d.mal>1||G.length<4).slice(0,3);
+  return`<div class="kpis"><div><span class="k">Jugaron</span><b>${jug} de ${G.length}</b><span>${jug===G.length?"Todo el grupo":pl(G.length-jug,"no hizo ninguna posta","no hicieron ninguna posta")}</span></div><div><span class="k">A tiempo</span><b>${pc(T.on,T.deb)}</b><span>${T.deb?`${T.on} de ${T.deb} postas`:"Se cuenta al terminar cada día"}</span></div><div><span class="k">Aciertos</span><b>${pc(T.ok,T.resp)}</b><span>${T.ok} de ${T.resp} respuestas</span></div></div>
+  <div class="two"><section><h2>Para acompañar</h2><p class="note">Cómo están hoy, sin importar la lección elegida.</p><div class="list">${ord(ac)||'<p class="note">Nadie necesita atención especial por ahora.</p>'}</div></section>
+  <section><h2>Para felicitar</h2><p class="note">${alc?"Lección "+alc:"Todo el trimestre"} y racha actual.</p><div class="list">${ord(fe)||'<p class="note">Todavía no hay rachas de una semana ni lecciones completas.</p>'}</div></section></div>
+  <section><h2>Para repasar en clase</h2><p class="note">Lo que más costó en ${alc?"la lección "+alc:"el trimestre"}.</p><div class="list">${df.map(d=>preg(d)).join("")||'<p class="note">Todavía no hay preguntas falladas por más de uno.</p>'}</div></section>
+  ${NS.length>1?`<section><h2>Participación por lección</h2><p class="note">Días ya terminados. El porcentaje es lo hecho a tiempo.</p><div class="ley"><span><i class="sq" style="background:var(--ok)"></i>A tiempo</span><span><i class="sq" style="background:var(--late)"></i>Con atraso</span><span><i class="sq" style="background:var(--no)"></i>Sin hacer</span></div><div class="bars">${NS.map(n=>{const c=suma(G.map(a=>cuenta(a,[n])));if(!c.deb)return"";const s=`Lección ${n}: ${c.on} a tiempo, ${c.tarde} con atraso, ${c.falta} sin hacer`;return`<div title="${s}" role="img" aria-label="${s}"><b>L${n}</b><p>${[["on","ok"],["tarde","late"],["falta","no"]].map(([k,v])=>c[k]?`<i style="flex:${c[k]};background:var(--${v})"></i>`:"").join("")}</p><em>${pc(c.on,c.deb)}</em></div>`}).join("")}</div></section>`:""}`}
+const COL=[["n","Alumno"],["pts","Puntos"],["racha","Racha"],["on","A tiempo"],["tarde","Atrasadas"],["falta","Sin hacer"],["ac","Aciertos"],["ult","Última vez"]];
+function alumnos(){
+  const ns=ambito(),F=X.alumnos.map(a=>{const c=cuenta(a,ns);return{...c,a,n:a.n,racha:a.racha,ult:a.ult,ac:c.resp?c.ok/c.resp:-1}});
+  const[k,s]=orden;F.sort((x,y)=>(k==="n"?x.n.localeCompare(y.n):x[k]<y[k]?-1:x[k]>y[k]?1:0)*s||x.n.localeCompare(y.n));const nom=f=>`<td><button data-a="${f.a.id}">${esc(f.n)}</button></td>`;
+  return`<section><h2>${alc?"Día por día":"Lección por lección"}</h2><p class="note">Tocá un nombre para ver su ficha.</p>${alc?LEY:'<p class="note">Postas hechas a tiempo en cada lección, sobre las que le correspondían.</p>'}<div class="scroll"><table><thead><tr><th>Alumno</th>${alc?DS.map(d=>`<th>${d}</th>`).join(""):NS.map(n=>`<th>L${n}</th>`).join("")}</tr></thead><tbody>${F.map(f=>`<tr>${nom(f)}${alc?DS.map((_,i)=>celda(f.a,alc,i)).join(""):NS.map(n=>{const c=cuenta(f.a,[n]),p=c.deb?Math.round(c.on/c.deb*70):0;return`<td><span class="c" style="background:color-mix(in srgb,var(--okb) ${c.deb?Math.round(p/70*100):0}%,transparent)" title="Lección ${n}: ${c.on} de ${c.deb} a tiempo">${c.deb?c.on+"/"+c.deb:"–"}</span></td>`}).join("")}</tr>`).join("")}</tbody></table></div></section>
+  <section><h2>Números de cada uno</h2><p class="note">${alc?"Lección "+alc:"Todo el trimestre"}. Tocá un título para ordenar.</p><div class="scroll"><table class="num"><thead><tr>${COL.map(([c,t])=>`<th ${c===k?`aria-sort="${s>0?"ascending":"descending"}"`:""}><button data-o="${c}">${t}</button></th>`).join("")}</tr></thead><tbody>${F.map(f=>`<tr>${nom(f)}<td>${f.pts}</td><td>${f.racha}</td><td>${f.on} de ${f.deb}</td><td>${f.tarde}</td><td>${f.falta}</td><td>${f.ac<0?"–":pc(f.ok,f.resp)}</td><td>${f.ult?corta(f.ult):"nunca"}</td></tr>`).join("")}</tbody></table></div></section>`}
+function preguntas(){const d=dificiles(ambito());return`<section><h2>Preguntas que más costaron</h2><p class="note">${alc?"Lección "+alc:"Todo el trimestre"}. Cuenta la primera vez que cada uno respondió, en la posta de ese día.</p><div class="list">${d.slice(0,20).map(x=>preg(x)).join("")||'<p class="note">Nadie falló preguntas todavía.</p>'}</div>${d.length>20?`<p class="note">Se muestran las 20 más falladas de ${d.length}.</p>`:""}</section>`}
+function pintar(){
+  $("demo").classList.toggle("hide",!window.EJEMPLO);$("bS").classList.toggle("hide",!!window.EJEMPLO);
+  $("hG").textContent=X.grupo;$("hF").textContent=`${pl(X.alumnos.length,"alumno","alumnos")}. Datos al ${corta(X.hoy)}.`;
+  $("lT").classList.toggle("hide",X.trimestres.length<2);$("sT").innerHTML=X.trimestres.map(t=>`<option value="${esc(t.id)}" ${t.id===X.t?"selected":""}>${esc(t.nombre)}</option>`).join("");
+  $("sL").innerHTML=NS.slice().reverse().map(n=>`<option value="${n}" ${n===alc?"selected":""}>Lección ${n}${LEC[n]?": "+esc(LEC[n].titulo):""}</option>`).join("")+`<option value="0" ${alc?"":"selected"}>Todo el trimestre</option>`;
+  for(const b of document.querySelectorAll(".tabs button"))b.setAttribute("aria-selected",b.dataset.v===vista);
+  $("cuerpo").innerHTML=!NS.length?'<p>El trimestre todavía no empezó. Los resultados van a aparecer acá desde la primera posta.</p>':!X.alumnos.length?'<p>Todavía no se anotó nadie en este grupo.</p>':{clase,alumnos,preguntas}[vista]()}
+let alto=0;function cerrar(){$("ficha").classList.add("hide");$("vista").classList.remove("hide");scrollTo(0,alto)}
+function ficha(a){
+  alto=scrollY;const c=cuenta(a,NS),d=dificiles(NS,[a]).sort((x,y)=>y.rep-x.rep||y.n-x.n||y.i-x.i);
+  $("ficha").innerHTML=`<button class="sec" id="bV" style="margin:16px 0">Volver al grupo</button><h2 style="font-size:28px">${esc(a.n)}</h2><p class="note">Se anotó el ${corta(a.alta)}. ${a.ult?"Jugó por última vez el "+corta(a.ult)+" a las "+a.ult.slice(11):"Todavía no jugó"}.</p>
+  <div class="kpis" style="margin-top:14px"><div><span class="k">Racha</span><b>${a.racha}</b><span>${a.racha===1?"día seguido":"días seguidos"}</span></div><div><span class="k">A tiempo</span><b>${pc(c.on,c.deb)}</b><span>${c.on} de ${c.deb} postas</span></div><div><span class="k">Aciertos</span><b>${pc(c.ok,c.resp)}</b><span>${c.pts} puntos en el trimestre</span></div></div>
+  <section><h2>Su recorrido</h2>${LEY}<div class="scroll"><table><thead><tr><th>Lección</th>${DS.map(x=>`<th>${x}</th>`).join("")}<th>Puntos</th></tr></thead><tbody>${NS.map(n=>`<tr><td><b>L${n}</b></td>${DS.map((_,i)=>celda(a,n,i)).join("")}<td>${a.sem[n-1]||0}</td></tr>`).join("")}</tbody></table></div></section>
+  <section><h2>Lo que le costó</h2><p class="note">${d.length?`${pl(d.length,"pregunta fallada","preguntas falladas")} en el trimestre${d.length>12?". Se muestran 12":""}. Primero, las que volvió a fallar en el repaso.`:"No falló ninguna pregunta."}</p><div class="list">${d.slice(0,12).map(x=>preg(x,true)).join("")}</div></section>`;
+  $("vista").classList.add("hide");$("ficha").classList.remove("hide");$("bV").onclick=cerrar;scrollTo(0,0)}
+$("cuerpo").onclick=e=>{const a=e.target.closest("[data-a]"),o=e.target.closest("[data-o]");if(a)ficha(X.alumnos.find(x=>x.id===a.dataset.a));else if(o){const k=o.dataset.o;orden=[k,orden[0]===k?-orden[1]:k==="n"?1:-1];pintar()}};
+document.querySelector(".tabs").onclick=e=>{const b=e.target.closest("button");if(b){vista=b.dataset.v;pintar()}};
+(async()=>{cred=mem();const g=new URLSearchParams(location.search).get("grupo");if(g)$("iG").value=g;if(window.EJEMPLO||cred)try{await cargar();mostrar(true);return}catch(x){$("eL").textContent=x.message;if(cred)$("iG").value=cred.g}mostrar(false)})();
+}
+</script>
+</body>
+</html>
