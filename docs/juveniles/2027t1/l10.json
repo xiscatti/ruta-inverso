@@ -1,0 +1,497 @@
+{
+ "n": 10,
+ "titulo": "Atractivos y bondadosos",
+ "pasaje": "Génesis 24",
+ "gancho": "Rebeca, Isaac y una bondad que hace un poquito más.",
+ "lista": true,
+ "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-10.html",
+ "dias": [
+  {
+   "d": "Sáb",
+   "titulo": "¿Qué opinás?",
+   "sub": "Qué cualidades importan",
+   "pasos": [
+    {
+     "k": "rank",
+     "q": "¿Qué cualidades te parecen más importantes en la persona con la que te cases algún día? Ordenalas.",
+     "o": [
+      "Bondadosa",
+      "Atractiva",
+      "Honesta",
+      "Valiente",
+      "Humilde",
+      "Creativa"
+     ],
+     "x": "Guardá tus razones para contarlas en la clase."
+    },
+    {
+     "k": "nota",
+     "id": "a1",
+     "q": "¿Por qué elegiste las tres primeras? ¿Qué personaje de la Biblia tenía alguna de esas cualidades?"
+    },
+    {
+     "k": "comp",
+     "t": "dejará el hombre a su ___ y a su madre, y se allegará a su ___",
+     "ans": [
+      "padre",
+      "mujer"
+     ],
+     "extra": [
+      "pueblo",
+      "casa"
+     ],
+     "ref": "Efesios 5:31",
+     "x": "Dos vidas que se unen: por eso importa tanto el carácter."
+    }
+   ]
+  },
+  {
+   "d": "Dom",
+   "titulo": "Entrá en la historia",
+   "sub": "Isaac y Rebeca en cinco escenas",
+   "pasos": [
+    {
+     "k": "historia",
+     "f": "Está en Génesis 24.",
+     "esc": [
+      {
+       "t": "Una misión",
+       "arte": "encargo",
+       "au": "l10e0",
+       "p": [
+        "Abraham ya era viejo. Le pidió a su criado más antiguo que buscara una esposa para Isaac.",
+        "Tenía que ir a su tierra, donde vivían sus parientes."
+       ]
+      },
+      {
+       "t": "Junto al pozo",
+       "arte": "pozo",
+       "au": "l10e1",
+       "p": [
+        "El criado viajó con diez camellos y se detuvo junto a un pozo.",
+        "Oró: «Que sea la que me dé agua a mí y también a mis camellos»."
+       ]
+      },
+      {
+       "t": "Rebeca",
+       "arte": "rebeca",
+       "au": "l10e2",
+       "p": [
+        "No había terminado de hablar cuando llegó Rebeca con su cántaro.",
+        "Le dio de beber y dijo: «También voy a sacar agua para tus camellos, hasta que terminen»."
+       ]
+      },
+      {
+       "t": "Gracias a Dios",
+       "arte": "gracias",
+       "au": "l10e3",
+       "p": [
+        "El criado se inclinó y adoró a Dios, que lo había guiado en el camino.",
+        "A Rebeca le preguntaron: «¿Querés ir con este hombre?». Ella respondió: «Sí, voy»."
+       ]
+      },
+      {
+       "t": "El encuentro",
+       "arte": "encuentro",
+       "au": "l10e4",
+       "p": [
+        "Isaac había salido a orar al campo, a la hora de la tarde. Levantó los ojos y vio venir los camellos.",
+        "Recibió a Rebeca, se casaron, y la amó."
+       ]
+      }
+     ]
+    },
+    {
+     "k": "orden",
+     "modo": "linea",
+     "ayuda": "Ordená las cinco escenas.",
+     "partes": [
+      "Abraham le da una misión a su criado",
+      "El criado ora junto al pozo",
+      "Rebeca da agua a los camellos",
+      "Rebeca acepta ir",
+      "Isaac y Rebeca se encuentran"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Qué señal pidió el criado?",
+     "o": [
+      "Que le dieran agua a él y a sus camellos",
+      "Que apareciera una estrella",
+      "Que lloviera",
+      "Que alguien cantara"
+     ],
+     "x": "Buscaba a alguien amable y generoso.",
+     "ref": "Génesis 24:14"
+    },
+    {
+     "k": "t",
+     "q": "¿Cuándo llegó Rebeca?",
+     "o": [
+      "Antes de que él terminara de orar",
+      "Al día siguiente",
+      "Una semana después",
+      "A medianoche"
+     ],
+     "x": "",
+     "ref": "Génesis 24:15"
+    },
+    {
+     "k": "vf",
+     "q": "Obligaron a Rebeca a irse sin preguntarle.",
+     "a": false,
+     "x": "Le preguntaron, y ella respondió: «Sí, iré».",
+     "ref": "Génesis 24:58"
+    },
+    {
+     "k": "nota",
+     "id": "b1",
+     "q": "¿Qué te quiere decir Dios sobre el amor y el matrimonio con esta historia?"
+    }
+   ]
+  },
+  {
+   "d": "Lun",
+   "titulo": "Un poquito más",
+   "sub": "El texto clave: Génesis 24:19",
+   "pasos": [
+    {
+     "k": "orden",
+     "modo": "versiculo",
+     "ayuda": "Génesis 24:19",
+     "partes": [
+      "También para tus camellos",
+      "sacaré agua,",
+      "hasta que acaben",
+      "de beber"
+     ]
+    },
+    {
+     "k": "elige",
+     "q": "Rebeca hizo más de lo que le pidieron. ¿Dónde podés hacer «un poquito más» esta semana?",
+     "o": [
+      "En casa",
+      "En la escuela",
+      "Con un amigo",
+      "En la iglesia"
+     ],
+     "x": "Eran diez camellos: ¡mucha agua!"
+    },
+    {
+     "k": "nota",
+     "id": "c1",
+     "q": "El criado oró por algo muy específico. Escribile a Dios sobre algo específico que esperás para tu futuro."
+    }
+   ]
+  },
+  {
+   "d": "Mar",
+   "titulo": "Más que luz",
+   "sub": "Orar antes de elegir",
+   "pasos": [
+    {
+     "k": "lee",
+     "t": "Una decisión importante",
+     "au": "l10luz",
+     "p": [
+      "El criado tenía por delante una elección con grandes consecuencias. ¿Cómo elegir con sabiduría entre gente desconocida?",
+      "Rogó a Dios con fervor que lo guiara. En la familia de Abraham estaba acostumbrado a ver amabilidad y hospitalidad, y pidió que un acto de cortesía le señalara a la elegida."
+     ],
+     "f": "Elena de White, Patriarcas y profetas, pp. 169-170"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué pidió el criado como señal?",
+     "o": [
+      "Un acto de cortesía",
+      "Un regalo caro",
+      "Una carta",
+      "Un sueño"
+     ],
+     "x": "La bondad valía más que la apariencia.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿Qué se veía siempre en la familia de Abraham?",
+     "o": [
+      "Amabilidad y hospitalidad",
+      "Peleas y envidia",
+      "Lujo y fiestas",
+      "Silencio y miedo"
+     ],
+     "x": "Por eso él buscaba lo mismo.",
+     "ref": ""
+    },
+    {
+     "k": "sopa",
+     "palabras": [
+      "REBECA",
+      "ISAAC",
+      "CAMELLO",
+      "CANTARO",
+      "POZO",
+      "BONDAD"
+     ],
+     "ayuda": ""
+    },
+    {
+     "k": "nota",
+     "id": "d1",
+     "q": "Preguntale a un matrimonio que admires qué cualidades son importantes en una pareja. ¿Qué te contaron?"
+    }
+   ]
+  },
+  {
+   "d": "Mié",
+   "titulo": "Puntos de impacto",
+   "sub": "Versículos para vos y para compartir",
+   "pasos": [
+    {
+     "k": "pares",
+     "ayuda": "Uní cada texto con su idea.",
+     "pares": [
+      [
+       "Colosenses 3:23",
+       "Hacer todo como para el Señor"
+      ],
+      [
+       "Mateo 5:41",
+       "Ir una milla más"
+      ],
+      [
+       "Proverbios 18:22",
+       "Hallar esposa es hallar el bien"
+      ],
+      [
+       "Efesios 5:31",
+       "Dejar la casa y formar otra"
+      ]
+     ]
+    },
+    {
+     "k": "comp",
+     "t": "todo lo que hagáis, hacedlo de ___, como al ___, y no a los hombres",
+     "ans": [
+      "ánimo",
+      "Señor"
+     ],
+     "extra": [
+      "apuro",
+      "rey"
+     ],
+     "ref": "Colosenses 3:23",
+     "x": "Así sirvió Rebeca."
+    },
+    {
+     "k": "nota",
+     "id": "e1",
+     "q": "Elegí uno de los versículos de hoy y ponele un título corto."
+    },
+    {
+     "k": "compartir",
+     "q": "Elegí un versículo para animar a alguien que ayuda sin que se lo pidan.",
+     "o": [
+      [
+       "todo lo que hagáis, hacedlo de ánimo, como al Señor, y no a los hombres",
+       "Colosenses 3:23"
+      ],
+      [
+       "a cualquiera que te cargare por una milla, ve con él dos",
+       "Mateo 5:41"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "d": "Jue",
+   "titulo": "Detectives del texto",
+   "sub": "Subrayar, encerrar en círculos y anotar",
+   "pasos": [
+    {
+     "k": "marcar",
+     "A": {
+      "min": [
+       1,
+       2
+      ],
+      "pasos": [
+       "Subrayá el versículo que te parezca más importante.",
+       "Encerrá en un círculo los nombres de los personajes."
+      ],
+      "hojas": [
+       {
+        "t": "Génesis 24:12-16",
+        "v": [
+         [
+          12,
+          "Y dijo: Jehová, Dios de mi señor Abraham, dame, te ruego, el tener hoy buen encuentro, y haz misericordia con mi señor Abraham."
+         ],
+         [
+          13,
+          "He aquí yo estoy junto a la fuente de agua, y las hijas de los varones de esta ciudad salen por agua:"
+         ],
+         [
+          14,
+          "Sea, pues, que la moza a quien yo dijere: Baja tu cántaro, te ruego, para que yo beba; y ella respondiere: Bebe, y también daré de beber a tus camellos: que sea ésta la que tú has destinado para tu siervo Isaac; y en esto conoceré que habrás hecho misericordia con mi señor."
+         ],
+         [
+          15,
+          "Y aconteció que antes que él acabase de hablar, he aquí Rebeca, que había nacido a Bethuel, hijo de Milca, mujer de Nachôr hermano de Abraham, la cual salía con su cántaro sobre su hombro."
+         ],
+         [
+          16,
+          "Y la moza era de muy hermoso aspecto, virgen, a la que varón no había conocido; la cual descendió a la fuente, y llenó su cántaro, y se volvía."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 24:17-21",
+        "v": [
+         [
+          17,
+          "Entonces el criado corrió hacia ella, y dijo: Ruégote que me des a beber un poco de agua de tu cántaro."
+         ],
+         [
+          18,
+          "Y ella respondió: Bebe, señor mío: y dióse prisa a bajar su cántaro sobre su mano, y le dio a beber."
+         ],
+         [
+          19,
+          "Y cuando acabó de darle a beber, dijo: También para tus camellos sacaré agua, hasta que acaben de beber."
+         ],
+         [
+          20,
+          "Y dióse prisa, y vació su cántaro en la pila, y corrió otra vez al pozo para sacar agua, y sacó para todos sus camellos."
+         ],
+         [
+          21,
+          "Y el hombre estaba maravillado de ella, callando, para saber si Jehová había prosperado o no su viaje."
+         ]
+        ]
+       }
+      ],
+      "notas": [
+       "¿Qué rasgos de carácter ves en Abraham, en el criado, en Rebeca y en Isaac?",
+       "Si esta historia fuera una película, ¿qué título le pondrías?",
+       "Leé el capítulo 15 de Patriarcas y profetas (Los Escogidos). ¿Qué principios sirven para cualquier época?"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "d": "Vie",
+   "titulo": "Un buen ejemplo",
+   "sub": "Agradecer y mirar adelante",
+   "pasos": [
+    {
+     "k": "nota",
+     "id": "f1",
+     "q": "¿Qué parte de la lección de esta semana te sirvió más?"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué estaba haciendo Isaac cuando llegó Rebeca?",
+     "o": [
+      "Había salido a orar al campo",
+      "Estaba de viaje",
+      "Dormía",
+      "Sacaba agua"
+     ],
+     "x": "",
+     "ref": "Génesis 24:63"
+    },
+    {
+     "k": "nota",
+     "id": "f2",
+     "q": "Escribile unas palabras de agradecimiento a una pareja cuyo ejemplo te haya hecho bien."
+    }
+   ]
+  },
+  {
+   "d": "Clase",
+   "titulo": "Desafío en clase",
+   "sub": "Para conversar y jugar juntos",
+   "pasos": [
+    {
+     "k": "charla",
+     "o": [
+      "¿Por qué el criado se fijó en la bondad y no en la apariencia?",
+      "¿Está bien pedirle a Dios cosas tan específicas como hizo el criado?",
+      "¿Qué diferencias hay entre esta historia y la forma en que hoy se habla del amor?"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Qué señal pidió el criado?",
+     "o": [
+      "Que le dieran agua a él y a sus camellos",
+      "Que apareciera una estrella",
+      "Que lloviera",
+      "Que alguien cantara"
+     ],
+     "x": "Buscaba a alguien amable y generoso.",
+     "ref": "Génesis 24:14"
+    },
+    {
+     "k": "t",
+     "q": "¿Cuándo llegó Rebeca?",
+     "o": [
+      "Antes de que él terminara de orar",
+      "Al día siguiente",
+      "Una semana después",
+      "A medianoche"
+     ],
+     "x": "",
+     "ref": "Génesis 24:15"
+    },
+    {
+     "k": "vf",
+     "q": "Obligaron a Rebeca a irse sin preguntarle.",
+     "a": false,
+     "x": "Le preguntaron, y ella respondió: «Sí, iré».",
+     "ref": "Génesis 24:58"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué hizo el criado al ver que Dios lo había guiado?",
+     "o": [
+      "Se inclinó y lo adoró",
+      "Se fue a dormir",
+      "Vendió los camellos",
+      "Volvió solo"
+     ],
+     "x": "",
+     "ref": "Génesis 24:26"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué pidió el criado como señal?",
+     "o": [
+      "Un acto de cortesía",
+      "Un regalo caro",
+      "Una carta",
+      "Un sueño"
+     ],
+     "x": "La bondad valía más que la apariencia.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿Qué se veía siempre en la familia de Abraham?",
+     "o": [
+      "Amabilidad y hospitalidad",
+      "Peleas y envidia",
+      "Lujo y fiestas",
+      "Silencio y miedo"
+     ],
+     "x": "Por eso él buscaba lo mismo.",
+     "ref": ""
+    }
+   ]
+  }
+ ]
+}

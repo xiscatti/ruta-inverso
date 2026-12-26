@@ -1,0 +1,503 @@
+{
+ "n": 4,
+ "titulo": "Una caminata con Dios",
+ "pasaje": "Génesis 5",
+ "gancho": "La vida de Enoc muestra cuánto anhela Dios relacionarse con nosotros.",
+ "lista": true,
+ "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-04.html",
+ "dias": [
+  {
+   "d": "Sáb",
+   "titulo": "¿Qué opinás?",
+   "sub": "Lo que se hereda y lo que se aprende",
+   "pasos": [
+    {
+     "k": "nota",
+     "id": "a1",
+     "q": "Hacé una lista de cualidades de tu familia: físicas, de carácter o de valores. ¿Cómo se transmite cada una?"
+    },
+    {
+     "k": "opina",
+     "q": "Vivir plenamente para Dios es algo que se enseña, más que algo que se hereda por los genes de la familia."
+    },
+    {
+     "k": "nota",
+     "id": "a2",
+     "q": "¿Qué cualidad de tu familia te gustaría conservar y, algún día, transmitirles a tus hijos?"
+    },
+    {
+     "k": "comp",
+     "t": "no os conforméis a este siglo; mas ___ por la ___ de vuestro entendimiento",
+     "ans": [
+      "reformaos",
+      "renovación"
+     ],
+     "extra": [
+      "escondeos",
+      "fuerza"
+     ],
+     "ref": "Romanos 12:2",
+     "x": "El cambio puede empezar hoy, en tu mente."
+    }
+   ]
+  },
+  {
+   "d": "Dom",
+   "titulo": "Entrá en la historia",
+   "sub": "La vida de Enoc en cinco escenas",
+   "pasos": [
+    {
+     "k": "historia",
+     "f": "Está en Génesis 5:1-24.",
+     "esc": [
+      {
+       "t": "De padres a hijos",
+       "arte": "familia",
+       "au": "l04e0",
+       "p": [
+        "Dios creó al hombre a su semejanza.",
+        "Adán tuvo un hijo, Set. Set tuvo a Enós, y así pasaron las generaciones hasta llegar a Enoc."
+       ]
+      },
+      {
+       "t": "Vidas largas",
+       "arte": "generaciones",
+       "au": "l04e1",
+       "p": [
+        "Adán vivió novecientos treinta años. Muchos de sus descendientes también vivieron varios siglos.",
+        "De cada uno, la Biblia dice lo mismo al final: «y murió»."
+       ]
+      },
+      {
+       "t": "Nace Matusalén",
+       "arte": "nace",
+       "au": "l04e2",
+       "p": [
+        "Enoc tenía sesenta y cinco años cuando nació su hijo Matusalén.",
+        "Desde entonces, Enoc caminó con Dios."
+       ]
+      },
+      {
+       "t": "Trescientos años",
+       "arte": "camino",
+       "au": "l04e3",
+       "p": [
+        "Enoc caminó con Dios trescientos años, y tuvo hijos e hijas.",
+        "Vivió en un mundo que no quería saber nada de Dios."
+       ]
+      },
+      {
+       "t": "Dios se lo llevó",
+       "arte": "llevado",
+       "au": "l04e4",
+       "p": [
+        "Caminó, pues, Enoc con Dios, y desapareció, porque le llevó Dios.",
+        "No conoció la muerte."
+       ]
+      }
+     ]
+    },
+    {
+     "k": "orden",
+     "modo": "linea",
+     "ayuda": "Ordená las cinco escenas.",
+     "partes": [
+      "Adán tiene a su hijo Set",
+      "Pasan las generaciones hasta Enoc",
+      "Nace Matusalén",
+      "Enoc camina con Dios trescientos años",
+      "Dios se lleva a Enoc"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Quién fue el hijo de Enoc?",
+     "o": [
+      "Matusalén",
+      "Noé",
+      "Set",
+      "Abel"
+     ],
+     "x": "Con su nacimiento, algo cambió en la vida de Enoc.",
+     "ref": "Génesis 5:21"
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántos años caminó Enoc con Dios después de que nació Matusalén?",
+     "o": [
+      "Trescientos",
+      "Cuarenta",
+      "Setenta",
+      "Novecientos treinta"
+     ],
+     "x": "Toda su vida fueron 365 años.",
+     "ref": "Génesis 5:22"
+    },
+    {
+     "k": "vf",
+     "q": "De Enoc se dice, como de los demás: «y murió».",
+     "a": false,
+     "x": "Desapareció, porque Dios se lo llevó.",
+     "ref": "Génesis 5:24"
+    },
+    {
+     "k": "nota",
+     "id": "b1",
+     "q": "«A semejanza de Dios lo hizo». ¿Qué significa para vos? ¿En qué nos parecemos a él?"
+    }
+   ]
+  },
+  {
+   "d": "Lun",
+   "titulo": "Un antes y un después",
+   "sub": "Génesis 5:21-24",
+   "pasos": [
+    {
+     "k": "orden",
+     "modo": "versiculo",
+     "ayuda": "Génesis 5:24",
+     "partes": [
+      "Caminó, pues,",
+      "Henoch con Dios,",
+      "y desapareció,",
+      "porque le llevó Dios"
+     ]
+    },
+    {
+     "k": "nota",
+     "id": "c1",
+     "q": "El nacimiento de Matusalén marcó un cambio en Enoc. ¿Qué momentos marcaron tu vida?"
+    },
+    {
+     "k": "nota",
+     "id": "c2",
+     "q": "Escribile una oración a Dios. Contale que querés que hoy sea el primer día de un rumbo nuevo."
+    }
+   ]
+  },
+  {
+   "d": "Mar",
+   "titulo": "Más que luz",
+   "sub": "Enoc y su hijo",
+   "pasos": [
+    {
+     "k": "lee",
+     "t": "Lo que aprendió un padre",
+     "au": "l04luz",
+     "p": [
+      "Cuando nació su primer hijo, Enoc alcanzó una experiencia más elevada y una relación más íntima con Dios.",
+      "Al conocer el amor de su hijo y su confianza sencilla, aprendió la preciosa lección del maravilloso amor de Dios, y la confianza que sus hijos pueden tener en el Padre celestial."
+     ],
+     "f": "Elena de White, Patriarcas y profetas, pp. 71-72"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué acercó más a Enoc a Dios?",
+     "o": [
+      "El nacimiento de su primer hijo",
+      "Un viaje muy largo",
+      "Una gran batalla",
+      "Un sueño"
+     ],
+     "x": "Al sentir amor por su hijo, entendió mejor el amor del Padre.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿Qué lección aprendió Enoc de su hijo?",
+     "o": [
+      "El amor y la confianza entre Dios y sus hijos",
+      "Cómo cuidar un rebaño",
+      "Cómo construir una casa",
+      "Cuántos años iba a vivir"
+     ],
+     "x": "Un hijo confía en que su padre lo protege.",
+     "ref": ""
+    },
+    {
+     "k": "sopa",
+     "palabras": [
+      "ENOC",
+      "CAMINAR",
+      "MATUSALEN",
+      "CONFIANZA",
+      "PADRE",
+      "AMOR"
+     ],
+     "ayuda": ""
+    },
+    {
+     "k": "nota",
+     "id": "d1",
+     "q": "Preguntale a alguien que tenga una verdadera relación con Dios qué lo mantiene cerca de él. ¿Qué te contó?"
+    }
+   ]
+  },
+  {
+   "d": "Mié",
+   "titulo": "Puntos de impacto",
+   "sub": "Versículos para vos y para compartir",
+   "pasos": [
+    {
+     "k": "pares",
+     "ayuda": "Uní cada texto con su idea.",
+     "pares": [
+      [
+       "Mateo 5:8",
+       "Los de corazón limpio verán a Dios"
+      ],
+      [
+       "Hebreos 11:6",
+       "Sin fe es imposible agradar a Dios"
+      ],
+      [
+       "Juan 15:5",
+       "Él es la vid y nosotros las ramas"
+      ],
+      [
+       "1 Juan 2:6",
+       "Andar como Jesús anduvo"
+      ]
+     ]
+    },
+    {
+     "k": "comp",
+     "t": "Yo soy la ___, vosotros los ___",
+     "ans": [
+      "vid",
+      "pámpanos"
+     ],
+     "extra": [
+      "puerta",
+      "pastores"
+     ],
+     "ref": "Juan 15:5",
+     "x": "Los pámpanos son las ramas de la vid."
+    },
+    {
+     "k": "nota",
+     "id": "e1",
+     "q": "¿Qué versículo de hoy te habla con más urgencia? ¿Por qué?"
+    },
+    {
+     "k": "compartir",
+     "q": "Elegí una frase que pueda ser una bendición para alguien esta semana.",
+     "o": [
+      [
+       "Bienaventurados los de limpio corazón: porque ellos verán a Dios",
+       "Mateo 5:8"
+      ],
+      [
+       "el que está en mí, y yo en él, éste lleva mucho fruto",
+       "Juan 15:5"
+      ],
+      [
+       "El que dice que está en él, debe andar como él anduvo",
+       "1 Juan 2:6"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "d": "Jue",
+   "titulo": "Detectives del texto",
+   "sub": "Subrayar, encerrar en círculos y anotar",
+   "pasos": [
+    {
+     "k": "marcar",
+     "A": {
+      "min": [
+       1,
+       2
+      ],
+      "pasos": [
+       "Subrayá lo que se repite o te llama la atención en la vida de Enoc.",
+       "Encerrá en un círculo los nombres y las palabras clave."
+      ],
+      "hojas": [
+       {
+        "t": "Génesis 5:1-5",
+        "v": [
+         [
+          1,
+          "Este es el libro de las generaciones de Adam. El día en que crió Dios al hombre, a la semejanza de Dios lo hizo;"
+         ],
+         [
+          2,
+          "Varón y hembra los crió; y los bendijo, y llamó el nombre de ellos Adam, el día en que fueron criados."
+         ],
+         [
+          3,
+          "Y vivió Adam ciento y treinta años, y engendró un hijo a su semejanza, conforme a su imagen, y llamó su nombre Seth."
+         ],
+         [
+          4,
+          "Y fueron los días de Adam, después que engendró a Seth, ochocientos años: y engendró hijos e hijas."
+         ],
+         [
+          5,
+          "Y fueron todos los días que vivió Adam novecientos y treinta años, y murió."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 5:18-24",
+        "v": [
+         [
+          18,
+          "Y vivió Jared ciento sesenta y dos años, y engendró a Henoch."
+         ],
+         [
+          19,
+          "Y vivió Jared, después que engendró a Henoch, ochocientos años: y engendró hijos e hijas."
+         ],
+         [
+          20,
+          "Y fueron todos los días de Jared novecientos sesenta y dos años; y murió."
+         ],
+         [
+          21,
+          "Y vivió Henoch sesenta y cinco años, y engendró a Mathusalam."
+         ],
+         [
+          22,
+          "Y caminó Henoch con Dios, después que engendró a Mathusalam, trescientos años: y engendró hijos e hijas."
+         ],
+         [
+          23,
+          "Y fueron todos los días de Henoch trescientos sesenta y cinco años."
+         ],
+         [
+          24,
+          "Caminó, pues, Henoch con Dios, y desapareció, porque le llevó Dios."
+         ]
+        ]
+       }
+      ],
+      "notas": [
+       "¿Qué significa que Enoc «caminó con Dios»? ¿Cómo se vería eso hoy en la vida de una persona?",
+       "Si pudieras dejarle un consejo a la próxima generación en veinte palabras o menos, ¿cuál sería?",
+       "Leé el capítulo 6 de Patriarcas y profetas (Los Escogidos). ¿Cuál es la lección más importante para vos en este momento?"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "d": "Vie",
+   "titulo": "¿Dónde vas a caminar hoy?",
+   "sub": "Cerca o lejos de Dios",
+   "pasos": [
+    {
+     "k": "nota",
+     "id": "f1",
+     "q": "¿Cuándo te sentiste muy cerca de Dios? ¿Qué cosas de tu vida te alejan de él?"
+    },
+    {
+     "k": "comp",
+     "t": "El que dice que está en él, debe ___ como él ___",
+     "ans": [
+      "andar",
+      "anduvo"
+     ],
+     "extra": [
+      "hablar",
+      "soñó"
+     ],
+     "ref": "1 Juan 2:6",
+     "x": "¿Cómo caminaría Jesús por los lugares a los que vas hoy?"
+    },
+    {
+     "k": "nota",
+     "id": "f2",
+     "q": "Pensá en los lugares y las personas de tu día. Pedile a Jesús que te muestre su forma de caminar por ahí."
+    },
+    {
+     "k": "vf",
+     "q": "Con Enoc, Dios quiso dar esperanza: por el Redentor vendría la vida.",
+     "a": true,
+     "x": "Como por Adán vino la muerte, por el Redentor prometido vendrían la vida y la inmortalidad.",
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "d": "Clase",
+   "titulo": "Desafío en clase",
+   "sub": "Para conversar y jugar juntos",
+   "pasos": [
+    {
+     "k": "charla",
+     "o": [
+      "¿Cómo se transmiten las cualidades de carácter de una generación a otra? ¿Es solo asunto de genes?",
+      "¿Por qué creés que Dios se llevó a Enoc, y no a otros que también le fueron fieles?",
+      "¿Cómo se vería hoy alguien de tu edad que camina con Dios?"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Quién fue el hijo de Enoc?",
+     "o": [
+      "Matusalén",
+      "Noé",
+      "Set",
+      "Abel"
+     ],
+     "x": "Con su nacimiento, algo cambió en la vida de Enoc.",
+     "ref": "Génesis 5:21"
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántos años caminó Enoc con Dios después de que nació Matusalén?",
+     "o": [
+      "Trescientos",
+      "Cuarenta",
+      "Setenta",
+      "Novecientos treinta"
+     ],
+     "x": "Toda su vida fueron 365 años.",
+     "ref": "Génesis 5:22"
+    },
+    {
+     "k": "vf",
+     "q": "De Enoc se dice, como de los demás: «y murió».",
+     "a": false,
+     "x": "Desapareció, porque Dios se lo llevó.",
+     "ref": "Génesis 5:24"
+    },
+    {
+     "k": "vf",
+     "q": "Adán vivió 930 años.",
+     "a": true,
+     "x": "Muchas generaciones pudieron escuchar de él la historia del Edén.",
+     "ref": "Génesis 5:5"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué acercó más a Enoc a Dios?",
+     "o": [
+      "El nacimiento de su primer hijo",
+      "Un viaje muy largo",
+      "Una gran batalla",
+      "Un sueño"
+     ],
+     "x": "Al sentir amor por su hijo, entendió mejor el amor del Padre.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿Qué lección aprendió Enoc de su hijo?",
+     "o": [
+      "El amor y la confianza entre Dios y sus hijos",
+      "Cómo cuidar un rebaño",
+      "Cómo construir una casa",
+      "Cuántos años iba a vivir"
+     ],
+     "x": "Un hijo confía en que su padre lo protege.",
+     "ref": ""
+    }
+   ]
+  }
+ ]
+}

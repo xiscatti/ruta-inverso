@@ -14,6 +14,9 @@ T={
 'l02e3':"La pregunta. Dios llamó al hombre: ¿Dónde estás tú? Adán respondió que tuvo miedo y se escondió. Después le echó la culpa a la mujer, y la mujer a la serpiente.",
 'l02e4':"La salida. Dios les hizo túnicas de pieles y los vistió. Después los sacó del huerto, y puso querubines y una espada encendida para guardar el camino al árbol de la vida.",
 'l02luz':"Jesús les pidió a los ángeles que aceptaran el plan de su Padre y que se alegraran, porque con su muerte el ser humano podría reconciliarse con Dios. Entonces un gozo indescriptible llenó el cielo. La gloria de un mundo redimido era más grande que la angustia y el sacrificio del Príncipe de la vida."}
+import json,re
+T.update({k:re.sub(r'(\d+):(\d+)',r'\1, versículo \2',t).replace('«','').replace('»','').replace('?.','?').replace('!.','!') for k,t in json.load(open('/home/claude/ruta-juveniles/voz.json',encoding='utf8')).items()})
+T={k:t for k,t in T.items() if not os.path.exists(f'/home/claude/ruta-juveniles/sitio/2027t1/audio/{k}.mp3')} # para regrabar: borrar el mp3
 v=say.mk()
 for k,t in T.items():
     say.save(v,t,'/tmp/a.wav');subprocess.run(['ffmpeg','-y','-loglevel','error','-i','/tmp/a.wav','-af','atempo=0.88,loudnorm=I=-17:TP=-1.5','-ar','22050','-ac','1','-b:a','48k',f'/home/claude/ruta-juveniles/sitio/2027t1/audio/{k}.mp3'],check=True);print(k)

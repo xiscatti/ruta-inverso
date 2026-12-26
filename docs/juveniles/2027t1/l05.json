@@ -1,0 +1,564 @@
+{
+ "n": 5,
+ "titulo": "Al estilo de Noé",
+ "pasaje": "Génesis 6 a 9",
+ "gancho": "Noé también camina con Dios, en días muy parecidos a los nuestros.",
+ "lista": true,
+ "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-05.html",
+ "dias": [
+  {
+   "d": "Sáb",
+   "titulo": "¿Qué opinás?",
+   "sub": "Los días de Noé y los nuestros",
+   "pasos": [
+    {
+     "k": "opina",
+     "q": "Creo que Jesús va a venir mientras yo viva."
+    },
+    {
+     "k": "nota",
+     "id": "a1",
+     "q": "¿Por qué respondiste así? ¿Qué explicaciones escuchaste de personas que piensan distinto?"
+    },
+    {
+     "k": "comp",
+     "t": "como en los días antes del ___ estaban comiendo y ___",
+     "ans": [
+      "diluvio",
+      "bebiendo"
+     ],
+     "extra": [
+      "domingo",
+      "orando"
+     ],
+     "ref": "Mateo 24:38",
+     "x": "Así será también la venida del Hijo del hombre."
+    },
+    {
+     "k": "nota",
+     "id": "a2",
+     "q": "Escribí entre tres y cinco parecidos entre los días de Noé y los nuestros."
+    },
+    {
+     "k": "t",
+     "q": "El relato de un gran diluvio, ¿aparece solo en la Biblia?",
+     "o": [
+      "No, también en otros pueblos antiguos, como los babilonios",
+      "Sí, en ningún otro lugar",
+      "Solo en libros modernos",
+      "Solo en canciones"
+     ],
+     "x": "Otras culturas antiguas también guardaron el recuerdo de un diluvio.",
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "d": "Dom",
+   "titulo": "Entrá en la historia",
+   "sub": "El diluvio en cinco escenas",
+   "pasos": [
+    {
+     "k": "historia",
+     "f": "Está en Génesis 6 a 8.",
+     "esc": [
+      {
+       "t": "Un mundo violento",
+       "arte": "ciudadgris",
+       "au": "l05e0",
+       "p": [
+        "La maldad era mucha en la tierra, y estaba llena de violencia. A Dios le dolió en su corazón.",
+        "Pero Noé halló gracia ante los ojos de Dios."
+       ]
+      },
+      {
+       "t": "Construí un arca",
+       "arte": "construye",
+       "au": "l05e1",
+       "p": [
+        "Dios le dijo a Noé que hiciera un arca de madera, con aposentos, cubierta de brea por dentro y por fuera.",
+        "Noé hizo todo lo que Dios le mandó."
+       ]
+      },
+      {
+       "t": "De dos en dos",
+       "arte": "animales",
+       "au": "l05e2",
+       "p": [
+        "Los animales entraron de dos en dos, macho y hembra.",
+        "También entraron Noé, su mujer, sus tres hijos y las mujeres de sus hijos."
+       ]
+      },
+      {
+       "t": "La lluvia",
+       "arte": "lluvia",
+       "au": "l05e3",
+       "p": [
+        "Se rompieron las fuentes del gran abismo y se abrieron las cataratas de los cielos.",
+        "Llovió sobre la tierra cuarenta días y cuarenta noches."
+       ]
+      },
+      {
+       "t": "Tierra seca",
+       "arte": "arcoiris",
+       "au": "l05e4",
+       "p": [
+        "Las aguas se secaron. Noé quitó la cubierta del arca y vio que la tierra estaba seca.",
+        "Dios le dijo: «Salí del arca». Y todos salieron para volver a llenar la tierra."
+       ]
+      }
+     ]
+    },
+    {
+     "k": "orden",
+     "modo": "linea",
+     "ayuda": "Ordená las cinco escenas.",
+     "partes": [
+      "La tierra se llena de violencia",
+      "Noé construye el arca",
+      "Entran los animales y la familia",
+      "Llueve cuarenta días y cuarenta noches",
+      "La tierra se seca y todos salen"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Qué encontró Noé ante los ojos de Dios?",
+     "o": [
+      "Gracia",
+      "Oro",
+      "Miedo",
+      "Un barco"
+     ],
+     "x": "«Empero Noé halló gracia en los ojos de Jehová».",
+     "ref": "Génesis 6:8"
+    },
+    {
+     "k": "t",
+     "q": "¿Cuánto tiempo llovió sobre la tierra?",
+     "o": [
+      "Cuarenta días y cuarenta noches",
+      "Siete días",
+      "Un año entero",
+      "Tres noches"
+     ],
+     "x": "",
+     "ref": "Génesis 7:12"
+    },
+    {
+     "k": "vf",
+     "q": "Noé hizo solo una parte de lo que Dios le mandó.",
+     "a": false,
+     "x": "Hizo conforme a todo lo que Dios le mandó.",
+     "ref": "Génesis 6:22"
+    },
+    {
+     "k": "nota",
+     "id": "b1",
+     "q": "¿Por qué creés que esta historia está en la Biblia? ¿Qué parte le habla directamente a tu vida?"
+    }
+   ]
+  },
+  {
+   "d": "Lun",
+   "titulo": "Dios vuelve a empezar",
+   "sub": "El texto clave: Génesis 6:5-8",
+   "pasos": [
+    {
+     "k": "orden",
+     "modo": "versiculo",
+     "ayuda": "Génesis 6:8",
+     "partes": [
+      "Empero Noé",
+      "halló gracia",
+      "en los ojos",
+      "de Jehová"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Qué sintió Dios al ver la maldad de la tierra?",
+     "o": [
+      "Le dolió en su corazón",
+      "No le importó",
+      "Le dio risa",
+      "Se sorprendió"
+     ],
+     "x": "Prefirió volver a empezar antes que darse por vencido con nosotros.",
+     "ref": "Génesis 6:6"
+    },
+    {
+     "k": "nota",
+     "id": "c1",
+     "q": "Escribile una oración de agradecimiento a Dios por no haberse dado por vencido con vos."
+    }
+   ]
+  },
+  {
+   "d": "Mar",
+   "titulo": "Más que luz",
+   "sub": "Noé frente a las burlas",
+   "pasos": [
+    {
+     "k": "lee",
+     "t": "Como una roca",
+     "au": "l05luz",
+     "p": [
+      "Noé se mantuvo como una roca en medio de la tempestad. Rodeado de desprecio y de burlas, se distinguió por su santa integridad y por su fidelidad.",
+      "Su relación con Dios le daba fuerza. Durante ciento veinte años anunció lo que, para la sabiduría humana, era imposible."
+     ],
+     "f": "Elena de White, Patriarcas y profetas, pp. 83-84"
+    },
+    {
+     "k": "t",
+     "q": "¿Cuánto tiempo predicó Noé?",
+     "o": [
+      "Ciento veinte años",
+      "Cuarenta días",
+      "Siete semanas",
+      "Un verano"
+     ],
+     "x": "Y nunca dejó de anunciar el mensaje.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿De dónde sacaba Noé su fuerza?",
+     "o": [
+      "De su relación con Dios",
+      "De sus hijos",
+      "De su tamaño",
+      "De sus riquezas"
+     ],
+     "x": "Era fuerza del poder infinito.",
+     "ref": ""
+    },
+    {
+     "k": "sopa",
+     "palabras": [
+      "NOE",
+      "ARCA",
+      "DILUVIO",
+      "LLUVIA",
+      "GRACIA",
+      "FIDELIDAD"
+     ],
+     "ayuda": ""
+    },
+    {
+     "k": "nota",
+     "id": "d1",
+     "q": "¿Quién te hace acordar a Noé? ¿A qué desafío que parece imposible te podría estar llamando Dios?"
+    }
+   ]
+  },
+  {
+   "d": "Mié",
+   "titulo": "Puntos de impacto",
+   "sub": "Versículos para vos y para compartir",
+   "pasos": [
+    {
+     "k": "pares",
+     "ayuda": "Uní cada texto con su idea.",
+     "pares": [
+      [
+       "Hebreos 11:7",
+       "Noé creyó lo que aún no se veía"
+      ],
+      [
+       "Isaías 54:10",
+       "La misericordia de Dios no se aparta"
+      ],
+      [
+       "Mateo 24:38-39",
+       "Así será la venida de Jesús"
+      ],
+      [
+       "Hebreos 11:1",
+       "Qué es la fe"
+      ]
+     ]
+    },
+    {
+     "k": "comp",
+     "t": "los montes se moverán, y los collados temblarán; mas no se apartará de ti mi ___, ni el pacto de mi ___ vacilará",
+     "ans": [
+      "misericordia",
+      "paz"
+     ],
+     "extra": [
+      "enojo",
+      "lluvia"
+     ],
+     "ref": "Isaías 54:10",
+     "x": "Es una promesa de Dios."
+    },
+    {
+     "k": "compartir",
+     "q": "¿Qué versículo le vendría bien hoy a alguien que conocés?",
+     "o": [
+      [
+       "no se apartará de ti mi misericordia",
+       "Isaías 54:10"
+      ],
+      [
+       "Por la fe Noé, habiendo recibido respuesta de cosas que aun no se veían, con temor aparejó el arca",
+       "Hebreos 11:7"
+      ],
+      [
+       "No te sobrevendrá mal, ni plaga tocará tu morada",
+       "Salmo 91:10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "d": "Jue",
+   "titulo": "Detectives del texto",
+   "sub": "Subrayar, encerrar en círculos y anotar",
+   "pasos": [
+    {
+     "k": "marcar",
+     "A": {
+      "min": [
+       2,
+       2
+      ],
+      "pasos": [
+       "Subrayá los hechos que te parezcan más importantes.",
+       "Encerrá en un círculo a los protagonistas."
+      ],
+      "hojas": [
+       {
+        "t": "Génesis 6:5-14",
+        "v": [
+         [
+          5,
+          "Y vio Jehová que la malicia de los hombres era mucha en la tierra, y que todo designio de los pensamientos del corazón de ellos era de continuo solamente el mal."
+         ],
+         [
+          6,
+          "Y arrepintióse Jehová de haber hecho hombre en la tierra, y pesóle en su corazón."
+         ],
+         [
+          7,
+          "Y dijo Jehová: Raeré los hombres que he criado de sobre la faz de la tierra, desde el hombre hasta la bestia, y hasta el reptil y las aves del cielo: porque me arrepiento de haberlos hecho."
+         ],
+         [
+          8,
+          "Empero Noé halló gracia en los ojos de Jehová."
+         ],
+         [
+          9,
+          "Estas son las generaciones de Noé: Noé, varón justo, perfecto fue en sus generaciones; con Dios caminó Noé."
+         ],
+         [
+          10,
+          "Y engendró Noé tres hijos: a Sem, a Châm, y a Japhet."
+         ],
+         [
+          11,
+          "Y corrompióse la tierra delante de Dios, y estaba la tierra llena de violencia."
+         ],
+         [
+          12,
+          "Y miró Dios la tierra, y he aquí que estaba corrompida; porque toda carne había corrompido su camino sobre la tierra."
+         ],
+         [
+          13,
+          "Y dijo Dios a Noé: El fin de toda carne ha venido delante de mí; porque la tierra está llena de violencia a causa de ellos; y he aquí que yo los destruiré con la tierra."
+         ],
+         [
+          14,
+          "Hazte un arca de madera de Gopher: harás aposentos en el arca, y la embetunarás con brea por dentro y por fuera."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 7:7-13",
+        "v": [
+         [
+          7,
+          "Y vino Noé, y sus hijos, y su mujer, y las mujeres de sus hijos con él al arca, por las aguas del diluvio."
+         ],
+         [
+          8,
+          "De los animales limpios, y de los animales que no eran limpios, y de las aves, y de todo lo que anda arrastrando sobre la tierra,"
+         ],
+         [
+          9,
+          "De dos en dos entraron a Noé en el arca: macho y hembra, como mandó Dios a Noé."
+         ],
+         [
+          10,
+          "Y sucedió que al séptimo día las aguas del diluvio fueron sobre la tierra."
+         ],
+         [
+          11,
+          "El año seiscientos de la vida de Noé, en el mes segundo, a diecisiete días del mes, aquel día fueron rotas todas las fuentes del grande abismo, y las cataratas de los cielos fueron abiertas;"
+         ],
+         [
+          12,
+          "Y hubo lluvia sobre la tierra cuarenta días y cuarenta noches."
+         ],
+         [
+          13,
+          "En este mismo día entró Noé, y Sem y Châm y Japhet, hijos de Noé, la mujer de Noé, y las tres mujeres de sus hijos con él en el arca;"
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 8:13-18",
+        "v": [
+         [
+          13,
+          "Y sucedió que en el año seiscientos y uno de Noé, en el mes primero, al primero del mes, las aguas se enjugaron de sobre la tierra; y quitó Noé la cubierta del arca, y miró, y he aquí que la faz de la tierra estaba enjuta."
+         ],
+         [
+          14,
+          "Y en el mes segundo, a los veintisiete días del mes, se secó la tierra."
+         ],
+         [
+          15,
+          "Y habló Dios a Noé diciendo:"
+         ],
+         [
+          16,
+          "Sal del arca tú, y tu mujer, y tus hijos, y las mujeres de tus hijos contigo."
+         ],
+         [
+          17,
+          "Todos los animales que están contigo de toda carne, de aves y de bestias y de todo reptil que anda arrastrando sobre la tierra, sacarás contigo; y vayan por la tierra, y fructifiquen, y multiplíquense sobre la tierra."
+         ],
+         [
+          18,
+          "Entonces salió Noé, y sus hijos, y su mujer, y las mujeres de sus hijos con él."
+         ]
+        ]
+       }
+      ],
+      "notas": [
+       "¿Qué encontrás en esta historia: una promesa, una lección, un ejemplo, una advertencia o una decisión que tomar?",
+       "Muchos pensaban que tenían tiempo de sobra. ¿Qué cosas de tu relación con Dios estás dejando para después?",
+       "Leé los capítulos 7, 8 y 9 de Patriarcas y profetas (Los Escogidos). ¿Qué cosas no habías notado?"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "d": "Vie",
+   "titulo": "Fe sin ver",
+   "sub": "Tus héroes de la fe",
+   "pasos": [
+    {
+     "k": "comp",
+     "t": "la fe la sustancia de las cosas que se ___, la demostración de las cosas que no se ___",
+     "ans": [
+      "esperan",
+      "ven"
+     ],
+     "extra": [
+      "pierden",
+      "dicen"
+     ],
+     "ref": "Hebreos 11:1",
+     "x": "Noé preparó el arca antes de ver una sola gota."
+    },
+    {
+     "k": "nota",
+     "id": "f1",
+     "q": "Hacé una lista de tus diez héroes de la fe de la Biblia. ¿Por qué son importantes para vos?"
+    },
+    {
+     "k": "nota",
+     "id": "f2",
+     "q": "¿Qué desafío tenés por delante? ¿Cómo te anima el ejemplo de esas personas?"
+    }
+   ]
+  },
+  {
+   "d": "Clase",
+   "titulo": "Desafío en clase",
+   "sub": "Para conversar y jugar juntos",
+   "pasos": [
+    {
+     "k": "charla",
+     "o": [
+      "¿En qué se parecen los días de Noé y los nuestros?",
+      "¿Por qué creés que la gente no le hizo caso a Noé?",
+      "¿De qué manera puede esta historia cambiar la forma en que vivís esta semana?"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Qué encontró Noé ante los ojos de Dios?",
+     "o": [
+      "Gracia",
+      "Oro",
+      "Miedo",
+      "Un barco"
+     ],
+     "x": "«Empero Noé halló gracia en los ojos de Jehová».",
+     "ref": "Génesis 6:8"
+    },
+    {
+     "k": "t",
+     "q": "¿Cuánto tiempo llovió sobre la tierra?",
+     "o": [
+      "Cuarenta días y cuarenta noches",
+      "Siete días",
+      "Un año entero",
+      "Tres noches"
+     ],
+     "x": "",
+     "ref": "Génesis 7:12"
+    },
+    {
+     "k": "vf",
+     "q": "Noé hizo solo una parte de lo que Dios le mandó.",
+     "a": false,
+     "x": "Hizo conforme a todo lo que Dios le mandó.",
+     "ref": "Génesis 6:22"
+    },
+    {
+     "k": "t",
+     "q": "¿De qué estaba llena la tierra en los días de Noé?",
+     "o": [
+      "De violencia",
+      "De templos",
+      "De desiertos",
+      "De música"
+     ],
+     "x": "",
+     "ref": "Génesis 6:11"
+    },
+    {
+     "k": "t",
+     "q": "¿Cuánto tiempo predicó Noé?",
+     "o": [
+      "Ciento veinte años",
+      "Cuarenta días",
+      "Siete semanas",
+      "Un verano"
+     ],
+     "x": "Y nunca dejó de anunciar el mensaje.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿De dónde sacaba Noé su fuerza?",
+     "o": [
+      "De su relación con Dios",
+      "De sus hijos",
+      "De su tamaño",
+      "De sus riquezas"
+     ],
+     "x": "Era fuerza del poder infinito.",
+     "ref": ""
+    }
+   ]
+  }
+ ]
+}

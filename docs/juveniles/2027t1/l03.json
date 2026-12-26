@@ -1,0 +1,528 @@
+{
+ "n": 3,
+ "titulo": "Fuera de control",
+ "pasaje": "Génesis 4:1-15",
+ "gancho": "Caín y Abel: el primer contraste entre obedecer y desobedecer.",
+ "lista": true,
+ "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-03.html",
+ "dias": [
+  {
+   "d": "Sáb",
+   "titulo": "¿Qué opinás?",
+   "sub": "Reconocer una culpa",
+   "pasos": [
+    {
+     "k": "rank",
+     "q": "¿En cuál de estas situaciones te costaría más reconocer la culpa y cambiar?",
+     "o": [
+      "Copiar en un examen",
+      "Reconocer ante alguien que lo criticaste a sus espaldas",
+      "Mentirle a un amigo",
+      "Reconocer que no sos bueno con alguien porque le tenés envidia"
+     ],
+     "x": "Guardá tus razones para contarlas en la clase."
+    },
+    {
+     "k": "nota",
+     "id": "a1",
+     "q": "¿Por qué cuesta tanto confesar justo esa falta? ¿Qué beneficios tiene una confesión honesta ante Dios y los demás?"
+    },
+    {
+     "k": "t",
+     "q": "Dios le dijo a Caín que podía «enseñorearse» del pecado. ¿Qué significa esa palabra?",
+     "o": [
+      "Gobernar con autoridad",
+      "Esconderse a tiempo",
+      "Olvidar lo que pasó",
+      "Trabajar la tierra"
+     ],
+     "x": "Caín tenía la opción y el poder de sacar el orgullo de su corazón.",
+     "ref": "Génesis 4:7"
+    },
+    {
+     "k": "comp",
+     "t": "Por la fe ___ ofreció a Dios mayor sacrificio que ___",
+     "ans": [
+      "Abel",
+      "Caín"
+     ],
+     "extra": [
+      "Adán",
+      "Set"
+     ],
+     "ref": "Hebreos 11:4",
+     "x": "Su cordero mostraba su fe en el Redentor prometido."
+    }
+   ]
+  },
+  {
+   "d": "Dom",
+   "titulo": "Entrá en la historia",
+   "sub": "Caín y Abel en cinco escenas",
+   "pasos": [
+    {
+     "k": "historia",
+     "f": "Está en Génesis 4:1-15.",
+     "esc": [
+      {
+       "t": "Dos hermanos",
+       "arte": "rebano",
+       "au": "l03e0",
+       "p": [
+        "Caín y Abel eran hijos de Adán y Eva.",
+        "Abel cuidaba ovejas. Caín trabajaba la tierra."
+       ]
+      },
+      {
+       "t": "Dos ofrendas",
+       "arte": "ofrendas",
+       "au": "l03e1",
+       "p": [
+        "Caín le trajo a Dios frutos de la tierra. Abel trajo los primeros corderos de su rebaño, lo mejor que tenía.",
+        "Dios miró con agrado a Abel y a su ofrenda, pero no a Caín y a la suya."
+       ]
+      },
+      {
+       "t": "La advertencia",
+       "arte": "aviso",
+       "au": "l03e2",
+       "p": [
+        "Caín se enojó muchísimo. Dios le preguntó: «¿Por qué te enojaste? Si hacés lo bueno, ¿no vas a ser aceptado?».",
+        "«El pecado está a la puerta, pero vos podés dominarlo»."
+       ]
+      },
+      {
+       "t": "En el campo",
+       "arte": "campo",
+       "au": "l03e3",
+       "p": [
+        "Estaban los dos en el campo.",
+        "Caín se levantó contra su hermano Abel y lo mató."
+       ]
+      },
+      {
+       "t": "¿Dónde está tu hermano?",
+       "arte": "errante",
+       "au": "l03e4",
+       "p": [
+        "Dios le preguntó: «¿Dónde está Abel?». Caín respondió: «No sé. ¿Soy yo el guarda de mi hermano?».",
+        "Tuvo que irse, errante. Pero Dios puso una señal en él para que nadie lo matara."
+       ]
+      }
+     ]
+    },
+    {
+     "k": "orden",
+     "modo": "linea",
+     "ayuda": "Ordená las cinco escenas.",
+     "partes": [
+      "Abel cuida ovejas y Caín trabaja la tierra",
+      "Cada uno trae su ofrenda",
+      "Dios le advierte a Caín",
+      "Caín mata a Abel",
+      "Caín se va errante, con una señal"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Qué trajo Abel como ofrenda?",
+     "o": [
+      "Los primeros corderos de su rebaño",
+      "Frutos de la tierra",
+      "Pan sin levadura",
+      "Piedras preciosas"
+     ],
+     "x": "Por la fe, Abel ofreció mayor sacrificio.",
+     "ref": "Génesis 4:4"
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo reaccionó Caín cuando Dios no aceptó su ofrenda?",
+     "o": [
+      "Se enojó en gran manera",
+      "Pidió perdón",
+      "Trajo otra ofrenda",
+      "Se fue a dormir"
+     ],
+     "x": "Y Dios fue a hablar con él.",
+     "ref": "Génesis 4:5"
+    },
+    {
+     "k": "vf",
+     "q": "Dios le advirtió a Caín antes de que matara a su hermano.",
+     "a": true,
+     "x": "Le dijo que el pecado estaba a la puerta y que podía dominarlo.",
+     "ref": "Génesis 4:7"
+    },
+    {
+     "k": "nota",
+     "id": "b1",
+     "q": "La rebelión de Caín fue creciendo paso a paso. ¿Cómo se ve hoy esa misma pendiente entre tus compañeros?"
+    }
+   ]
+  },
+  {
+   "d": "Lun",
+   "titulo": "Dios insiste",
+   "sub": "El texto clave: Génesis 4:6-7",
+   "pasos": [
+    {
+     "k": "orden",
+     "modo": "versiculo",
+     "ayuda": "Génesis 4:7",
+     "partes": [
+      "Si bien hicieres,",
+      "¿no serás ensalzado?",
+      "y si no hicieres bien,",
+      "el pecado está a la puerta"
+     ]
+    },
+    {
+     "k": "elige",
+     "q": "¿Qué muestra la forma en que Dios le habla a Caín?",
+     "o": [
+      "Paciencia",
+      "Interés",
+      "Esperanza",
+      "Firmeza"
+     ],
+     "x": "Dios se esforzó para que Caín dejara la ira y se arrepintiera.",
+     "multi": 1
+    },
+    {
+     "k": "nota",
+     "id": "c1",
+     "q": "¿En qué parte de tu vida podrías perder el control? Conversalo con Dios. Si le confesamos nuestros pecados, él es fiel para cubrirnos con su gracia."
+    }
+   ]
+  },
+  {
+   "d": "Mar",
+   "titulo": "Más que luz",
+   "sub": "La paciencia de Dios con Caín",
+   "pasos": [
+    {
+     "k": "lee",
+     "t": "Una oportunidad",
+     "au": "l03luz",
+     "p": [
+      "Caín merecía la sentencia de muerte por sus crímenes. Pero el Creador, misericordioso, le perdonó la vida y le dio oportunidad para arrepentirse.",
+      "Caín vivió solo para endurecer su corazón y para alentar la rebelión contra la autoridad divina."
+     ],
+     "f": "Elena de White, Patriarcas y profetas, p. 64"
+    },
+    {
+     "k": "t",
+     "q": "¿Para qué le perdonó Dios la vida a Caín?",
+     "o": [
+      "Para darle oportunidad de arrepentirse",
+      "Para que siguiera cultivando",
+      "Para castigarlo más tarde",
+      "Porque no sabía qué había hecho"
+     ],
+     "x": "Aun así, Caín endureció su corazón.",
+     "ref": ""
+    },
+    {
+     "k": "vf",
+     "q": "Caín aprovechó la oportunidad y cambió de vida.",
+     "a": false,
+     "x": "Vivió solo para endurecer su corazón.",
+     "ref": ""
+    },
+    {
+     "k": "sopa",
+     "palabras": [
+      "CAIN",
+      "ABEL",
+      "OFRENDA",
+      "CORDERO",
+      "ORGULLO",
+      "GRACIA"
+     ],
+     "ayuda": ""
+    },
+    {
+     "k": "nota",
+     "id": "d1",
+     "q": "Pensá en alguien que reconoce enseguida sus faltas. ¿Cómo lo ven los demás? ¿Qué aprendiste de esa persona?"
+    }
+   ]
+  },
+  {
+   "d": "Mié",
+   "titulo": "Puntos de impacto",
+   "sub": "Versículos para vos y para compartir",
+   "pasos": [
+    {
+     "k": "pares",
+     "ayuda": "Uní cada texto con su idea.",
+     "pares": [
+      [
+       "Job 5:2",
+       "La ira y la envidia destruyen"
+      ],
+      [
+       "Lucas 22:31-32",
+       "Jesús ruega por vos"
+      ],
+      [
+       "Hechos 4:12",
+       "Solo en Jesús hay salvación"
+      ],
+      [
+       "Hebreos 11:4",
+       "La fe de Abel sigue hablando"
+      ]
+     ]
+    },
+    {
+     "k": "comp",
+     "t": "al necio la ira lo ___, y al codicioso consume la ___",
+     "ans": [
+      "mata",
+      "envidia"
+     ],
+     "extra": [
+      "ayuda",
+      "fe"
+     ],
+     "ref": "Job 5:2",
+     "x": "Eso fue lo que le pasó a Caín."
+    },
+    {
+     "k": "nota",
+     "id": "e1",
+     "q": "¿Qué versículo de hoy se refiere directamente a tu vida? ¿Qué te quiere decir Dios?"
+    },
+    {
+     "k": "compartir",
+     "q": "¿Conocés a alguien que vaya cuesta abajo? Elegí un versículo para mandarle, y contale que estás orando por él o por ella.",
+     "o": [
+      [
+       "yo he rogado por ti que tu fe no falte",
+       "Lucas 22:32"
+      ],
+      [
+       "no hay otro nombre debajo del cielo, dado a los hombres, en que podamos ser salvos",
+       "Hechos 4:12"
+      ],
+      [
+       "los rectos buscan su contentamiento",
+       "Proverbios 29:10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "d": "Jue",
+   "titulo": "Detectives del texto",
+   "sub": "Subrayar, encerrar en círculos y anotar",
+   "pasos": [
+    {
+     "k": "marcar",
+     "A": {
+      "min": [
+       1,
+       2
+      ],
+      "pasos": [
+       "Subrayá las partes clave de la historia.",
+       "Encerrá en un círculo las palabras que muestran emociones."
+      ],
+      "hojas": [
+       {
+        "t": "Génesis 4:1-7",
+        "v": [
+         [
+          1,
+          "Y CONOCIÓ Adam a su mujer Eva, la cual concibió y parió a Caín, y dijo: Adquirido he varón por Jehová."
+         ],
+         [
+          2,
+          "Y después parió a su hermano Abel. Y fue Abel pastor de ovejas, y Caín fue labrador de la tierra."
+         ],
+         [
+          3,
+          "Y aconteció andando el tiempo, que Caín trajo del fruto de la tierra una ofrenda a Jehová."
+         ],
+         [
+          4,
+          "Y Abel trajo también de los primogénitos de sus ovejas, y de su grosura. Y miró Jehová con agrado a Abel y a su ofrenda;"
+         ],
+         [
+          5,
+          "Mas no miró propicio a Caín y a la ofrenda suya. Y ensañóse Caín en gran manera, y decayó su semblante."
+         ],
+         [
+          6,
+          "Entonces Jehová dijo a Caín: ¿Por qué te has ensañado, y por qué se ha inmutado tu rostro?"
+         ],
+         [
+          7,
+          "Si bien hicieres, ¿no serás ensalzado? y si no hicieres bien, el pecado está a la puerta: con todo esto, a ti será su deseo, y tú te enseñorearás de él."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 4:8-15",
+        "v": [
+         [
+          8,
+          "Y habló Caín a su hermano Abel: y aconteció que estando ellos en el campo, Caín se levantó contra su hermano Abel, y le mató."
+         ],
+         [
+          9,
+          "Y Jehová dijo a Caín: ¿Dónde está Abel tu hermano? Y él respondió: No sé; ¿soy yo guarda de mi hermano?"
+         ],
+         [
+          10,
+          "Y él le dijo: ¿Qué has hecho? La voz de la sangre de tu hermano clama a mí desde la tierra."
+         ],
+         [
+          11,
+          "Ahora pues, maldito seas tú de la tierra que abrió su boca para recibir la sangre de tu hermano de tu mano:"
+         ],
+         [
+          12,
+          "Cuando labrares la tierra, no te volverá a dar su fuerza: errante y extranjero serás en la tierra."
+         ],
+         [
+          13,
+          "Y dijo Caín a Jehová: Grande es mi iniquidad para ser perdonada."
+         ],
+         [
+          14,
+          "He aquí me echas hoy de la faz de la tierra, y de tu presencia me esconderé; y seré errante y extranjero en la tierra; y sucederá que cualquiera que me hallare, me matará."
+         ],
+         [
+          15,
+          "Y respondióle Jehová: Cierto que cualquiera que matare a Caín, siete veces será castigado. Entonces Jehová puso señal en Caín, para que no lo hiriese cualquiera que le hallara."
+         ]
+        ]
+       }
+      ],
+      "notas": [
+       "¿Cuál es la lección principal de esta historia? ¿Por qué creés que está en la Biblia?",
+       "Contá la historia en cinco palabras o menos.",
+       "Leé el capítulo 5 de Patriarcas y profetas (Los Escogidos). ¿Qué pasos llevaron a la caída de Caín?"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "d": "Vie",
+   "titulo": "La voz de la razón",
+   "sub": "Quién te advierte y a quién podés ayudar",
+   "pasos": [
+    {
+     "k": "nota",
+     "id": "f1",
+     "q": "¿Quién fue la voz de la razón en tu vida y te advirtió que no fueras demasiado lejos? Escribile unas palabras de agradecimiento."
+    },
+    {
+     "k": "elige",
+     "q": "¿Para quién podés ser esta semana una voz de precaución llena de gracia?",
+     "o": [
+      "Un amigo",
+      "Un hermano",
+      "Un compañero",
+      "Alguien de la iglesia"
+     ],
+     "x": "Pedile a Dios las palabras justas."
+    },
+    {
+     "k": "t",
+     "q": "¿Qué revelaba el cordero que ofreció Abel?",
+     "o": [
+      "Su fe en el Redentor prometido",
+      "Que tenía muchas ovejas",
+      "Que era mejor pastor",
+      "Que quería ganarle a Caín"
+     ],
+     "x": "El verdadero Cordero de Dios es Jesús.",
+     "ref": ""
+    },
+    {
+     "k": "nota",
+     "id": "f2",
+     "q": "¿De qué manera la caída de Caín es una advertencia para vos?"
+    }
+   ]
+  },
+  {
+   "d": "Clase",
+   "titulo": "Desafío en clase",
+   "sub": "Para conversar y jugar juntos",
+   "pasos": [
+    {
+     "k": "charla",
+     "o": [
+      "¿Por qué es tan difícil reconocer un pecado concreto? ¿Es por vergüenza, o porque esperamos que pase con el tiempo?",
+      "¿Qué muestra de Dios la forma en que siguió hablando con Caín?",
+      "¿Cómo se manifiesta hoy, entre los jóvenes, esa pendiente resbalosa de la rebelión?"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Qué trajo Abel como ofrenda?",
+     "o": [
+      "Los primeros corderos de su rebaño",
+      "Frutos de la tierra",
+      "Pan sin levadura",
+      "Piedras preciosas"
+     ],
+     "x": "Por la fe, Abel ofreció mayor sacrificio.",
+     "ref": "Génesis 4:4"
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo reaccionó Caín cuando Dios no aceptó su ofrenda?",
+     "o": [
+      "Se enojó en gran manera",
+      "Pidió perdón",
+      "Trajo otra ofrenda",
+      "Se fue a dormir"
+     ],
+     "x": "Y Dios fue a hablar con él.",
+     "ref": "Génesis 4:5"
+    },
+    {
+     "k": "vf",
+     "q": "Dios le advirtió a Caín antes de que matara a su hermano.",
+     "a": true,
+     "x": "Le dijo que el pecado estaba a la puerta y que podía dominarlo.",
+     "ref": "Génesis 4:7"
+    },
+    {
+     "k": "vf",
+     "q": "Cuando Dios le preguntó por Abel, Caín confesó lo que había hecho.",
+     "a": false,
+     "x": "Respondió: «¿Soy yo guarda de mi hermano?».",
+     "ref": "Génesis 4:9"
+    },
+    {
+     "k": "t",
+     "q": "¿Para qué le perdonó Dios la vida a Caín?",
+     "o": [
+      "Para darle oportunidad de arrepentirse",
+      "Para que siguiera cultivando",
+      "Para castigarlo más tarde",
+      "Porque no sabía qué había hecho"
+     ],
+     "x": "Aun así, Caín endureció su corazón.",
+     "ref": ""
+    },
+    {
+     "k": "vf",
+     "q": "Caín aprovechó la oportunidad y cambió de vida.",
+     "a": false,
+     "x": "Vivió solo para endurecer su corazón.",
+     "ref": ""
+    }
+   ]
+  }
+ ]
+}

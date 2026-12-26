@@ -1,0 +1,489 @@
+{
+ "n": 9,
+ "titulo": "No es para la risa",
+ "pasaje": "Génesis 19",
+ "gancho": "Lot eligió vivir cerca del mal, y su familia corrió peligro.",
+ "lista": true,
+ "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-09.html",
+ "dias": [
+  {
+   "d": "Sáb",
+   "titulo": "¿Qué opinás?",
+   "sub": "A quién avisarle primero",
+   "pasos": [
+    {
+     "k": "rank",
+     "q": "Si hubiera una catástrofe en tu ciudad, ¿a quién querrías que le avisaran primero? Ordenalos.",
+     "o": [
+      "A mi papá y a mi mamá",
+      "A mis amigos",
+      "A mí",
+      "A toda la ciudad"
+     ],
+     "x": "Guardá tus razones para contarlas en la clase."
+    },
+    {
+     "k": "nota",
+     "id": "a1",
+     "q": "¿Qué señales de advertencia ves todos los días? ¿Por qué a veces no les hacemos caso?"
+    },
+    {
+     "k": "nota",
+     "id": "a2",
+     "q": "¿Cómo te puede usar Dios para ayudar a otros a prepararse para la segunda venida de Jesús?"
+    }
+   ]
+  },
+  {
+   "d": "Dom",
+   "titulo": "Entrá en la historia",
+   "sub": "La salida de Sodoma en cinco escenas",
+   "pasos": [
+    {
+     "k": "historia",
+     "f": "Está en Génesis 19:1-17.",
+     "esc": [
+      {
+       "t": "Dos visitantes",
+       "arte": "puerta",
+       "au": "l09e0",
+       "p": [
+        "Dos ángeles llegaron a Sodoma al caer la tarde. Lot estaba sentado a la puerta de la ciudad.",
+        "Se levantó a recibirlos y se inclinó hasta el suelo."
+       ]
+      },
+      {
+       "t": "La hospitalidad",
+       "arte": "cena",
+       "au": "l09e1",
+       "p": [
+        "Lot insistió mucho para que se quedaran en su casa.",
+        "Les hizo un banquete, coció panes sin levadura, y comieron."
+       ]
+      },
+      {
+       "t": "El peligro",
+       "arte": "noche",
+       "au": "l09e2",
+       "p": [
+        "Los hombres de la ciudad rodearon la casa y quisieron entrar por la fuerza.",
+        "Los ángeles metieron a Lot adentro y cerraron la puerta."
+       ]
+      },
+      {
+       "t": "Pareció una broma",
+       "arte": "broma",
+       "au": "l09e3",
+       "p": [
+        "Los ángeles le dijeron que Dios iba a destruir la ciudad. Lot corrió a avisarles a sus yernos.",
+        "Pero ellos creyeron que se burlaba."
+       ]
+      },
+      {
+       "t": "De la mano",
+       "arte": "escape",
+       "au": "l09e4",
+       "p": [
+        "Al amanecer, Lot se demoraba. Los ángeles lo tomaron de la mano, a él, a su mujer y a sus dos hijas.",
+        "Los sacaron de la ciudad: «Escapá por tu vida. No mires atrás»."
+       ]
+      }
+     ]
+    },
+    {
+     "k": "orden",
+     "modo": "linea",
+     "ayuda": "Ordená las cinco escenas.",
+     "partes": [
+      "Dos ángeles llegan a Sodoma",
+      "Lot los recibe en su casa",
+      "Los hombres de la ciudad rodean la casa",
+      "Los yernos de Lot creen que se burla",
+      "Los ángeles los sacan de la mano"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Dónde estaba Lot cuando llegaron los ángeles?",
+     "o": [
+      "A la puerta de la ciudad",
+      "En el campo",
+      "En el desierto",
+      "Durmiendo"
+     ],
+     "x": "",
+     "ref": "Génesis 19:1"
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo reaccionaron los yernos de Lot?",
+     "o": [
+      "Creyeron que se burlaba",
+      "Salieron corriendo",
+      "Se pusieron a orar",
+      "Le agradecieron"
+     ],
+     "x": "No tomaron en serio la advertencia.",
+     "ref": "Génesis 19:14"
+    },
+    {
+     "k": "vf",
+     "q": "Lot salió enseguida, sin demorarse.",
+     "a": false,
+     "x": "Se detenía, y los ángeles tuvieron que tomarlo de la mano.",
+     "ref": "Génesis 19:16"
+    },
+    {
+     "k": "nota",
+     "id": "b1",
+     "q": "¿Por qué la familia de Lot no sintió la urgencia de salir? ¿Estás preparado para dejarlo todo?"
+    }
+   ]
+  },
+  {
+   "d": "Lun",
+   "titulo": "No era una broma",
+   "sub": "El texto clave: Génesis 19:14",
+   "pasos": [
+    {
+     "k": "orden",
+     "modo": "versiculo",
+     "ayuda": "Génesis 19:14",
+     "partes": [
+      "Levantaos, salid de este lugar;",
+      "porque Jehová",
+      "va a destruir",
+      "esta ciudad"
+     ]
+    },
+    {
+     "k": "elige",
+     "q": "¿Cuál de estas frases describe mejor la actitud de los yernos?",
+     "o": [
+      "No me importa",
+      "Acá no pasa nada",
+      "Volvé mañana",
+      "Qué gracioso sos con tus ideas de Dios"
+     ],
+     "x": "Pareció que se burlaba."
+    },
+    {
+     "k": "nota",
+     "id": "c1",
+     "q": "Leé Hechos 26:25-29. ¿Cómo respondió el rey Agripa? ¿Cómo respondés vos cuando Dios te llama?"
+    }
+   ]
+  },
+  {
+   "d": "Mar",
+   "titulo": "Más que luz",
+   "sub": "Oír y no hacer caso",
+   "pasos": [
+    {
+     "k": "lee",
+     "t": "Un pecado mayor",
+     "au": "l09luz",
+     "p": [
+      "El Redentor del mundo declara que hay pecados mayores que los que destruyeron a Sodoma y Gomorra: los de quienes oyen la invitación del evangelio y no le hacen caso.",
+      "Mayor aún es el pecado de los que dicen conocer a Dios, pero niegan a Cristo en su carácter y en su vida diaria."
+     ],
+     "f": "Elena de White, Patriarcas y profetas, pp. 160-161"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué pecado es mayor que los de Sodoma?",
+     "o": [
+      "Oír el evangelio y no hacerle caso",
+      "Llegar tarde",
+      "No saber leer",
+      "Vivir en una ciudad"
+     ],
+     "x": "Se lo dijo Jesús a quienes lo escuchaban.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo puede alguien negar a Cristo diciendo que lo conoce?",
+     "o": [
+      "En su carácter y en su vida diaria",
+      "Hablando otro idioma",
+      "Viviendo lejos",
+      "Siendo joven"
+     ],
+     "x": "No alcanza con decirlo.",
+     "ref": ""
+    },
+    {
+     "k": "sopa",
+     "palabras": [
+      "LOT",
+      "ANGELES",
+      "SODOMA",
+      "CIUDAD",
+      "AVISO",
+      "PUERTA"
+     ],
+     "ayuda": ""
+    },
+    {
+     "k": "nota",
+     "id": "d1",
+     "q": "¿Por qué creés que es peor saber y no hacer caso que no saber?"
+    }
+   ]
+  },
+  {
+   "d": "Mié",
+   "titulo": "Puntos de impacto",
+   "sub": "Versículos para vos y para compartir",
+   "pasos": [
+    {
+     "k": "pares",
+     "ayuda": "Uní cada texto con su idea.",
+     "pares": [
+      [
+       "Levítico 19:34",
+       "Amar al extranjero como a uno mismo"
+      ],
+      [
+       "Hebreos 13:2",
+       "Algunos hospedaron ángeles"
+      ],
+      [
+       "Romanos 12:2",
+       "No amoldarse a este mundo"
+      ],
+      [
+       "Mateo 25:40",
+       "A mí me lo hicieron"
+      ]
+     ]
+    },
+    {
+     "k": "comp",
+     "t": "No olvidéis la ___, porque por ésta algunos, sin saberlo, hospedaron ___",
+     "ans": [
+      "hospitalidad",
+      "ángeles"
+     ],
+     "extra": [
+      "comida",
+      "reyes"
+     ],
+     "ref": "Hebreos 13:2",
+     "x": "Le pasó a Lot."
+    },
+    {
+     "k": "nota",
+     "id": "e1",
+     "q": "¿Alguien te ayudó alguna vez como si Dios lo hubiera mandado? ¿Qué pasó?"
+    },
+    {
+     "k": "compartir",
+     "q": "Elegí un versículo para compartir con alguien que recibe bien a los demás.",
+     "o": [
+      [
+       "en cuanto lo hicisteis a uno de estos mis hermanos pequeñitos, a mí lo hicisteis",
+       "Mateo 25:40"
+      ],
+      [
+       "Cuán grande es tu bien, que has guardado para los que te temen",
+       "Salmo 31:19"
+      ],
+      [
+       "No olvidéis la hospitalidad",
+       "Hebreos 13:2"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "d": "Jue",
+   "titulo": "Detectives del texto",
+   "sub": "Subrayar, encerrar en círculos y anotar",
+   "pasos": [
+    {
+     "k": "marcar",
+     "A": {
+      "min": [
+       1,
+       2
+      ],
+      "pasos": [
+       "Subrayá las advertencias de los ángeles.",
+       "Encerrá en un círculo las palabras que muestran urgencia o duda."
+      ],
+      "hojas": [
+       {
+        "t": "Génesis 19:1-3",
+        "v": [
+         [
+          1,
+          "Llegaron, pues, los dos ángeles a Sodoma a la caída de la tarde: y Lot estaba sentado a la puerta de Sodoma. Y viéndolos Lot, levantóse a recibirlos, e inclinóse hacia el suelo;"
+         ],
+         [
+          2,
+          "Y dijo: Ahora, pues, mis señores, os ruego que vengáis a casa de vuestro siervo y os hospedéis, y lavaréis vuestros pies: y por la mañana os levantaréis, y seguiréis vuestro camino. Y ellos respondieron: No, que en la plaza nos quedaremos esta noche."
+         ],
+         [
+          3,
+          "Mas él porfió con ellos mucho, y se vinieron con él, y entraron en su casa; e hízoles banquete, y coció panes sin levadura, y comieron."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 19:12-17",
+        "v": [
+         [
+          12,
+          "Y dijeron los varones a Lot: ¿Tienes aquí alguno más? Yernos, y tus hijos y tus hijas, y todo lo que tienes en la ciudad, sáca lo de este lugar:"
+         ],
+         [
+          13,
+          "Porque vamos a destruir este lugar, por cuanto el clamor de ellos ha subido de punto delante de Jehová; por tanto Jehová nos ha enviado para destruirlo."
+         ],
+         [
+          14,
+          "Entonces salió Lot, y habló a sus yernos, los que habían de tomar sus hijas, y les dijo: Levantaos, salid de este lugar; porque Jehová va a destruir esta ciudad. Mas pareció a sus yernos como que se burlaba."
+         ],
+         [
+          15,
+          "Y al rayar el alba, los ángeles daban prisa a Lot, diciendo: Levántate, toma tu mujer, y tus dos hijas que se hallan aquí, porque no perezcas en el castigo de la ciudad."
+         ],
+         [
+          16,
+          "Y deteniéndose él, los varones asieron de su mano, y de la mano de su mujer, y de las manos de sus dos hijas, según la misericordia de Jehová para con él; y le sacaron, y le pusieron fuera de la ciudad."
+         ],
+         [
+          17,
+          "Y fue que cuando los hubo sacado fuera, dijo: Escapa por tu vida; no mires tras ti, ni pares en toda esta llanura; escapa al monte, no sea que perezcas."
+         ]
+        ]
+       }
+      ],
+      "notas": [
+       "Lot dudó antes de obedecer. ¿Es eso verdadera obediencia? ¿Por qué?",
+       "¿Qué tendría que haber hecho Lot antes, cuando eligió dónde vivir?",
+       "¿Cómo es la hospitalidad segura hoy? ¿Con qué adulto lo consultarías antes de invitar a alguien que no conocés?",
+       "Leé el capítulo 14 de Patriarcas y profetas (Los Escogidos). Anotá lo que más te hizo pensar."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "d": "Vie",
+   "titulo": "¿Qué te detiene?",
+   "sub": "Volver a Dios",
+   "pasos": [
+    {
+     "k": "comp",
+     "t": "Mirad cuál ___ nos ha dado el Padre, que seamos llamados ___ de Dios",
+     "ans": [
+      "amor",
+      "hijos"
+     ],
+     "extra": [
+      "miedo",
+      "reyes"
+     ],
+     "ref": "1 Juan 3:1",
+     "x": "Sos hijo de Dios, no importa lo que hayas hecho."
+    },
+    {
+     "k": "nota",
+     "id": "f1",
+     "q": "¿Hay algo en tu vida que te esté separando de Dios?"
+    },
+    {
+     "k": "nota",
+     "id": "f2",
+     "q": "Dios quiere que vuelvas a él. ¿Qué le querés decir ahora?"
+    }
+   ]
+  },
+  {
+   "d": "Clase",
+   "titulo": "Desafío en clase",
+   "sub": "Para conversar y jugar juntos",
+   "pasos": [
+    {
+     "k": "charla",
+     "o": [
+      "¿Por qué los yernos de Lot pensaron que era una broma? ¿Pasa algo así hoy cuando se habla de Dios?",
+      "¿Qué muestra de Dios que los ángeles los hayan tomado de la mano?",
+      "¿Cómo se puede vivir cerca de personas que hacen el mal sin dejarse arrastrar?"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Dónde estaba Lot cuando llegaron los ángeles?",
+     "o": [
+      "A la puerta de la ciudad",
+      "En el campo",
+      "En el desierto",
+      "Durmiendo"
+     ],
+     "x": "",
+     "ref": "Génesis 19:1"
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo reaccionaron los yernos de Lot?",
+     "o": [
+      "Creyeron que se burlaba",
+      "Salieron corriendo",
+      "Se pusieron a orar",
+      "Le agradecieron"
+     ],
+     "x": "No tomaron en serio la advertencia.",
+     "ref": "Génesis 19:14"
+    },
+    {
+     "k": "vf",
+     "q": "Lot salió enseguida, sin demorarse.",
+     "a": false,
+     "x": "Se detenía, y los ángeles tuvieron que tomarlo de la mano.",
+     "ref": "Génesis 19:16"
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué los sacaron los ángeles de la mano?",
+     "o": [
+      "Por la misericordia de Dios",
+      "Porque estaba oscuro",
+      "Porque se habían perdido",
+      "Porque Lot era ciego"
+     ],
+     "x": "«Según la misericordia de Jehová para con él».",
+     "ref": "Génesis 19:16"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué pecado es mayor que los de Sodoma?",
+     "o": [
+      "Oír el evangelio y no hacerle caso",
+      "Llegar tarde",
+      "No saber leer",
+      "Vivir en una ciudad"
+     ],
+     "x": "Se lo dijo Jesús a quienes lo escuchaban.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo puede alguien negar a Cristo diciendo que lo conoce?",
+     "o": [
+      "En su carácter y en su vida diaria",
+      "Hablando otro idioma",
+      "Viviendo lejos",
+      "Siendo joven"
+     ],
+     "x": "No alcanza con decirlo.",
+     "ref": ""
+    }
+   ]
+  }
+ ]
+}

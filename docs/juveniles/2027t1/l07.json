@@ -1,0 +1,535 @@
+{
+ "n": 7,
+ "titulo": "Un viaje largo e inusual",
+ "pasaje": "Génesis 12 a 18",
+ "gancho": "Abraham y la clase de fe que Dios quiere ver.",
+ "lista": true,
+ "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-07.html",
+ "dias": [
+  {
+   "d": "Sáb",
+   "titulo": "¿Qué opinás?",
+   "sub": "Personas comunes, llamados enormes",
+   "pasos": [
+    {
+     "k": "pares",
+     "ayuda": "Uní a cada persona con su llamado.",
+     "pares": [
+      [
+       "Sansón",
+       "Empezar a librar a Israel de los filisteos"
+      ],
+      [
+       "Jeremías",
+       "Era muy joven y tenía miedo"
+      ],
+      [
+       "Moisés",
+       "Pasó 40 años en el desierto antes de su tarea"
+      ],
+      [
+       "Eliseo",
+       "Siguió a Elías, que fue llevado al cielo"
+      ]
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Quién se ofreció para pagar el sacrificio supremo por el pecado?",
+     "o": [
+      "Jesús",
+      "Abraham",
+      "Moisés",
+      "Jeremías"
+     ],
+     "x": "Es el llamado más grande de todos.",
+     "ref": ""
+    },
+    {
+     "k": "nota",
+     "id": "a1",
+     "q": "¿A qué creés que Dios te está llamando? Pedile que te lo muestre."
+    },
+    {
+     "k": "t",
+     "q": "Ur, la ciudad de Abraham, tenía escuelas y bibliotecas. ¿A quién servía su padre, Taré?",
+     "o": [
+      "A dioses ajenos",
+      "Al Dios del cielo",
+      "Al faraón",
+      "A nadie"
+     ],
+     "x": "Por eso Dios le pidió que saliera de ahí.",
+     "ref": "Josué 24:2"
+    }
+   ]
+  },
+  {
+   "d": "Dom",
+   "titulo": "Entrá en la historia",
+   "sub": "El viaje de Abraham en cinco escenas",
+   "pasos": [
+    {
+     "k": "historia",
+     "f": "Está en Génesis 12, 13, 15 y 17.",
+     "esc": [
+      {
+       "t": "El llamado",
+       "arte": "sale",
+       "au": "l07e0",
+       "p": [
+        "Dios le dijo a Abram: «Andate de tu tierra y de la casa de tu padre, a la tierra que te voy a mostrar».",
+        "«Voy a hacer de vos una nación grande, y serás bendición»."
+       ]
+      },
+      {
+       "t": "En camino",
+       "arte": "caravana",
+       "au": "l07e1",
+       "p": [
+        "Abram tenía setenta y cinco años cuando salió de Harán.",
+        "Se fue como Dios le había dicho, con Sarai, su mujer, y con Lot, su sobrino. Llegaron a Canaán."
+       ]
+      },
+      {
+       "t": "La elección de Lot",
+       "arte": "valle",
+       "au": "l07e2",
+       "p": [
+        "Lot vio la llanura del Jordán, que tenía agua por todas partes, y la eligió para él.",
+        "Fue poniendo sus tiendas cada vez más cerca de Sodoma. Abram se quedó en Canaán."
+       ]
+      },
+      {
+       "t": "Contá las estrellas",
+       "arte": "estrellas",
+       "au": "l07e3",
+       "p": [
+        "Abram no tenía hijos. Dios lo llevó afuera y le dijo: «Mirá el cielo y contá las estrellas, si podés. Así va a ser tu descendencia».",
+        "Abram le creyó a Dios."
+       ]
+      },
+      {
+       "t": "Un nombre nuevo",
+       "arte": "pacto",
+       "au": "l07e4",
+       "p": [
+        "Cuando tenía noventa y nueve años, Dios le cambió el nombre: ahora sería Abraham. Y Sarai sería Sara.",
+        "Dios le prometió un hijo. Abraham se rio: ¡él iba a tener cien años y Sara, noventa!"
+       ]
+      }
+     ]
+    },
+    {
+     "k": "orden",
+     "modo": "linea",
+     "ayuda": "Ordená las cinco escenas.",
+     "partes": [
+      "Dios llama a Abram",
+      "Abram sale de Harán y llega a Canaán",
+      "Lot elige la llanura del Jordán",
+      "Dios le muestra las estrellas",
+      "Dios le cambia el nombre y le promete un hijo"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántos años tenía Abram cuando salió de Harán?",
+     "o": [
+      "Setenta y cinco",
+      "Veinte",
+      "Cien",
+      "Cuarenta"
+     ],
+     "x": "",
+     "ref": "Génesis 12:4"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué lugar eligió Lot?",
+     "o": [
+      "La llanura del Jordán",
+      "El desierto",
+      "La ciudad de Ur",
+      "El monte Sinaí"
+     ],
+     "x": "Parecía el huerto de Dios, pero estaba cerca de Sodoma.",
+     "ref": "Génesis 13:11"
+    },
+    {
+     "k": "vf",
+     "q": "Abram sabía exactamente a dónde iba cuando salió.",
+     "a": false,
+     "x": "«Salió sin saber dónde iba».",
+     "ref": "Hebreos 11:8"
+    },
+    {
+     "k": "nota",
+     "id": "b1",
+     "q": "¿Cuáles fueron los tres momentos más importantes de la vida de Abraham? ¿Cómo lo cambiaron?"
+    }
+   ]
+  },
+  {
+   "d": "Lun",
+   "titulo": "Serás bendición",
+   "sub": "El texto clave: Génesis 12:2",
+   "pasos": [
+    {
+     "k": "orden",
+     "modo": "versiculo",
+     "ayuda": "Génesis 12:2",
+     "partes": [
+      "haré de ti una nación grande,",
+      "y bendecirte he,",
+      "y engrandeceré tu nombre,",
+      "y serás bendición"
+     ]
+    },
+    {
+     "k": "vf",
+     "q": "Dios cumplió lo que le prometió a Abraham.",
+     "a": true,
+     "x": "Lo cumplió durante su vida y también en su descendencia.",
+     "ref": ""
+    },
+    {
+     "k": "nota",
+     "id": "c1",
+     "q": "Imaginate que Dios te dice a vos: «Te voy a bendecir, y vas a ser bendición». ¿Qué te gustaría que hiciera en tu vida?"
+    }
+   ]
+  },
+  {
+   "d": "Mar",
+   "titulo": "Más que luz",
+   "sub": "Dejarlo todo",
+   "pasos": [
+    {
+     "k": "lee",
+     "t": "El lugar más feliz",
+     "au": "l07luz",
+     "p": [
+      "No fue una prueba liviana la de Abraham, ni fue pequeño el sacrificio que se le pidió. Lo ataban fuertes vínculos a su tierra, a sus parientes y a su hogar.",
+      "Pero no vaciló en obedecer. El lugar más feliz de la tierra para él era donde Dios quería que estuviera."
+     ],
+     "f": "Elena de White, Patriarcas y profetas, pp. 118-119"
+    },
+    {
+     "k": "t",
+     "q": "¿Cuál era el lugar más feliz para Abraham?",
+     "o": [
+      "Donde Dios quería que estuviera",
+      "La ciudad de Ur",
+      "La casa de su padre",
+      "La llanura del Jordán"
+     ],
+     "x": "Por eso no vaciló en obedecer.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿Qué lo ataba a su tierra?",
+     "o": [
+      "Sus parientes y su hogar",
+      "Una deuda",
+      "Un rey",
+      "Una enfermedad"
+     ],
+     "x": "No fue un sacrificio pequeño.",
+     "ref": ""
+    },
+    {
+     "k": "sopa",
+     "palabras": [
+      "ABRAHAM",
+      "SARA",
+      "CANAAN",
+      "PROMESA",
+      "ESTRELLAS",
+      "TIENDA"
+     ],
+     "ayuda": ""
+    },
+    {
+     "k": "nota",
+     "id": "d1",
+     "q": "Cuando Dios nos pide algo difícil, ¿cómo tenemos que responder? ¿Qué estarías dispuesto a dejar por él?"
+    }
+   ]
+  },
+  {
+   "d": "Mié",
+   "titulo": "Puntos de impacto",
+   "sub": "Versículos para vos y para compartir",
+   "pasos": [
+    {
+     "k": "pares",
+     "ayuda": "Uní cada texto con su idea.",
+     "pares": [
+      [
+       "Lucas 9:25",
+       "Ganar el mundo y perderse a uno mismo"
+      ],
+      [
+       "Josué 1:5",
+       "Dios no te deja"
+      ],
+      [
+       "Proverbios 8:17",
+       "Los que lo buscan lo encuentran"
+      ],
+      [
+       "2 Corintios 5:20",
+       "Somos embajadores de Cristo"
+      ]
+     ]
+    },
+    {
+     "k": "comp",
+     "t": "como yo fui con ___, seré contigo; no te ___, ni te desampararé",
+     "ans": [
+      "Moisés",
+      "dejaré"
+     ],
+     "extra": [
+      "Lot",
+      "veré"
+     ],
+     "ref": "Josué 1:5",
+     "x": "La misma promesa vale para vos."
+    },
+    {
+     "k": "nota",
+     "id": "e1",
+     "q": "Explicá Lucas 9:25 con tus palabras: ¿de qué sirve ganar todo el mundo y perderse uno mismo?"
+    },
+    {
+     "k": "compartir",
+     "q": "Elegí una promesa para mandarle a alguien que esté empezando algo nuevo.",
+     "o": [
+      [
+       "no te dejaré, ni te desampararé",
+       "Josué 1:5"
+      ],
+      [
+       "Yo amo a los que me aman; y me hallan los que madrugando me buscan",
+       "Proverbios 8:17"
+      ],
+      [
+       "Muchos son los males del justo; mas de todos ellos lo librará Jehová",
+       "Salmo 34:19"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "d": "Jue",
+   "titulo": "Detectives del texto",
+   "sub": "Subrayar, encerrar en círculos y anotar",
+   "pasos": [
+    {
+     "k": "marcar",
+     "A": {
+      "min": [
+       1,
+       2
+      ],
+      "pasos": [
+       "Subrayá las promesas de Dios.",
+       "Encerrá en un círculo las acciones de Abram."
+      ],
+      "hojas": [
+       {
+        "t": "Génesis 12:1-5",
+        "v": [
+         [
+          1,
+          "Empero Jehová había dicho a Abram: Vete de tu tierra y de tu parentela, y de la casa de tu padre, a la tierra que te mostraré;"
+         ],
+         [
+          2,
+          "Y haré de ti una nación grande, y bendecirte he, y engrandeceré tu nombre, y serás bendición:"
+         ],
+         [
+          3,
+          "Y bendeciré a los que te bendijeren, y a los que te maldijeren maldeciré: y serán benditas en ti todas las familias de la tierra."
+         ],
+         [
+          4,
+          "Y fuése Abram, como Jehová le dijo; y fue con él Lot: y era Abram de edad de setenta y cinco años cuando salió de Harán."
+         ],
+         [
+          5,
+          "Y tomó Abram a Sarai su mujer, y a Lot hijo de su hermano, y toda su hacienda que habían ganado, y las almas que habían adquirido en Harán, y salieron para ir a tierra de Canaán; y a tierra de Canaán llegaron."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 15:1-6",
+        "v": [
+         [
+          1,
+          "Después de estas cosas fue la palabra de Jehová a Abram en visión, diciendo: No temas, Abram; yo soy tu escudo, y tu galardón sobremanera grande."
+         ],
+         [
+          2,
+          "Y respondió Abram: Señor Jehová ¿qué me has de dar, siendo así que ando sin hijo, y el mayordomo de mi casa es ese Damasceno Eliezer?"
+         ],
+         [
+          3,
+          "Dijo más Abram: Mira que no me has dado prole, y he aquí que es mi heredero uno nacido en mi casa."
+         ],
+         [
+          4,
+          "Y luego la palabra de Jehová fue a él diciendo: No te heredará éste, sino el que saldrá de tus entrañas será el que te herede."
+         ],
+         [
+          5,
+          "Y sacóle fuera, y dijo: Mira ahora a los cielos, y cuenta las estrellas, si las puedes contar. Y le dijo: Así será tu simiente."
+         ],
+         [
+          6,
+          "Y creyó a Jehová, y contóselo por justicia."
+         ]
+        ]
+       }
+      ],
+      "notas": [
+       "¿Qué aprendiste de Dios con la historia de Abraham?",
+       "¿Qué lección te deja la vida de Lot? ¿Y la de Sara?",
+       "Leé Génesis 16:1-8. Abram y Sarai quisieron «ayudar» a Dios. ¿Cómo salió? ¿Cuándo te pasa algo parecido?",
+       "Leé los capítulos 11 y 12 de Patriarcas y profetas (Los Escogidos). Anotá lo que más te llamó la atención."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "d": "Vie",
+   "titulo": "Tu primer paso",
+   "sub": "Un viaje empieza así",
+   "pasos": [
+    {
+     "k": "comp",
+     "t": "Por la fe ___, siendo llamado, ___ para salir",
+     "ans": [
+      "Abraham",
+      "obedeció"
+     ],
+     "extra": [
+      "Lot",
+      "dudó"
+     ],
+     "ref": "Hebreos 11:8",
+     "x": "Y salió sin saber a dónde iba."
+    },
+    {
+     "k": "nota",
+     "id": "f1",
+     "q": "Seguir a Dios va a pedirte algo que querés mucho. ¿Qué podría ser? ¿Estás preparado?"
+    },
+    {
+     "k": "nota",
+     "id": "f2",
+     "q": "Escribile una oración a Dios. Pedile que te muestre su plan, aunque sea un paso a la vez."
+    },
+    {
+     "k": "elige",
+     "q": "Mañana, antes de actuar, pedile consejo a Dios sobre…",
+     "o": [
+      "Qué decir",
+      "Con quién estar",
+      "En qué usar el tiempo",
+      "A quién ayudar"
+     ],
+     "x": "Probalo durante un día.",
+     "multi": 1
+    }
+   ]
+  },
+  {
+   "d": "Clase",
+   "titulo": "Desafío en clase",
+   "sub": "Para conversar y jugar juntos",
+   "pasos": [
+    {
+     "k": "charla",
+     "o": [
+      "¿Qué habrían sentido ustedes si Dios les pedía salir sin decirles a dónde?",
+      "¿Qué diferencia hubo entre la elección de Abraham y la de Lot?",
+      "¿De qué maneras tratamos de «ayudar» a Dios en lugar de esperar?"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Cuántos años tenía Abram cuando salió de Harán?",
+     "o": [
+      "Setenta y cinco",
+      "Veinte",
+      "Cien",
+      "Cuarenta"
+     ],
+     "x": "",
+     "ref": "Génesis 12:4"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué lugar eligió Lot?",
+     "o": [
+      "La llanura del Jordán",
+      "El desierto",
+      "La ciudad de Ur",
+      "El monte Sinaí"
+     ],
+     "x": "Parecía el huerto de Dios, pero estaba cerca de Sodoma.",
+     "ref": "Génesis 13:11"
+    },
+    {
+     "k": "vf",
+     "q": "Abram sabía exactamente a dónde iba cuando salió.",
+     "a": false,
+     "x": "«Salió sin saber dónde iba».",
+     "ref": "Hebreos 11:8"
+    },
+    {
+     "k": "t",
+     "q": "¿Con qué comparó Dios la descendencia de Abram?",
+     "o": [
+      "Con las estrellas del cielo",
+      "Con los árboles",
+      "Con las ovejas",
+      "Con las piedras"
+     ],
+     "x": "",
+     "ref": "Génesis 15:5"
+    },
+    {
+     "k": "t",
+     "q": "¿Cuál era el lugar más feliz para Abraham?",
+     "o": [
+      "Donde Dios quería que estuviera",
+      "La ciudad de Ur",
+      "La casa de su padre",
+      "La llanura del Jordán"
+     ],
+     "x": "Por eso no vaciló en obedecer.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿Qué lo ataba a su tierra?",
+     "o": [
+      "Sus parientes y su hogar",
+      "Una deuda",
+      "Un rey",
+      "Una enfermedad"
+     ],
+     "x": "No fue un sacrificio pequeño.",
+     "ref": ""
+    }
+   ]
+  }
+ ]
+}

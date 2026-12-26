@@ -1,0 +1,534 @@
+{
+ "n": 13,
+ "titulo": "Fracasos de familia",
+ "pasaje": "Génesis 35 y 37",
+ "gancho": "Los efectos del pecado y la gracia de Dios en la familia de Jacob.",
+ "lista": true,
+ "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-13.html",
+ "dias": [
+  {
+   "d": "Sáb",
+   "titulo": "¿Qué opinás?",
+   "sub": "¿Existe la familia perfecta?",
+   "pasos": [
+    {
+     "k": "elige",
+     "q": "Elegí las palabras que mejor describen a tu familia.",
+     "o": [
+      "Ocupada",
+      "Amorosa",
+      "Ruidosa",
+      "Graciosa",
+      "Pacífica",
+      "Estresada",
+      "Feliz",
+      "Despistada"
+     ],
+     "x": "Ninguna familia es perfecta.",
+     "multi": 1
+    },
+    {
+     "k": "nota",
+     "id": "a1",
+     "q": "Completá: «Una familia perfecta siempre…» y «Una familia perfecta jamás…»."
+    },
+    {
+     "k": "comp",
+     "t": "Mejor es un bocado ___, y en ___",
+     "ans": [
+      "seco",
+      "paz"
+     ],
+     "extra": [
+      "dulce",
+      "guerra"
+     ],
+     "ref": "Proverbios 17:1",
+     "x": "Que una casa llena, pero con peleas."
+    },
+    {
+     "k": "nota",
+     "id": "a2",
+     "q": "Escribí Proverbios 17:1 con tus palabras."
+    }
+   ]
+  },
+  {
+   "d": "Dom",
+   "titulo": "Entrá en la historia",
+   "sub": "La familia de Jacob en cinco escenas",
+   "pasos": [
+    {
+     "k": "historia",
+     "f": "Está en Génesis 35 y 37.",
+     "esc": [
+      {
+       "t": "De vuelta a Betel",
+       "arte": "altar",
+       "au": "l13e0",
+       "p": [
+        "Dios le dijo a Jacob: «Levantate y subí a Betel».",
+        "Ahí le repitió su promesa: «Una nación y conjunto de naciones van a salir de vos»."
+       ]
+      },
+      {
+       "t": "La pérdida",
+       "arte": "tristeza",
+       "au": "l13e1",
+       "p": [
+        "En el camino murió Débora, el ama de Rebeca. También murió Raquel, al dar a luz a su segundo hijo.",
+        "Jacob estaba de duelo."
+       ]
+      },
+      {
+       "t": "La túnica",
+       "arte": "tunica",
+       "au": "l13e2",
+       "p": [
+        "Jacob amaba a José más que a todos sus hijos, y le hizo una túnica de colores.",
+        "Sus hermanos lo aborrecían. Cuando José contó su sueño, lo aborrecieron todavía más."
+       ]
+      },
+      {
+       "t": "La cisterna",
+       "arte": "cisterna",
+       "au": "l13e3",
+       "p": [
+        "Un día, los hermanos le sacaron la túnica y lo echaron en una cisterna sin agua.",
+        "Judá propuso venderlo. Se lo llevaron a Egipto por veinte piezas de plata."
+       ]
+      },
+      {
+       "t": "Otra mentira",
+       "arte": "mentira2",
+       "au": "l13e4",
+       "p": [
+        "Los hermanos mancharon la túnica con sangre de un cabrito y se la mandaron a su padre.",
+        "Jacob la reconoció y pensó que una bestia había matado a José."
+       ]
+      }
+     ]
+    },
+    {
+     "k": "orden",
+     "modo": "linea",
+     "ayuda": "Ordená las cinco escenas.",
+     "partes": [
+      "Jacob vuelve a Betel",
+      "Mueren Débora y Raquel",
+      "José recibe una túnica de colores",
+      "Los hermanos venden a José",
+      "Jacob recibe la túnica manchada"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué aborrecían a José sus hermanos?",
+     "o": [
+      "Porque su padre lo amaba más",
+      "Porque no trabajaba",
+      "Porque era extranjero",
+      "Porque perdió las ovejas"
+     ],
+     "x": "",
+     "ref": "Génesis 37:4"
+    },
+    {
+     "k": "t",
+     "q": "¿Por cuánto vendieron a José?",
+     "o": [
+      "Veinte piezas de plata",
+      "Cien ovejas",
+      "Una túnica",
+      "Siete años de trabajo"
+     ],
+     "x": "",
+     "ref": "Génesis 37:28"
+    },
+    {
+     "k": "vf",
+     "q": "Los hermanos le contaron la verdad a Jacob.",
+     "a": false,
+     "x": "Le mandaron la túnica manchada para engañarlo.",
+     "ref": "Génesis 37:32"
+    },
+    {
+     "k": "nota",
+     "id": "b1",
+     "q": "¿Por qué creés que Dios incluyó en la Biblia historias de familias con tantos problemas?"
+    },
+    {
+     "k": "nota",
+     "id": "b2",
+     "q": "Jacob perdió a personas muy queridas. ¿Qué es lo mejor que podés hacer por alguien que está de duelo?"
+    }
+   ]
+  },
+  {
+   "d": "Lun",
+   "titulo": "Dios no se olvidó",
+   "sub": "El texto clave: Génesis 35:11-12",
+   "pasos": [
+    {
+     "k": "orden",
+     "modo": "versiculo",
+     "ayuda": "Génesis 35:11",
+     "partes": [
+      "Yo soy el Dios Omnipotente:",
+      "crece y multiplícate;",
+      "una nación",
+      "y conjunto de naciones",
+      "procederá de ti"
+     ]
+    },
+    {
+     "k": "comp",
+     "t": "el que comenzó en vosotros la buena ___, la ___ hasta el día de Jesucristo",
+     "ans": [
+      "obra",
+      "perfeccionará"
+     ],
+     "extra": [
+      "casa",
+      "olvidará"
+     ],
+     "ref": "Filipenses 1:6",
+     "x": "Dios sigue trabajando, aunque haya problemas."
+    },
+    {
+     "k": "nota",
+     "id": "c1",
+     "q": "Invitá a Dios a seguir obrando en tu vida y en tu familia. ¿Qué le querés pedir?"
+    }
+   ]
+  },
+  {
+   "d": "Mar",
+   "titulo": "Más que luz",
+   "sub": "La gracia y la elección",
+   "pasos": [
+    {
+     "k": "lee",
+     "t": "Para todos",
+     "au": "l13luz",
+     "p": [
+      "Los dones de la gracia de Dios, por medio de Cristo, son gratuitos para todos. No hay elección, excepto la propia, por la cual alguien haya de perecer.",
+      "Dios no excluyó a Esaú por capricho de las bendiciones de la salvación."
+     ],
+     "f": "Elena de White, Patriarcas y profetas, p. 207"
+    },
+    {
+     "k": "t",
+     "q": "¿Para quién son los dones de la gracia?",
+     "o": [
+      "Para todos",
+      "Solo para los hermanos mayores",
+      "Solo para los que no se equivocan",
+      "Solo para una familia"
+     ],
+     "x": "Son gratuitos, por medio de Cristo.",
+     "ref": ""
+    },
+    {
+     "k": "vf",
+     "q": "Dios decidió por capricho que Esaú no se salvara.",
+     "a": false,
+     "x": "Lo que cuenta es la elección de cada uno.",
+     "ref": ""
+    },
+    {
+     "k": "sopa",
+     "palabras": [
+      "JOSE",
+      "TUNICA",
+      "FAMILIA",
+      "EGIPTO",
+      "HERMANOS",
+      "GRACIA"
+     ],
+     "ayuda": ""
+    },
+    {
+     "k": "nota",
+     "id": "d1",
+     "q": "Pensá en alguien que se resiste a Dios y en alguien que ordena su vida según su plan. Orá por los dos, y también por vos."
+    }
+   ]
+  },
+  {
+   "d": "Mié",
+   "titulo": "Puntos de impacto",
+   "sub": "Versículos para vos y para compartir",
+   "pasos": [
+    {
+     "k": "pares",
+     "ayuda": "Uní cada texto con su idea.",
+     "pares": [
+      [
+       "Proverbios 17:1",
+       "Mejor poco, pero en paz"
+      ],
+      [
+       "Colosenses 3:20",
+       "Hijos que obedecen"
+      ],
+      [
+       "Proverbios 14:30",
+       "La envidia hace daño"
+      ],
+      [
+       "Romanos 15:7",
+       "Recibirse unos a otros"
+      ]
+     ]
+    },
+    {
+     "k": "comp",
+     "t": "El corazón ___ es vida de las carnes: mas la ___, pudrimiento de huesos",
+     "ans": [
+      "apacible",
+      "envidia"
+     ],
+     "extra": [
+      "orgulloso",
+      "lluvia"
+     ],
+     "ref": "Proverbios 14:30",
+     "x": "Eso les pasó a los hermanos de José."
+    },
+    {
+     "k": "nota",
+     "id": "e1",
+     "q": "¿Cuál de estos versículos cambiaría más a las familias de hoy si se cumpliera de corazón?"
+    },
+    {
+     "k": "compartir",
+     "q": "Compartí uno con tus padres o con alguien que necesite ánimo, y decile que estás orando por su familia.",
+     "o": [
+      [
+       "Mejor es un bocado seco, y en paz, que la casa de contienda llena de víctimas",
+       "Proverbios 17:1"
+      ],
+      [
+       "El corazón apacible es vida de las carnes",
+       "Proverbios 14:30"
+      ],
+      [
+       "el que comenzó en vosotros la buena obra, la perfeccionará hasta el día de Jesucristo",
+       "Filipenses 1:6"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "d": "Jue",
+   "titulo": "Detectives del texto",
+   "sub": "Subrayar, encerrar en círculos y anotar",
+   "pasos": [
+    {
+     "k": "marcar",
+     "A": {
+      "min": [
+       1,
+       2
+      ],
+      "pasos": [
+       "Subrayá las decisiones que lastimaron a la familia.",
+       "Encerrá en un círculo las palabras que muestran envidia, odio o dolor."
+      ],
+      "hojas": [
+       {
+        "t": "Génesis 37:3-5",
+        "v": [
+         [
+          3,
+          "Y amaba Israel a José más que a todos sus hijos, porque le había tenido en su vejez: y le hizo una ropa de diversos colores."
+         ],
+         [
+          4,
+          "Y viendo sus hermanos que su padre lo amaba más que a todos sus hermanos, aborrecíanle, y no le podían hablar pacíficamente."
+         ],
+         [
+          5,
+          "Y soñó José un sueño, y contólo a sus hermanos; y ellos vinieron a aborrecerle más todavía."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 37:23-28",
+        "v": [
+         [
+          23,
+          "Y sucedió que, cuando llegó José a sus hermanos, ellos hicieron desnudar a José su ropa, la ropa de colores que tenía sobre sí;"
+         ],
+         [
+          24,
+          "Y tomáronlo, y echáronle en la cisterna; mas la cisterna estaba vacía, no había en ella agua."
+         ],
+         [
+          25,
+          "Y sentáronse a comer pan: y alzando los ojos miraron, y he aquí una compañía de Ismaelitas que venía de Galaad, y sus camellos traían aromas y bálsamo y mirra, e iban a llevarlo a Egipto."
+         ],
+         [
+          26,
+          "Entonces Judá dijo a sus hermanos: ¿Qué provecho el que matemos a nuestro hermano y encubramos su muerte?"
+         ],
+         [
+          27,
+          "Venid, y vendámosle a los Ismaelitas, y no sea nuestra mano sobre él; que nuestro hermano es nuestra carne. Y sus hermanos acordaron con él."
+         ],
+         [
+          28,
+          "Y como pasaban los Midianitas mercaderes, sacaron ellos a José de la cisterna, y trajéronle arriba, y le vendieron a los Ismaelitas por veinte piezas de plata. Y llevaron a José a Egipto."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 37:31-33",
+        "v": [
+         [
+          31,
+          "Entonces tomaron ellos la ropa de José, y degollaron un cabrito de las cabras, y tiñeron la ropa con la sangre;"
+         ],
+         [
+          32,
+          "Y enviaron la ropa de colores y trajéronla a su padre, y dijeron: Esta hemos hallado, reconoce ahora si es o no la ropa de tu hijo."
+         ],
+         [
+          33,
+          "Y él la conoció, y dijo: La ropa de mi hijo es; alguna mala bestia le devoró; José ha sido despedazado."
+         ]
+        ]
+       }
+      ],
+      "notas": [
+       "¿Qué se aprende de esta historia sobre la envidia y la presión del grupo?",
+       "¿Qué imagen de Dios ves en la vida de Jacob?",
+       "Leé el capítulo 19 de Patriarcas y profetas (Los Escogidos). ¿En qué te parecés a Jacob?"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "d": "Vie",
+   "titulo": "Hacer la paz",
+   "sub": "Tu lugar en la familia",
+   "pasos": [
+    {
+     "k": "comp",
+     "t": "el Dios de la ___ y de la consolación os dé que entre vosotros seáis ___",
+     "ans": [
+      "paciencia",
+      "unánimes"
+     ],
+     "extra": [
+      "guerra",
+      "primeros"
+     ],
+     "ref": "Romanos 15:5",
+     "x": "Es una oración por la unidad."
+    },
+    {
+     "k": "nota",
+     "id": "f1",
+     "q": "¿Hay un mensaje de Dios en ese texto sobre cómo te relacionás con tu familia?"
+    },
+    {
+     "k": "elige",
+     "q": "¿Qué podés hacer esta semana para ser un pacificador?",
+     "o": [
+      "Pedir perdón",
+      "Escuchar sin interrumpir",
+      "Ayudar sin que me lo pidan",
+      "Animar a alguien"
+     ],
+     "x": "Dios va a estar a tu lado."
+    },
+    {
+     "k": "nota",
+     "id": "f2",
+     "q": "Si en tu casa pasa algo que te lastima o te da miedo, no estás solo. ¿A qué adulto de confianza se lo podés contar?"
+    }
+   ]
+  },
+  {
+   "d": "Clase",
+   "titulo": "Desafío en clase",
+   "sub": "Para conversar y jugar juntos",
+   "pasos": [
+    {
+     "k": "charla",
+     "o": [
+      "¿Qué errores de Jacob y de sus hijos lastimaron a la familia?",
+      "¿Qué título de película le pondrían a la historia de José y la túnica?",
+      "¿Cómo puede Dios cumplir sus promesas en familias con problemas?"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué aborrecían a José sus hermanos?",
+     "o": [
+      "Porque su padre lo amaba más",
+      "Porque no trabajaba",
+      "Porque era extranjero",
+      "Porque perdió las ovejas"
+     ],
+     "x": "",
+     "ref": "Génesis 37:4"
+    },
+    {
+     "k": "t",
+     "q": "¿Por cuánto vendieron a José?",
+     "o": [
+      "Veinte piezas de plata",
+      "Cien ovejas",
+      "Una túnica",
+      "Siete años de trabajo"
+     ],
+     "x": "",
+     "ref": "Génesis 37:28"
+    },
+    {
+     "k": "vf",
+     "q": "Los hermanos le contaron la verdad a Jacob.",
+     "a": false,
+     "x": "Le mandaron la túnica manchada para engañarlo.",
+     "ref": "Génesis 37:32"
+    },
+    {
+     "k": "t",
+     "q": "¿A dónde llevaron a José?",
+     "o": [
+      "A Egipto",
+      "A Harán",
+      "A Betel",
+      "A Sodoma"
+     ],
+     "x": "",
+     "ref": "Génesis 37:28"
+    },
+    {
+     "k": "t",
+     "q": "¿Para quién son los dones de la gracia?",
+     "o": [
+      "Para todos",
+      "Solo para los hermanos mayores",
+      "Solo para los que no se equivocan",
+      "Solo para una familia"
+     ],
+     "x": "Son gratuitos, por medio de Cristo.",
+     "ref": ""
+    },
+    {
+     "k": "vf",
+     "q": "Dios decidió por capricho que Esaú no se salvara.",
+     "a": false,
+     "x": "Lo que cuenta es la elección de cada uno.",
+     "ref": ""
+    }
+   ]
+  }
+ ]
+}

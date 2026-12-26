@@ -1,0 +1,493 @@
+{
+ "n": 6,
+ "titulo": "Tocando la puerta celestial",
+ "pasaje": "Génesis 11",
+ "gancho": "La torre de Babel: es inútil buscar un camino para salvarnos solos.",
+ "lista": true,
+ "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-06.html",
+ "dias": [
+  {
+   "d": "Sáb",
+   "titulo": "¿Qué opinás?",
+   "sub": "¿Alguna vez tratás de ser Dios?",
+   "pasos": [
+    {
+     "k": "elige",
+     "q": "Asumo el lugar de Dios cuando…",
+     "o": [
+      "Acuso a un amigo que hizo algo malo",
+      "Paso por alto mi momento con Dios",
+      "Decido cosas importantes hablando solo con mis amigos",
+      "No les hago caso a mis padres"
+     ],
+     "x": "Guardá tus razones para la clase.",
+     "multi": 1
+    },
+    {
+     "k": "nota",
+     "id": "a1",
+     "q": "¿De qué manera los constructores de Babel quisieron ocupar el lugar de Dios?"
+    },
+    {
+     "k": "t",
+     "q": "Lucifer también quiso ocupar el lugar de Dios. ¿Qué dijo?",
+     "o": [
+      "Seré semejante al Altísimo",
+      "Serviré al Altísimo",
+      "Buscaré al Altísimo",
+      "Cantaré al Altísimo"
+     ],
+     "x": "Fijate cuántas veces habla de sí mismo.",
+     "ref": "Isaías 14:14"
+    },
+    {
+     "k": "t",
+     "q": "¿Cómo describe la Biblia a Nimrod, que gobernó en Babel?",
+     "o": [
+      "Como un vigoroso cazador",
+      "Como un pastor de ovejas",
+      "Como un profeta",
+      "Como un músico"
+     ],
+     "x": "El principio de su reino fue Babel.",
+     "ref": "Génesis 10:9-10"
+    }
+   ]
+  },
+  {
+   "d": "Dom",
+   "titulo": "Entrá en la historia",
+   "sub": "La torre de Babel en cinco escenas",
+   "pasos": [
+    {
+     "k": "historia",
+     "f": "Está en Génesis 11:1-9.",
+     "esc": [
+      {
+       "t": "Una sola lengua",
+       "arte": "llanura",
+       "au": "l06e0",
+       "p": [
+        "Toda la tierra hablaba la misma lengua.",
+        "La gente encontró una llanura en la tierra de Sinar y se quedó a vivir ahí."
+       ]
+      },
+      {
+       "t": "Ladrillos",
+       "arte": "ladrillos",
+       "au": "l06e1",
+       "p": [
+        "Se dijeron unos a otros: «Vamos, hagamos ladrillos y cozámoslos con fuego».",
+        "Usaron ladrillo en lugar de piedra, y asfalto en lugar de mezcla."
+       ]
+      },
+      {
+       "t": "Hasta el cielo",
+       "arte": "torre",
+       "au": "l06e2",
+       "p": [
+        "Después dijeron: «Edifiquemos una ciudad y una torre que llegue al cielo. Hagámonos un nombre».",
+        "No querían esparcirse por la tierra."
+       ]
+      },
+      {
+       "t": "Dios desciende",
+       "arte": "torreluz",
+       "au": "l06e3",
+       "p": [
+        "Dios descendió para ver la ciudad y la torre.",
+        "Confundió su lengua, para que ninguno entendiera a su compañero."
+       ]
+      },
+      {
+       "t": "Babel",
+       "arte": "dispersos",
+       "au": "l06e4",
+       "p": [
+        "Dios los esparció por toda la tierra, y dejaron de construir la ciudad.",
+        "Por eso se llamó Babel."
+       ]
+      }
+     ]
+    },
+    {
+     "k": "orden",
+     "modo": "linea",
+     "ayuda": "Ordená las cinco escenas.",
+     "partes": [
+      "Todos hablan la misma lengua",
+      "Fabrican ladrillos",
+      "Empiezan una torre para hacerse un nombre",
+      "Dios confunde su lengua",
+      "Se esparcen por toda la tierra"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Para qué querían construir la torre?",
+     "o": [
+      "Para hacerse un nombre",
+      "Para adorar a Dios",
+      "Para guardar comida",
+      "Para ver las estrellas"
+     ],
+     "x": "«Hagámonos un nombre».",
+     "ref": "Génesis 11:4"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué confundió Dios?",
+     "o": [
+      "Su lengua",
+      "Sus mapas",
+      "Sus ladrillos",
+      "Sus sueños"
+     ],
+     "x": "Ninguno entendía a su compañero.",
+     "ref": "Génesis 11:7"
+    },
+    {
+     "k": "vf",
+     "q": "Los constructores terminaron la ciudad antes de separarse.",
+     "a": false,
+     "x": "Dejaron de edificarla.",
+     "ref": "Génesis 11:8"
+    },
+    {
+     "k": "nota",
+     "id": "b1",
+     "q": "Los constructores tenían unidad y buena comunicación. ¿Qué grupos de hoy usan eso para hacer algo malo?"
+    }
+   ]
+  },
+  {
+   "d": "Lun",
+   "titulo": "Planes sin Dios",
+   "sub": "El texto clave: Génesis 11:4",
+   "pasos": [
+    {
+     "k": "orden",
+     "modo": "versiculo",
+     "ayuda": "Génesis 11:4",
+     "partes": [
+      "Vamos, edifiquémonos",
+      "una ciudad y una torre,",
+      "cuya cúspide llegue al cielo;",
+      "y hagámonos un nombre"
+     ]
+    },
+    {
+     "k": "vf",
+     "q": "Antes de empezar, los constructores consultaron a Dios.",
+     "a": false,
+     "x": "Se lo dijeron unos a otros.",
+     "ref": "Génesis 11:3-4"
+    },
+    {
+     "k": "nota",
+     "id": "c1",
+     "q": "Escribí dos metas que querés lograr. Preguntale a Dios si son las mejores para tu vida."
+    }
+   ]
+  },
+  {
+   "d": "Mar",
+   "titulo": "Más que luz",
+   "sub": "Los que se dejaron llevar",
+   "pasos": [
+    {
+     "k": "lee",
+     "t": "Dios esperó",
+     "au": "l06luz",
+     "p": [
+      "Entre los constructores había algunos que temían al Señor, pero habían sido engañados y enredados por los impíos.",
+      "Por amor a ellos, el Señor retardó sus juicios, y dio tiempo para que cada uno revelara su verdadero carácter."
+     ],
+     "f": "Elena de White, Patriarcas y profetas, p. 114"
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué retardó Dios sus juicios?",
+     "o": [
+      "Por amor a los que le temían",
+      "Porque la torre era linda",
+      "Porque no sabía qué hacer",
+      "Porque se lo pidió Nimrod"
+     ],
+     "x": "Algunos habían sido engañados.",
+     "ref": ""
+    },
+    {
+     "k": "vf",
+     "q": "Todos los que construían la torre odiaban a Dios.",
+     "a": false,
+     "x": "Había algunos que temían al Señor, pero se dejaron arrastrar.",
+     "ref": ""
+    },
+    {
+     "k": "sopa",
+     "palabras": [
+      "BABEL",
+      "TORRE",
+      "LADRILLO",
+      "LENGUA",
+      "ORGULLO",
+      "NOMBRE"
+     ],
+     "ayuda": ""
+    },
+    {
+     "k": "nota",
+     "id": "d1",
+     "q": "Un amigo está a punto de seguir a las personas equivocadas. ¿Qué le dirías?"
+    }
+   ]
+  },
+  {
+   "d": "Mié",
+   "titulo": "Puntos de impacto",
+   "sub": "Versículos para vos y para compartir",
+   "pasos": [
+    {
+     "k": "pares",
+     "ayuda": "Uní cada texto con su idea.",
+     "pares": [
+      [
+       "Salmo 127:1",
+       "Sin Dios, construir es en vano"
+      ],
+      [
+       "Salmo 34:8",
+       "Probá y vas a ver que Dios es bueno"
+      ],
+      [
+       "Colosenses 3:1",
+       "Buscar las cosas de arriba"
+      ],
+      [
+       "Santiago 4:17",
+       "Saber lo bueno y no hacerlo"
+      ]
+     ]
+    },
+    {
+     "k": "comp",
+     "t": "Si Jehová no ___ la casa, en ___ trabajan los que la edifican",
+     "ans": [
+      "edificare",
+      "vano"
+     ],
+     "extra": [
+      "pintare",
+      "paz"
+     ],
+     "ref": "Salmo 127:1",
+     "x": "Babel lo comprobó."
+    },
+    {
+     "k": "nota",
+     "id": "e1",
+     "q": "«Gustad, y ved que es bueno Jehová». ¿Cómo se puede «probar» a Dios antes de ver?"
+    },
+    {
+     "k": "compartir",
+     "q": "Elegí un versículo para compartir con alguien que está haciendo planes.",
+     "o": [
+      [
+       "Gustad, y ved que es bueno Jehová",
+       "Salmo 34:8"
+      ],
+      [
+       "buscad las cosas de arriba, donde está Cristo sentado a la diestra de Dios",
+       "Colosenses 3:1"
+      ],
+      [
+       "Procura con diligencia presentarte a Dios aprobado",
+       "2 Timoteo 2:15"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "d": "Jue",
+   "titulo": "Detectives del texto",
+   "sub": "Subrayar, encerrar en círculos y anotar",
+   "pasos": [
+    {
+     "k": "marcar",
+     "A": {
+      "min": [
+       1,
+       2
+      ],
+      "pasos": [
+       "Subrayá las partes clave para entender la historia.",
+       "Encerrá en un círculo las palabras que muestran lo que querían los constructores."
+      ],
+      "hojas": [
+       {
+        "t": "Génesis 11:1-4",
+        "v": [
+         [
+          1,
+          "Era entonces toda la tierra de una lengua y unas mismas palabras."
+         ],
+         [
+          2,
+          "Y aconteció que, como se partieron de oriente, hallaron una vega en la tierra de Shinar, y asentaron allí."
+         ],
+         [
+          3,
+          "Y dijeron los unos a los otros: Vaya, hagamos ladrillo y cozámoslo con fuego. Y fuéles el ladrillo en lugar de piedra, y el betún en lugar de mezcla."
+         ],
+         [
+          4,
+          "Y dijeron: Vamos, edifiquémonos una ciudad y una torre, cuya cúspide llegue al cielo; y hagámonos un nombre, por si fuéremos esparcidos sobre la faz de toda la tierra."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 11:5-9",
+        "v": [
+         [
+          5,
+          "Y descendió Jehová para ver la ciudad y la torre que edificaban los hijos de los hombres."
+         ],
+         [
+          6,
+          "Y dijo Jehová: He aquí el pueblo es uno, y todos éstos tienen un lenguaje: y han comenzado a obrar, y nada les retraerá ahora de lo que han pensando hacer."
+         ],
+         [
+          7,
+          "Ahora pues, descendamos, y confundamos allí sus lenguas, para que ninguno entienda el habla de su compañero."
+         ],
+         [
+          8,
+          "Así los esparció Jehová desde allí sobre la faz de toda la tierra, y dejaron de edificar la ciudad."
+         ],
+         [
+          9,
+          "Por esto fue llamado el nombre de ella Babel, porque allí confundió Jehová el lenguaje de toda la tierra, y desde allí los esparció sobre la faz de toda la tierra."
+         ]
+        ]
+       }
+      ],
+      "notas": [
+       "¿Cuáles son las dos lecciones principales de esta historia?",
+       "A los constructores no les importaban demasiado los demás. ¿Dónde ves hoy esa actitud?",
+       "Nombrá dos maneras de ayudar a alguien que lo necesita en tu barrio, tu iglesia o tu escuela. Hacé una esta semana.",
+       "Leé el capítulo 10 de Patriarcas y profetas (Los Escogidos). ¿Qué te resultó nuevo?"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "d": "Vie",
+   "titulo": "Segunda oportunidad",
+   "sub": "La gracia después de Babel",
+   "pasos": [
+    {
+     "k": "t",
+     "q": "¿Qué hizo Dios en lugar de destruir a los constructores?",
+     "o": [
+      "Los esparció y les dio otra oportunidad",
+      "Les quitó los ladrillos",
+      "Los dejó terminar",
+      "Los convirtió en piedra"
+     ],
+     "x": "Así podían volver a obedecerle.",
+     "ref": "Génesis 11:8"
+    },
+    {
+     "k": "nota",
+     "id": "f1",
+     "q": "¿Cuándo fue la última vez que Dios te dio una segunda oportunidad?"
+    },
+    {
+     "k": "nota",
+     "id": "f2",
+     "q": "Escribile unas palabras de agradecimiento por su gracia."
+    }
+   ]
+  },
+  {
+   "d": "Clase",
+   "titulo": "Desafío en clase",
+   "sub": "Para conversar y jugar juntos",
+   "pasos": [
+    {
+     "k": "charla",
+     "o": [
+      "¿Qué tenía de malo querer «hacerse un nombre»? ¿Cómo lo hacemos hoy?",
+      "¿Qué aprendieron de Dios en esta historia?",
+      "¿Cómo se hace para no dejarse arrastrar por un grupo que va mal?"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Para qué querían construir la torre?",
+     "o": [
+      "Para hacerse un nombre",
+      "Para adorar a Dios",
+      "Para guardar comida",
+      "Para ver las estrellas"
+     ],
+     "x": "«Hagámonos un nombre».",
+     "ref": "Génesis 11:4"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué confundió Dios?",
+     "o": [
+      "Su lengua",
+      "Sus mapas",
+      "Sus ladrillos",
+      "Sus sueños"
+     ],
+     "x": "Ninguno entendía a su compañero.",
+     "ref": "Génesis 11:7"
+    },
+    {
+     "k": "vf",
+     "q": "Los constructores terminaron la ciudad antes de separarse.",
+     "a": false,
+     "x": "Dejaron de edificarla.",
+     "ref": "Génesis 11:8"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué usaron en lugar de piedra?",
+     "o": [
+      "Ladrillo",
+      "Madera",
+      "Arena",
+      "Hierro"
+     ],
+     "x": "Y asfalto en lugar de mezcla.",
+     "ref": "Génesis 11:3"
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué retardó Dios sus juicios?",
+     "o": [
+      "Por amor a los que le temían",
+      "Porque la torre era linda",
+      "Porque no sabía qué hacer",
+      "Porque se lo pidió Nimrod"
+     ],
+     "x": "Algunos habían sido engañados.",
+     "ref": ""
+    },
+    {
+     "k": "vf",
+     "q": "Todos los que construían la torre odiaban a Dios.",
+     "a": false,
+     "x": "Había algunos que temían al Señor, pero se dejaron arrastrar.",
+     "ref": ""
+    }
+   ]
+  }
+ ]
+}

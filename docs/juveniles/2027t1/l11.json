@@ -1,0 +1,549 @@
+{
+ "n": 11,
+ "titulo": "Robo de identidad",
+ "pasaje": "Génesis 25 y 27",
+ "gancho": "Jacob y Esaú: identidad, integridad y saber esperar.",
+ "lista": true,
+ "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-11.html",
+ "dias": [
+  {
+   "d": "Sáb",
+   "titulo": "¿Qué opinás?",
+   "sub": "¿Quién es honesto?",
+   "pasos": [
+    {
+     "k": "rank",
+     "q": "¿En quién confiás más? Ordenalos desde el que te parece más honesto hasta el menos honesto.",
+     "o": [
+      "Un farmacéutico",
+      "Un vendedor de autos usados",
+      "Un profesor",
+      "Un policía",
+      "Un abogado"
+     ],
+     "x": "Fijate qué fácil es generalizar sobre los demás."
+    },
+    {
+     "k": "nota",
+     "id": "a1",
+     "q": "¿Y vos? ¿Dónde te pondrías en una escala de honestidad? ¿Por qué cuesta tanto vivir con integridad?"
+    },
+    {
+     "k": "comp",
+     "t": "La ___ de los rectos los ___",
+     "ans": [
+      "integridad",
+      "encaminará"
+     ],
+     "extra": [
+      "riqueza",
+      "cansará"
+     ],
+     "ref": "Proverbios 11:3",
+     "x": "Integridad es ser el mismo cuando te ven y cuando no."
+    },
+    {
+     "k": "t",
+     "q": "La Fiesta de las Cabañas recordaba el viaje por el desierto. ¿Cuánto duró ese viaje?",
+     "o": [
+      "Cuarenta años",
+      "Dos semanas",
+      "Siete días",
+      "Cien años"
+     ],
+     "x": "Las cosas buenas no se hacen a las apuradas.",
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "d": "Dom",
+   "titulo": "Entrá en la historia",
+   "sub": "Jacob y Esaú en cinco escenas",
+   "pasos": [
+    {
+     "k": "historia",
+     "f": "Está en Génesis 25:21-34 y 27.",
+     "esc": [
+      {
+       "t": "Mellizos",
+       "arte": "mellizos",
+       "au": "l11e0",
+       "p": [
+        "Isaac oró por Rebeca, y Dios les dio mellizos: Esaú y Jacob.",
+        "Esaú era cazador, hombre de campo. Jacob era tranquilo y vivía en las tiendas."
+       ]
+      },
+      {
+       "t": "Un plato de lentejas",
+       "arte": "guiso",
+       "au": "l11e1",
+       "p": [
+        "Esaú volvió del campo muy cansado. «Dame de ese guiso rojo», pidió.",
+        "Jacob le dijo: «Vendeme tu primogenitura». Y Esaú se la vendió por pan y lentejas."
+       ]
+      },
+      {
+       "t": "El plan",
+       "arte": "ciego",
+       "au": "l11e2",
+       "p": [
+        "Isaac ya era viejo y no veía. Quiso bendecir a Esaú, su hijo mayor.",
+        "Rebeca convenció a Jacob para que se hiciera pasar por su hermano."
+       ]
+      },
+      {
+       "t": "«Yo soy Esaú»",
+       "arte": "engano",
+       "au": "l11e3",
+       "p": [
+        "Isaac preguntó: «¿Quién sos, hijo mío?». Jacob mintió: «Yo soy Esaú, tu primogénito».",
+        "Isaac lo tocó, comió y lo bendijo."
+       ]
+      },
+      {
+       "t": "La verdad",
+       "arte": "llanto",
+       "au": "l11e4",
+       "p": [
+        "Apenas había salido Jacob cuando llegó Esaú de cazar.",
+        "Al saber que su hermano le había quitado la bendición, lloró con amargura: «Bendecime también a mí, padre mío»."
+       ]
+      }
+     ]
+    },
+    {
+     "k": "orden",
+     "modo": "linea",
+     "ayuda": "Ordená las cinco escenas.",
+     "partes": [
+      "Nacen Esaú y Jacob",
+      "Esaú vende su primogenitura",
+      "Rebeca y Jacob preparan el engaño",
+      "Isaac bendice a Jacob",
+      "Esaú descubre lo que pasó"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué cambió Esaú su primogenitura?",
+     "o": [
+      "Por pan y un guiso de lentejas",
+      "Por un arco nuevo",
+      "Por una oveja",
+      "Por una tienda"
+     ],
+     "x": "Así la menospreció.",
+     "ref": "Génesis 25:34"
+    },
+    {
+     "k": "t",
+     "q": "¿Quién se hizo pasar por Esaú?",
+     "o": [
+      "Jacob",
+      "Isaac",
+      "Lot",
+      "José"
+     ],
+     "x": "«Yo soy Esaú tu primogénito».",
+     "ref": "Génesis 27:19"
+    },
+    {
+     "k": "vf",
+     "q": "Isaac veía perfectamente cuando bendijo a Jacob.",
+     "a": false,
+     "x": "Sus ojos se habían oscurecido.",
+     "ref": "Génesis 27:1"
+    },
+    {
+     "k": "nota",
+     "id": "b1",
+     "q": "¿Qué te enseña esta historia sobre saber esperar?"
+    }
+   ]
+  },
+  {
+   "d": "Lun",
+   "titulo": "Dios ya lo sabía",
+   "sub": "El texto clave: Génesis 25:21-23",
+   "pasos": [
+    {
+     "k": "orden",
+     "modo": "versiculo",
+     "ayuda": "Génesis 25:23",
+     "partes": [
+      "el un pueblo",
+      "será más fuerte",
+      "que el otro pueblo,",
+      "y el mayor",
+      "servirá al menor"
+     ]
+    },
+    {
+     "k": "vf",
+     "q": "Dios conoce el futuro y tiene el control de la historia.",
+     "a": true,
+     "x": "«Jehová de los ejércitos ha determinado: ¿y quién invalidará?».",
+     "ref": "Isaías 14:27"
+    },
+    {
+     "k": "nota",
+     "id": "c1",
+     "q": "Conversá con Dios sobre su voluntad para tu vida. ¿Qué te cuesta dejar en sus manos?"
+    }
+   ]
+  },
+  {
+   "d": "Mar",
+   "titulo": "Más que luz",
+   "sub": "Jacob y su culpa",
+   "pasos": [
+    {
+     "k": "lee",
+     "t": "Un Salvador",
+     "au": "l11luz",
+     "p": [
+      "Cuando Jacob engañó a Esaú y huyó de su casa, estaba abrumado por la culpa. Solo, separado de todo lo que amaba, temía que su pecado lo hubiera apartado de Dios.",
+      "Se recostó a descansar, y oyó la voz divina con un mensaje de consuelo y esperanza. Así conoció lo que su alma necesitaba: un Salvador."
+     ],
+     "f": "Elena de White, El camino a Cristo, p. 18"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué temía Jacob más que nada?",
+     "o": [
+      "Que su pecado lo hubiera apartado de Dios",
+      "Quedarse sin comida",
+      "Perder sus ovejas",
+      "Olvidar el camino"
+     ],
+     "x": "Pero Dios le habló.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿Qué necesitaba Jacob?",
+     "o": [
+      "Un Salvador",
+      "Un disfraz",
+      "Un mapa",
+      "Una herencia"
+     ],
+     "x": "Eso satisfizo la necesidad de su alma.",
+     "ref": ""
+    },
+    {
+     "k": "sopa",
+     "palabras": [
+      "JACOB",
+      "ESAU",
+      "LENTEJAS",
+      "BENDICION",
+      "ENGAÑO",
+      "SALVADOR"
+     ],
+     "ayuda": ""
+    },
+    {
+     "k": "nota",
+     "id": "d1",
+     "q": "Cuando te equivocás, ¿te quedás con la culpa o buscás al Salvador? ¿Quién te da un buen ejemplo de arrepentimiento?"
+    }
+   ]
+  },
+  {
+   "d": "Mié",
+   "titulo": "Puntos de impacto",
+   "sub": "Versículos para vos y para compartir",
+   "pasos": [
+    {
+     "k": "pares",
+     "ayuda": "Uní cada texto con su idea.",
+     "pares": [
+      [
+       "Proverbios 11:3",
+       "La integridad te guía"
+      ],
+      [
+       "Hebreos 12:2",
+       "Los ojos puestos en Jesús"
+      ],
+      [
+       "Proverbios 23:19",
+       "Enderezar el corazón"
+      ],
+      [
+       "Éxodo 13:18",
+       "Un camino más largo"
+      ]
+     ]
+    },
+    {
+     "k": "comp",
+     "t": "autor y consumador de la ___, en ___; el cual, habiéndole sido propuesto gozo, sufrió la cruz",
+     "ans": [
+      "fe",
+      "Jesús"
+     ],
+     "extra": [
+      "ley",
+      "Jacob"
+     ],
+     "ref": "Hebreos 12:2",
+     "x": "Para llegar lejos, los ojos puestos en él."
+    },
+    {
+     "k": "nota",
+     "id": "e1",
+     "q": "¿Qué versículo de hoy se aplica más a tu vida? ¿Por qué?"
+    },
+    {
+     "k": "compartir",
+     "q": "Pensá en alguien sobre quien tenés influencia: un amigo, un hermano menor. ¿Qué versículo le compartirías?",
+     "o": [
+      [
+       "La integridad de los rectos los encaminará",
+       "Proverbios 11:3"
+      ],
+      [
+       "Oye tú, hijo mío, y sé sabio, y endereza tu corazón al camino",
+       "Proverbios 23:19"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "d": "Jue",
+   "titulo": "Detectives del texto",
+   "sub": "Subrayar, encerrar en círculos y anotar",
+   "pasos": [
+    {
+     "k": "marcar",
+     "A": {
+      "min": [
+       2,
+       2
+      ],
+      "pasos": [
+       "Subrayá las frases que muestran emociones.",
+       "Encerrá en un círculo las mentiras y las malas decisiones."
+      ],
+      "hojas": [
+       {
+        "t": "Génesis 25:27-34",
+        "v": [
+         [
+          27,
+          "Y crecieron los niños, y Esaú fue diestro en la caza, hombre del campo: Jacob empero era varón quieto, que habitaba en tiendas."
+         ],
+         [
+          28,
+          "Y amó Isaac a Esaú, porque comía de su caza; mas Rebeca amaba a Jacob."
+         ],
+         [
+          29,
+          "Y guisó Jacob un potaje; y volviendo Esaú del campo cansado,"
+         ],
+         [
+          30,
+          "Dijo a Jacob: Ruégote que me des a comer de eso bermejo, pues estoy muy cansado. Por tanto fue llamado su nombre Edom."
+         ],
+         [
+          31,
+          "Y Jacob respondió: Véndeme en este día tu primogenitura."
+         ],
+         [
+          32,
+          "Entonces dijo Esaú: He aquí yo me voy a morir; ¿para qué, pues, me servirá la primogenitura?"
+         ],
+         [
+          33,
+          "Y dijo Jacob: Júrame lo en este día. Y él le juró, y vendió a Jacob su primogenitura."
+         ],
+         [
+          34,
+          "Entonces Jacob dio a Esaú pan y del guisado de las lentejas; y él comió y bebió, y levantóse, y fuése. Así menospreció Esaú la primogenitura."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 27:18-24",
+        "v": [
+         [
+          18,
+          "Y él fue a su padre, y dijo: Padre mío: y él respondió: Heme aquí, ¿quién eres, hijo mío?"
+         ],
+         [
+          19,
+          "Y Jacob dijo a su padre: Yo soy Esaú tu primogénito; he hecho como me dijiste: levántate ahora, y siéntate, y come de mi caza, para que me bendiga tu alma."
+         ],
+         [
+          20,
+          "Entonces Isaac dijo a su hijo: ¿Cómo es que la hallaste tan presto, hijo mío? Y él respondió: Porque Jehová tu Dios hizo que se encontrase delante de mí."
+         ],
+         [
+          21,
+          "E Isaac dijo a Jacob: Acércate ahora, y te palparé, hijo mío, por si eres mi hijo Esaú, o no."
+         ],
+         [
+          22,
+          "Y llegóse Jacob a su padre Isaac; y él le palpó, y dijo: La voz es la voz de Jacob, mas las manos, las manos de Esaú."
+         ],
+         [
+          23,
+          "Y no le conoció, porque sus manos eran vellosas como las manos de Esaú: y le bendijo."
+         ],
+         [
+          24,
+          "Y dijo: ¿Eres tú mi hijo Esaú? Y él respondió: Yo soy."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 27:30-35",
+        "v": [
+         [
+          30,
+          "Y aconteció, luego que hubo Isaac acabado de bendecir a Jacob, y apenas había salido Jacob de delante de Isaac su padre, que Esaú su hermano vino de su caza."
+         ],
+         [
+          31,
+          "E hizo él también guisados, y trajo a su padre, y díjole: Levántese mi padre, y coma de la caza de su hijo, para que me bendiga tu alma."
+         ],
+         [
+          32,
+          "Entonces Isaac su padre le dijo: ¿Quién eres tú? Y él dijo: Yo soy tu hijo, tu primogénito, Esaú."
+         ],
+         [
+          33,
+          "Y estremecióse Isaac con grande estremecimiento, y dijo: ¿Quién es el que vino aquí, que cogió caza, y me trajo, y comí de todo antes que vinieses? Yo le bendije, y será bendito."
+         ],
+         [
+          34,
+          "Como Esaú oyó las palabras de su padre, clamó con una muy grande y muy amarga exclamación, y le dijo: Bendíceme también a mí, padre mío."
+         ],
+         [
+          35,
+          "Y él dijo: Vino tu hermano con engaño, y tomó tu bendición."
+         ]
+        ]
+       }
+      ],
+      "notas": [
+       "¿Qué nos enseña esta historia sobre la integridad?",
+       "¿Cuál te parece el texto clave de la historia? ¿Por qué?",
+       "Leé el capítulo 16 de Patriarcas y profetas (Los Escogidos). Escribí un principio que sirva para cualquier generación."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "d": "Vie",
+   "titulo": "El siguiente paso",
+   "sub": "Tu propio viaje",
+   "pasos": [
+    {
+     "k": "nota",
+     "id": "f1",
+     "q": "Engaño, culpa, vergüenza, Dios, arrepentimiento. ¿En qué parte de ese viaje estás?"
+    },
+    {
+     "k": "vf",
+     "q": "Si Jacob y Rebeca hubieran esperado, la promesa de Dios se habría cumplido igual.",
+     "a": true,
+     "x": "Con su engaño solo consiguieron tristeza y aflicción.",
+     "ref": ""
+    },
+    {
+     "k": "nota",
+     "id": "f2",
+     "q": "¿Cuál es el siguiente paso que te puede acercar a Dios?"
+    }
+   ]
+  },
+  {
+   "d": "Clase",
+   "titulo": "Desafío en clase",
+   "sub": "Para conversar y jugar juntos",
+   "pasos": [
+    {
+     "k": "charla",
+     "o": [
+      "¿Por qué Esaú cambió algo tan valioso por un plato de comida? ¿Qué cosas valiosas se cambian hoy por algo rápido?",
+      "¿Sobre qué personas es más fácil generalizar? ¿Es justo?",
+      "¿Qué habría pasado si Jacob y Rebeca esperaban a Dios?"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Por qué cambió Esaú su primogenitura?",
+     "o": [
+      "Por pan y un guiso de lentejas",
+      "Por un arco nuevo",
+      "Por una oveja",
+      "Por una tienda"
+     ],
+     "x": "Así la menospreció.",
+     "ref": "Génesis 25:34"
+    },
+    {
+     "k": "t",
+     "q": "¿Quién se hizo pasar por Esaú?",
+     "o": [
+      "Jacob",
+      "Isaac",
+      "Lot",
+      "José"
+     ],
+     "x": "«Yo soy Esaú tu primogénito».",
+     "ref": "Génesis 27:19"
+    },
+    {
+     "k": "vf",
+     "q": "Isaac veía perfectamente cuando bendijo a Jacob.",
+     "a": false,
+     "x": "Sus ojos se habían oscurecido.",
+     "ref": "Génesis 27:1"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué dijo Isaac al tocar a Jacob?",
+     "o": [
+      "La voz es de Jacob, pero las manos son de Esaú",
+      "Este no es mi hijo",
+      "Tenés las manos frías",
+      "Andá a buscar a tu madre"
+     ],
+     "x": "Tenía dudas, y aun así lo bendijo.",
+     "ref": "Génesis 27:22"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué temía Jacob más que nada?",
+     "o": [
+      "Que su pecado lo hubiera apartado de Dios",
+      "Quedarse sin comida",
+      "Perder sus ovejas",
+      "Olvidar el camino"
+     ],
+     "x": "Pero Dios le habló.",
+     "ref": ""
+    },
+    {
+     "k": "t",
+     "q": "¿Qué necesitaba Jacob?",
+     "o": [
+      "Un Salvador",
+      "Un disfraz",
+      "Un mapa",
+      "Una herencia"
+     ],
+     "x": "Eso satisfizo la necesidad de su alma.",
+     "ref": ""
+    }
+   ]
+  }
+ ]
+}

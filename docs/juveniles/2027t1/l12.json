@@ -1,0 +1,548 @@
+{
+ "n": 12,
+ "titulo": "Lucha libre con Dios",
+ "pasaje": "Génesis 28 a 33",
+ "gancho": "En medio de sus problemas, Jacob aprendió a confiar su vida a Dios.",
+ "lista": true,
+ "pdf": "https://recursosdesperanza.blogspot.com/2022/12/juveniles-a-t1-leccion-12.html",
+ "dias": [
+  {
+   "d": "Sáb",
+   "titulo": "¿Qué opinás?",
+   "sub": "Lo que te hace sentir mal",
+   "pasos": [
+    {
+     "k": "rank",
+     "q": "Ordená estas situaciones, desde la que te hace sentir peor hasta la que menos.",
+     "o": [
+      "Discutir con tus padres",
+      "Desobedecer a Dios",
+      "Llevarte una materia",
+      "Quedar afuera de un equipo",
+      "Tener un conflicto con un profesor"
+     ],
+     "x": "Guardá tus razones para contarlas en la clase."
+    },
+    {
+     "k": "nota",
+     "id": "a1",
+     "q": "¿Alguna vez luchaste con Dios por algo así? ¿Qué te quiso decir? ¿Te hizo crecer?"
+    },
+    {
+     "k": "comp",
+     "t": "la tribulación produce ___; Y la paciencia, prueba; y la prueba, ___",
+     "ans": [
+      "paciencia",
+      "esperanza"
+     ],
+     "extra": [
+      "enojo",
+      "olvido"
+     ],
+     "ref": "Romanos 5:3-4",
+     "x": "¿Qué parte se relaciona con vos?"
+    },
+    {
+     "k": "t",
+     "q": "Jacob llamó a ese lugar Betel. ¿Qué significa?",
+     "o": [
+      "Casa de Dios",
+      "Tierra seca",
+      "Piedra dura",
+      "Puerta cerrada"
+     ],
+     "x": "Todavía hoy el lugar conserva una forma de ese nombre.",
+     "ref": "Génesis 28:19"
+    }
+   ]
+  },
+  {
+   "d": "Dom",
+   "titulo": "Entrá en la historia",
+   "sub": "La vida de Jacob en cinco escenas",
+   "pasos": [
+    {
+     "k": "historia",
+     "f": "Está en Génesis 28 a 33.",
+     "esc": [
+      {
+       "t": "La escalera",
+       "arte": "escalera",
+       "au": "l12e0",
+       "p": [
+        "Jacob iba camino a Harán. Se hizo de noche y se durmió con una piedra de almohada.",
+        "Soñó con una escalera que llegaba al cielo, y con ángeles que subían y bajaban por ella."
+       ]
+      },
+      {
+       "t": "La promesa",
+       "arte": "betel",
+       "au": "l12e1",
+       "p": [
+        "Dios le dijo: «Yo estoy con vos. Te voy a cuidar por donde vayas, y te voy a traer de vuelta a esta tierra».",
+        "Jacob despertó: «Dios está en este lugar, y yo no lo sabía»."
+       ]
+      },
+      {
+       "t": "El engañador, engañado",
+       "arte": "boda",
+       "au": "l12e2",
+       "p": [
+        "Jacob trabajó siete años para Labán, porque amaba a Raquel. Pero Labán lo engañó y le dio a Lea.",
+        "Para casarse con Raquel, tuvo que servir otros siete años."
+       ]
+      },
+      {
+       "t": "La lucha",
+       "arte": "lucha",
+       "au": "l12e3",
+       "p": [
+        "Una noche, Jacob quedó solo, y un varón luchó con él hasta el amanecer.",
+        "«No te dejo ir si no me bendecís», dijo Jacob. Dios le dio un nombre nuevo: Israel."
+       ]
+      },
+      {
+       "t": "El abrazo",
+       "arte": "abrazo",
+       "au": "l12e4",
+       "p": [
+        "Esaú venía con cuatrocientos hombres. Jacob se inclinó a tierra siete veces.",
+        "Esaú corrió a su encuentro, lo abrazó y lo besó. Los dos lloraron."
+       ]
+      }
+     ]
+    },
+    {
+     "k": "orden",
+     "modo": "linea",
+     "ayuda": "Ordená las cinco escenas.",
+     "partes": [
+      "Jacob sueña con una escalera",
+      "Dios le promete estar con él",
+      "Labán lo engaña",
+      "Jacob lucha hasta el amanecer",
+      "Esaú lo abraza"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Qué subía y bajaba por la escalera?",
+     "o": [
+      "Ángeles de Dios",
+      "Estrellas",
+      "Ovejas",
+      "Hombres de Harán"
+     ],
+     "x": "",
+     "ref": "Génesis 28:12"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué nombre nuevo recibió Jacob?",
+     "o": [
+      "Israel",
+      "Abraham",
+      "Edom",
+      "Betel"
+     ],
+     "x": "",
+     "ref": "Génesis 32:28"
+    },
+    {
+     "k": "vf",
+     "q": "Jacob soltó al varón antes de que lo bendijera.",
+     "a": false,
+     "x": "«No te dejaré, si no me bendices».",
+     "ref": "Génesis 32:26"
+    },
+    {
+     "k": "nota",
+     "id": "b1",
+     "q": "«Vi a Dios cara a cara». ¿Por qué creés que luchaba Jacob? ¿Qué te diría Dios a vos con esta historia?"
+    }
+   ]
+  },
+  {
+   "d": "Lun",
+   "titulo": "Yo soy contigo",
+   "sub": "El texto clave: Génesis 28:13-15",
+   "pasos": [
+    {
+     "k": "orden",
+     "modo": "versiculo",
+     "ayuda": "Génesis 28:15",
+     "partes": [
+      "yo soy contigo,",
+      "y te guardaré",
+      "por donde quiera que fueres,",
+      "y te volveré",
+      "a esta tierra"
+     ]
+    },
+    {
+     "k": "elige",
+     "q": "¿Quién necesita escuchar esta promesa esta semana? ¿Cómo se la vas a compartir?",
+     "o": [
+      "Con una nota",
+      "En persona",
+      "Con un mensaje",
+      "Orando por esa persona"
+     ],
+     "x": "Pedile a Dios que te muestre a quién."
+    },
+    {
+     "k": "nota",
+     "id": "c1",
+     "q": "Leé la promesa otra vez, como si Dios te la dijera a vos. ¿Qué sentís?"
+    }
+   ]
+  },
+  {
+   "d": "Mar",
+   "titulo": "Más que luz",
+   "sub": "Qué representa la escalera",
+   "pasos": [
+    {
+     "k": "lee",
+     "t": "El puente",
+     "au": "l12luz",
+     "p": [
+      "El pecado separó la tierra del cielo, y el ser humano ya no podía comunicarse con su Creador. Pero Dios no dejó al mundo en la desesperación.",
+      "La escalera representa a Jesús, el medio señalado para comunicarnos con el cielo. Cristo une al ser humano, débil y desamparado, con la fuente del poder infinito."
+     ],
+     "f": "Elena de White, Patriarcas y profetas, pp. 183-184"
+    },
+    {
+     "k": "t",
+     "q": "¿A quién representa la escalera?",
+     "o": [
+      "A Jesús",
+      "A Jacob",
+      "A Esaú",
+      "A los ángeles"
+     ],
+     "x": "Es quien une la tierra con el cielo.",
+     "ref": ""
+    },
+    {
+     "k": "vf",
+     "q": "Después del pecado, Dios dejó al mundo sin esperanza.",
+     "a": false,
+     "x": "Envió a Jesús, el camino para volver a comunicarnos con el cielo.",
+     "ref": ""
+    },
+    {
+     "k": "sopa",
+     "palabras": [
+      "ESCALERA",
+      "ANGELES",
+      "ISRAEL",
+      "PROMESA",
+      "LUCHA",
+      "CIELO"
+     ],
+     "ayuda": ""
+    },
+    {
+     "k": "nota",
+     "id": "d1",
+     "q": "¿Quién te ayuda a mantener abierta la comunicación con Dios? Contáselo esta semana."
+    }
+   ]
+  },
+  {
+   "d": "Mié",
+   "titulo": "Puntos de impacto",
+   "sub": "Versículos para vos y para compartir",
+   "pasos": [
+    {
+     "k": "pares",
+     "ayuda": "Uní cada texto con su idea.",
+     "pares": [
+      [
+       "Filipenses 4:13",
+       "Todo lo puedo en Cristo"
+      ],
+      [
+       "2 Corintios 12:9",
+       "Te alcanza con mi gracia"
+      ],
+      [
+       "1 Juan 3:1",
+       "Somos llamados hijos de Dios"
+      ],
+      [
+       "Efesios 4:32",
+       "Perdonar como Dios perdonó"
+      ]
+     ]
+    },
+    {
+     "k": "comp",
+     "t": "Todo lo puedo en ___ que me ___",
+     "ans": [
+      "Cristo",
+      "fortalece"
+     ],
+     "extra": [
+      "Jacob",
+      "mira"
+     ],
+     "ref": "Filipenses 4:13",
+     "x": "No es fuerza propia."
+    },
+    {
+     "k": "nota",
+     "id": "e1",
+     "q": "¿Qué versículo te da ánimo, cuál te hace pensar y cuál te desafía?"
+    },
+    {
+     "k": "compartir",
+     "q": "Elegí el que más necesita hoy alguien que conocés.",
+     "o": [
+      [
+       "Todo lo puedo en Cristo que me fortalece",
+       "Filipenses 4:13"
+      ],
+      [
+       "Bástate mi gracia; porque mi potencia en la flaqueza se perfecciona",
+       "2 Corintios 12:9"
+      ],
+      [
+       "yo soy contigo, y te guardaré por donde quiera que fueres",
+       "Génesis 28:15"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "d": "Jue",
+   "titulo": "Detectives del texto",
+   "sub": "Subrayar, encerrar en círculos y anotar",
+   "pasos": [
+    {
+     "k": "marcar",
+     "A": {
+      "min": [
+       1,
+       2
+      ],
+      "pasos": [
+       "Subrayá la promesa de Dios y la bendición que recibe Jacob.",
+       "Encerrá en un círculo las palabras que muestran miedo, asombro o insistencia."
+      ],
+      "hojas": [
+       {
+        "t": "Génesis 28:10-17",
+        "v": [
+         [
+          10,
+          "Y salió Jacob de Beer-seba, y fue a Harán;"
+         ],
+         [
+          11,
+          "Y encontró con un lugar, y durmió allí, porque ya el sol se había puesto: y tomó de las piedras de aquel paraje y puso a su cabecera, y acostóse en aquel lugar."
+         ],
+         [
+          12,
+          "Y soñó, y he aquí una escala que estaba apoyada en tierra, y su cabeza tocaba en el cielo: y he aquí ángeles de Dios que subían y descendían por ella."
+         ],
+         [
+          13,
+          "Y he aquí, Jehová estaba en lo alto de ella, el cual dijo: Yo soy Jehová, el Dios de Abraham tu padre, y el Dios de Isaac: la tierra en que estás acostado te la daré a ti y a tu simiente."
+         ],
+         [
+          14,
+          "Y será tu simiente como el polvo de la tierra, y te extenderás al occidente, y al oriente, y al aquilón, y al mediodía; y todas las familias de la tierra serán benditas en ti y en tu simiente."
+         ],
+         [
+          15,
+          "Y he aquí, yo soy contigo, y te guardaré por donde quiera que fueres, y te volveré a esta tierra; porque no te dejaré hasta tanto que haya hecho lo que te he dicho."
+         ],
+         [
+          16,
+          "Y despertó Jacob de su sueño, y dijo: Ciertamente Jehová está en este lugar, y yo no lo sabía."
+         ],
+         [
+          17,
+          "Y tuvo miedo, y dijo: ¡Cuán terrible es este lugar! No es otra cosa que casa de Dios, y puerta del cielo."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 32:24-30",
+        "v": [
+         [
+          24,
+          "Y quedóse Jacob solo, y luchó con él un varón hasta que rayaba el alba."
+         ],
+         [
+          25,
+          "Y como vio que no podía con él, tocó en el sitio del encaje de su muslo, y descoyuntóse el muslo de Jacob mientras con él luchaba."
+         ],
+         [
+          26,
+          "Y dijo: Déjame, que raya el alba. Y él dijo: No te dejaré, si no me bendices."
+         ],
+         [
+          27,
+          "Y él le dijo: ¿Cuál es tu nombre? Y él respondió: Jacob."
+         ],
+         [
+          28,
+          "Y él dijo: No se dirá más tu nombre Jacob, sino Israel: porque has peleado con Dios y con los hombres, y has vencido."
+         ],
+         [
+          29,
+          "Entonces Jacob le preguntó, y dijo: Declárame ahora tu nombre. Y él respondió: ¿Por qué preguntas por mi nombre? Y bendíjolo allí."
+         ],
+         [
+          30,
+          "Y llamó Jacob el nombre de aquel lugar, Peniel: porque vi a Dios cara a cara, y fue librada mi alma."
+         ]
+        ]
+       },
+       {
+        "t": "Génesis 33:1-4",
+        "v": [
+         [
+          1,
+          "Y ALZANDO Jacob sus ojos miró, y he aquí venía Esaú, y los cuatrocientos hombres con él: entonces repartió él los niños entre Lea y Rachêl y las dos siervas."
+         ],
+         [
+          2,
+          "Y puso las siervas y sus niños delante; luego a Lea y a sus niños; y a Rachêl y a José los postreros."
+         ],
+         [
+          3,
+          "Y él pasó delante de ellos, e inclinóse a tierra siete veces, hasta que llegó a su hermano."
+         ],
+         [
+          4,
+          "Y Esaú corrió a su encuentro, y abrazóle, y echóse sobre su cuello, y le besó; y lloraron."
+         ]
+        ]
+       }
+      ],
+      "notas": [
+       "Hacé una lista de los momentos en que Jacob estuvo arriba y abajo en sus emociones.",
+       "¿Cuál es la lección más importante que aprendió Jacob?",
+       "Leé los capítulos 17 y 18 de Patriarcas y profetas (Los Escogidos). Escribí cinco cosas que no habías pensado."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "d": "Vie",
+   "titulo": "Mi gracia te alcanza",
+   "sub": "Tu propia lucha",
+   "pasos": [
+    {
+     "k": "comp",
+     "t": "Bástate mi ___; porque mi potencia en la ___ se perfecciona",
+     "ans": [
+      "gracia",
+      "flaqueza"
+     ],
+     "extra": [
+      "fuerza",
+      "riqueza"
+     ],
+     "ref": "2 Corintios 12:9",
+     "x": "Pablo descansó en eso cuando el futuro era incierto."
+    },
+    {
+     "k": "nota",
+     "id": "f1",
+     "q": "¿Qué experiencia de tu vida se parece más a la lucha de Jacob? ¿Cómo te transformó?"
+    },
+    {
+     "k": "vf",
+     "q": "Jacob prevaleció porque fue perseverante y decidido.",
+     "a": true,
+     "x": "Su experiencia muestra el poder de la oración insistente. (Elena de White)",
+     "ref": ""
+    }
+   ]
+  },
+  {
+   "d": "Clase",
+   "titulo": "Desafío en clase",
+   "sub": "Para conversar y jugar juntos",
+   "pasos": [
+    {
+     "k": "charla",
+     "o": [
+      "Cada uno elija una de las cuatro historias de Jacob: la escalera, Labán, la lucha o el encuentro con Esaú. ¿Qué lección deja?",
+      "¿Qué significa «luchar con Dios»? ¿Es algo malo?",
+      "¿Cómo se sigue orando cuando parece que no hay respuesta?"
+     ]
+    },
+    {
+     "k": "t",
+     "q": "¿Qué subía y bajaba por la escalera?",
+     "o": [
+      "Ángeles de Dios",
+      "Estrellas",
+      "Ovejas",
+      "Hombres de Harán"
+     ],
+     "x": "",
+     "ref": "Génesis 28:12"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué nombre nuevo recibió Jacob?",
+     "o": [
+      "Israel",
+      "Abraham",
+      "Edom",
+      "Betel"
+     ],
+     "x": "",
+     "ref": "Génesis 32:28"
+    },
+    {
+     "k": "vf",
+     "q": "Jacob soltó al varón antes de que lo bendijera.",
+     "a": false,
+     "x": "«No te dejaré, si no me bendices».",
+     "ref": "Génesis 32:26"
+    },
+    {
+     "k": "t",
+     "q": "¿Qué hizo Esaú al ver a Jacob?",
+     "o": [
+      "Corrió y lo abrazó",
+      "Le cerró el paso",
+      "Lo ignoró",
+      "Le pidió dinero"
+     ],
+     "x": "Y lloraron.",
+     "ref": "Génesis 33:4"
+    },
+    {
+     "k": "t",
+     "q": "¿A quién representa la escalera?",
+     "o": [
+      "A Jesús",
+      "A Jacob",
+      "A Esaú",
+      "A los ángeles"
+     ],
+     "x": "Es quien une la tierra con el cielo.",
+     "ref": ""
+    },
+    {
+     "k": "vf",
+     "q": "Después del pecado, Dios dejó al mundo sin esperanza.",
+     "a": false,
+     "x": "Envió a Jesús, el camino para volver a comunicarnos con el cielo.",
+     "ref": ""
+    }
+   ]
+  }
+ ]
+}
